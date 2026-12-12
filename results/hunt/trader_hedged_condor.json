@@ -1,0 +1,177 @@
+{
+ "spec": "trader_hedged_condor",
+ "configs": 72,
+ "note": "Python simulator on synthetic-free real 1-min NIFTY chain; sim margin is approximate SPAN",
+ "split": 20250101,
+ "capital": 100000,
+ "is_eligible_configs": 12,
+ "configs_passing_all_criteria_both_halves": [],
+ "configs_fitting_and_profitable_oos": 0,
+ "pick": {
+  "name": "HC d0.15 w0.07 sl250 tg500 t234 vix13",
+  "all": {
+   "trades": 297,
+   "per_month_pct": -1.29,
+   "worst_day_pct": -0.88,
+   "worst_week_pct": -1.78,
+   "max_dd_pct": 77.22,
+   "profitable_months": "1/61",
+   "peak_margin": 96217
+  },
+  "is": {
+   "trades": 191,
+   "per_month_pct": -1.21,
+   "worst_day_pct": -0.76,
+   "worst_week_pct": -1.78,
+   "max_dd_pct": 45.25,
+   "profitable_months": "1/38",
+   "peak_margin": 93228
+  },
+  "oos": {
+   "trades": 106,
+   "per_month_pct": -1.44,
+   "worst_day_pct": -0.88,
+   "worst_week_pct": -1.77,
+   "max_dd_pct": 32.24,
+   "profitable_months": "0/23",
+   "peak_margin": 96217
+  }
+ },
+ "best_oos_hindsight": {
+  "name": "HC d0.2 w0.05 sl250 tg500 t234 vix13",
+  "is": {
+   "trades": 194,
+   "per_month_pct": -1.25,
+   "worst_day_pct": -0.83,
+   "worst_week_pct": -1.75,
+   "max_dd_pct": 46.91,
+   "profitable_months": "1/38",
+   "peak_margin": 118993
+  },
+  "oos": {
+   "trades": 107,
+   "per_month_pct": -1.14,
+   "worst_day_pct": -0.93,
+   "worst_week_pct": -1.88,
+   "max_dd_pct": 26.96,
+   "profitable_months": "1/23",
+   "peak_margin": 123293
+  },
+  "all": {
+   "trades": 301,
+   "per_month_pct": -1.21,
+   "worst_day_pct": -0.93,
+   "worst_week_pct": -1.88,
+   "max_dd_pct": 72.98,
+   "profitable_months": "2/61",
+   "peak_margin": 123293
+  }
+ },
+ "top5_by_is": [
+  {
+   "name": "HC d0.15 w0.07 sl250 tg500 t234 vix13",
+   "is": {
+    "trades": 191,
+    "per_month_pct": -1.21,
+    "worst_day_pct": -0.76,
+    "worst_week_pct": -1.78,
+    "max_dd_pct": 45.25,
+    "profitable_months": "1/38",
+    "peak_margin": 93228
+   },
+   "oos": {
+    "trades": 106,
+    "per_month_pct": -1.44,
+    "worst_day_pct": -0.88,
+    "worst_week_pct": -1.77,
+    "max_dd_pct": 32.24,
+    "profitable_months": "0/23",
+    "peak_margin": 96217
+   }
+  },
+  {
+   "name": "HC d0.15 w0.07 sl250 tg300 t234 vix13",
+   "is": {
+    "trades": 191,
+    "per_month_pct": -1.24,
+    "worst_day_pct": -0.76,
+    "worst_week_pct": -1.78,
+    "max_dd_pct": 46.69,
+    "profitable_months": "1/38",
+    "peak_margin": 93228
+   },
+   "oos": {
+    "trades": 106,
+    "per_month_pct": -1.41,
+    "worst_day_pct": -0.88,
+    "worst_week_pct": -1.66,
+    "max_dd_pct": 31.52,
+    "profitable_months": "1/23",
+    "peak_margin": 96217
+   }
+  },
+  {
+   "name": "HC d0.15 w0.07 sl400 tg300 t234 vix13",
+   "is": {
+    "trades": 191,
+    "per_month_pct": -1.27,
+    "worst_day_pct": -0.97,
+    "worst_week_pct": -2.26,
+    "max_dd_pct": 47.81,
+    "profitable_months": "1/38",
+    "peak_margin": 93228
+   },
+   "oos": {
+    "trades": 106,
+    "per_month_pct": -1.42,
+    "worst_day_pct": -1.26,
+    "worst_week_pct": -1.5,
+    "max_dd_pct": 31.75,
+    "profitable_months": "2/23",
+    "peak_margin": 96217
+   }
+  },
+  {
+   "name": "HC d0.15 w0.07 sl250 tg500 t1234 vix13",
+   "is": {
+    "trades": 258,
+    "per_month_pct": -1.6,
+    "worst_day_pct": -0.76,
+    "worst_week_pct": -2.14,
+    "max_dd_pct": 60.04,
+    "profitable_months": "1/38",
+    "peak_margin": 93228
+   },
+   "oos": {
+    "trades": 148,
+    "per_month_pct": -1.94,
+    "worst_day_pct": -0.88,
+    "worst_week_pct": -2.31,
+    "max_dd_pct": 43.01,
+    "profitable_months": "0/23",
+    "peak_margin": 96217
+   }
+  },
+  {
+   "name": "HC d0.15 w0.07 sl250 tg300 t1234 vix13",
+   "is": {
+    "trades": 258,
+    "per_month_pct": -1.65,
+    "worst_day_pct": -0.76,
+    "worst_week_pct": -1.71,
+    "max_dd_pct": 61.97,
+    "profitable_months": "1/38",
+    "peak_margin": 93228
+   },
+   "oos": {
+    "trades": 148,
+    "per_month_pct": -1.88,
+    "worst_day_pct": -0.88,
+    "worst_week_pct": -2.31,
+    "max_dd_pct": 41.66,
+    "profitable_months": "1/23",
+    "peak_margin": 96217
+   }
+  }
+ ]
+}

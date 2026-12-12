@@ -1,0 +1,42 @@
+{
+ "spec": "trader_trail_straddle",
+ "configs": 33,
+ "note": "Python simulator on synthetic-free real 1-min NIFTY chain; sim margin is approximate SPAN",
+ "split": 20250101,
+ "capital": 100000,
+ "is_eligible_configs": 0,
+ "configs_passing_all_criteria_both_halves": [],
+ "configs_fitting_and_profitable_oos": 0,
+ "pick": null,
+ "best_oos_hindsight": {
+  "name": "TS 11:00 sl40 st5 w300 nonexp",
+  "is": {
+   "trades": 609,
+   "per_month_pct": -5.11,
+   "worst_day_pct": -3.74,
+   "worst_week_pct": -6.07,
+   "max_dd_pct": 191.61,
+   "profitable_months": "6/38",
+   "peak_margin": 93500
+  },
+  "oos": {
+   "trades": 358,
+   "per_month_pct": -4.93,
+   "worst_day_pct": -4.0,
+   "worst_week_pct": -6.79,
+   "max_dd_pct": 110.46,
+   "profitable_months": "4/23",
+   "peak_margin": 93724
+  },
+  "all": {
+   "trades": 967,
+   "per_month_pct": -5.04,
+   "worst_day_pct": -4.0,
+   "worst_week_pct": -8.82,
+   "max_dd_pct": 302.07,
+   "profitable_months": "10/61",
+   "peak_margin": 93724
+  }
+ },
+ "top5_by_is": []
+}

@@ -1,0 +1,165 @@
+{
+ "spec": "risk_overlay",
+ "configs": 3,
+ "note": "weekly kill switch on the IS-best half-fly (HF call w150 lsl50 sl2500 x1445); no-kill baseline in `baseline`",
+ "split": 20250101,
+ "capital": 100000,
+ "is_eligible_configs": 3,
+ "configs_passing_all_criteria_both_halves": [],
+ "configs_fitting_and_profitable_oos": 0,
+ "pick": {
+  "name": "HF call w150 lsl50 sl2500 x1445 kill3000",
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.52,
+   "worst_day_pct": -3.86,
+   "worst_week_pct": -4.03,
+   "max_dd_pct": 29.7,
+   "profitable_months": "39/61",
+   "peak_margin": 76789
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 2.39,
+   "worst_day_pct": -2.84,
+   "worst_week_pct": -2.84,
+   "max_dd_pct": 17.41,
+   "profitable_months": "27/38",
+   "peak_margin": 72852
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.05,
+   "worst_day_pct": -3.86,
+   "worst_week_pct": -4.03,
+   "max_dd_pct": 29.7,
+   "profitable_months": "12/23",
+   "peak_margin": 76789
+  }
+ },
+ "best_oos_hindsight": {
+  "name": "HF call w150 lsl50 sl2500 x1445 kill3000",
+  "is": {
+   "trades": 162,
+   "per_month_pct": 2.39,
+   "worst_day_pct": -2.84,
+   "worst_week_pct": -2.84,
+   "max_dd_pct": 17.41,
+   "profitable_months": "27/38",
+   "peak_margin": 72852
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.05,
+   "worst_day_pct": -3.86,
+   "worst_week_pct": -4.03,
+   "max_dd_pct": 29.7,
+   "profitable_months": "12/23",
+   "peak_margin": 76789
+  },
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.52,
+   "worst_day_pct": -3.86,
+   "worst_week_pct": -4.03,
+   "max_dd_pct": 29.7,
+   "profitable_months": "39/61",
+   "peak_margin": 76789
+  }
+ },
+ "top5_by_is": [
+  {
+   "name": "HF call w150 lsl50 sl2500 x1445 kill3000",
+   "is": {
+    "trades": 162,
+    "per_month_pct": 2.39,
+    "worst_day_pct": -2.84,
+    "worst_week_pct": -2.84,
+    "max_dd_pct": 17.41,
+    "profitable_months": "27/38",
+    "peak_margin": 72852
+   },
+   "oos": {
+    "trades": 98,
+    "per_month_pct": 0.05,
+    "worst_day_pct": -3.86,
+    "worst_week_pct": -4.03,
+    "max_dd_pct": 29.7,
+    "profitable_months": "12/23",
+    "peak_margin": 76789
+   }
+  },
+  {
+   "name": "HF call w150 lsl50 sl2500 x1445 kill4000",
+   "is": {
+    "trades": 162,
+    "per_month_pct": 2.39,
+    "worst_day_pct": -2.84,
+    "worst_week_pct": -2.84,
+    "max_dd_pct": 17.41,
+    "profitable_months": "27/38",
+    "peak_margin": 72852
+   },
+   "oos": {
+    "trades": 98,
+    "per_month_pct": 0.05,
+    "worst_day_pct": -3.86,
+    "worst_week_pct": -4.03,
+    "max_dd_pct": 29.7,
+    "profitable_months": "12/23",
+    "peak_margin": 76789
+   }
+  },
+  {
+   "name": "HF call w150 lsl50 sl2500 x1445 kill5000",
+   "is": {
+    "trades": 162,
+    "per_month_pct": 2.39,
+    "worst_day_pct": -2.84,
+    "worst_week_pct": -2.84,
+    "max_dd_pct": 17.41,
+    "profitable_months": "27/38",
+    "peak_margin": 72852
+   },
+   "oos": {
+    "trades": 98,
+    "per_month_pct": 0.05,
+    "worst_day_pct": -3.86,
+    "worst_week_pct": -4.03,
+    "max_dd_pct": 29.7,
+    "profitable_months": "12/23",
+    "peak_margin": 76789
+   }
+  }
+ ],
+ "baseline": {
+  "name": "HF call w150 lsl50 sl2500 x1445",
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.52,
+   "worst_day_pct": -3.86,
+   "worst_week_pct": -4.03,
+   "max_dd_pct": 29.7,
+   "profitable_months": "39/61",
+   "peak_margin": 76789
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 2.39,
+   "worst_day_pct": -2.84,
+   "worst_week_pct": -2.84,
+   "max_dd_pct": 17.41,
+   "profitable_months": "27/38",
+   "peak_margin": 72852
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.05,
+   "worst_day_pct": -3.86,
+   "worst_week_pct": -4.03,
+   "max_dd_pct": 29.7,
+   "profitable_months": "12/23",
+   "peak_margin": 76789
+  }
+ }
+}

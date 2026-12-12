@@ -1,0 +1,140 @@
+{
+ "spec": "rules_lag_credit",
+ "configs": 18,
+ "note": "settlement-window spreads held to the 15:00-15:30 average proxy; data to 2026-07-31",
+ "split": 20250101,
+ "capital": 100000,
+ "is_eligible_configs": 3,
+ "configs_passing_all_criteria_both_halves": [
+  "lag 10 spot z0.0 ml3250",
+  "lag 10 proj z0.0 ml3250",
+  "lag 20 spot z0.0 ml3250",
+  "lag 30 spot z0.0 ml3250"
+ ],
+ "configs_fitting_and_profitable_oos": 5,
+ "pick": {
+  "name": "lag 10 spot z0.0 ml3250",
+  "all": {
+   "trades": 52,
+   "per_month_pct": 0.09,
+   "worst_day_pct": -1.23,
+   "worst_week_pct": -1.23,
+   "max_dd_pct": 1.36,
+   "profitable_months": "29/57",
+   "peak_margin": 69340
+  },
+  "is": {
+   "trades": 41,
+   "per_month_pct": 0.11,
+   "worst_day_pct": -1.23,
+   "worst_week_pct": -1.23,
+   "max_dd_pct": 1.36,
+   "profitable_months": "22/38",
+   "peak_margin": 66237
+  },
+  "oos": {
+   "trades": 11,
+   "per_month_pct": 0.06,
+   "worst_day_pct": -0.24,
+   "worst_week_pct": -0.24,
+   "max_dd_pct": 0.24,
+   "profitable_months": "7/19",
+   "peak_margin": 69340
+  }
+ },
+ "best_oos_hindsight": {
+  "name": "lag 10 spot z0.0 ml3250",
+  "is": {
+   "trades": 41,
+   "per_month_pct": 0.11,
+   "worst_day_pct": -1.23,
+   "worst_week_pct": -1.23,
+   "max_dd_pct": 1.36,
+   "profitable_months": "22/38",
+   "peak_margin": 66237
+  },
+  "oos": {
+   "trades": 11,
+   "per_month_pct": 0.06,
+   "worst_day_pct": -0.24,
+   "worst_week_pct": -0.24,
+   "max_dd_pct": 0.24,
+   "profitable_months": "7/19",
+   "peak_margin": 69340
+  },
+  "all": {
+   "trades": 52,
+   "per_month_pct": 0.09,
+   "worst_day_pct": -1.23,
+   "worst_week_pct": -1.23,
+   "max_dd_pct": 1.36,
+   "profitable_months": "29/57",
+   "peak_margin": 69340
+  }
+ },
+ "top5_by_is": [
+  {
+   "name": "lag 10 spot z0.0 ml3250",
+   "is": {
+    "trades": 41,
+    "per_month_pct": 0.11,
+    "worst_day_pct": -1.23,
+    "worst_week_pct": -1.23,
+    "max_dd_pct": 1.36,
+    "profitable_months": "22/38",
+    "peak_margin": 66237
+   },
+   "oos": {
+    "trades": 11,
+    "per_month_pct": 0.06,
+    "worst_day_pct": -0.24,
+    "worst_week_pct": -0.24,
+    "max_dd_pct": 0.24,
+    "profitable_months": "7/19",
+    "peak_margin": 69340
+   }
+  },
+  {
+   "name": "lag 10 proj z0.5 ml3250",
+   "is": {
+    "trades": 36,
+    "per_month_pct": 0.08,
+    "worst_day_pct": -1.23,
+    "worst_week_pct": -1.23,
+    "max_dd_pct": 1.36,
+    "profitable_months": "23/38",
+    "peak_margin": 66237
+   },
+   "oos": {
+    "trades": 13,
+    "per_month_pct": -0.01,
+    "worst_day_pct": -0.96,
+    "worst_week_pct": -0.96,
+    "max_dd_pct": 0.96,
+    "profitable_months": "7/19",
+    "peak_margin": 69216
+   }
+  },
+  {
+   "name": "lag 10 proj z0.0 ml3250",
+   "is": {
+    "trades": 56,
+    "per_month_pct": 0.07,
+    "worst_day_pct": -2.1,
+    "worst_week_pct": -2.1,
+    "max_dd_pct": 5.07,
+    "profitable_months": "24/38",
+    "peak_margin": 66237
+   },
+   "oos": {
+    "trades": 25,
+    "per_month_pct": 0.06,
+    "worst_day_pct": -0.96,
+    "worst_week_pct": -0.96,
+    "max_dd_pct": 1.81,
+    "profitable_months": "11/19",
+    "peak_margin": 69478
+   }
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "spec": "risk_halffly_pick",
+ "configs": 24,
+ "note": "side picked at 09:20; put/call halves joined",
+ "split": 20250101,
+ "capital": 100000,
+ "is_eligible_configs": 0,
+ "configs_passing_all_criteria_both_halves": [],
+ "configs_fitting_and_profitable_oos": 0,
+ "pick": null,
+ "best_oos_hindsight": {
+  "name": "PK prevfade v0 w200",
+  "is": {
+   "trades": 141,
+   "per_month_pct": 0.41,
+   "worst_day_pct": -3.15,
+   "worst_week_pct": -3.15,
+   "max_dd_pct": 25.92,
+   "profitable_months": "17/38",
+   "peak_margin": 75808
+  },
+  "oos": {
+   "trades": 85,
+   "per_month_pct": 1.09,
+   "worst_day_pct": -3.21,
+   "worst_week_pct": -3.21,
+   "max_dd_pct": 21.59,
+   "profitable_months": "12/23",
+   "peak_margin": 80137
+  },
+  "all": {
+   "trades": 226,
+   "per_month_pct": 0.66,
+   "worst_day_pct": -3.21,
+   "worst_week_pct": -3.21,
+   "max_dd_pct": 26.38,
+   "profitable_months": "29/61",
+   "peak_margin": 80137
+  }
+ },
+ "top5_by_is": []
+}

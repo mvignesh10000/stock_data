@@ -1,0 +1,135 @@
+{
+ "spec": "rules_pin_credit",
+ "configs": 12,
+ "note": "settlement-window spreads held to the 15:00-15:30 average proxy; data to 2026-07-31",
+ "split": 20250101,
+ "capital": 100000,
+ "is_eligible_configs": 3,
+ "configs_passing_all_criteria_both_halves": [],
+ "configs_fitting_and_profitable_oos": 0,
+ "pick": {
+  "name": "pin t14:45 d25 z0.5",
+  "all": {
+   "trades": 152,
+   "per_month_pct": -0.19,
+   "worst_day_pct": -3.06,
+   "worst_week_pct": -3.06,
+   "max_dd_pct": 15.74,
+   "profitable_months": "34/57",
+   "peak_margin": 70047
+  },
+  "is": {
+   "trades": 95,
+   "per_month_pct": -0.12,
+   "worst_day_pct": -2.99,
+   "worst_week_pct": -2.99,
+   "max_dd_pct": 8.38,
+   "profitable_months": "23/38",
+   "peak_margin": 66575
+  },
+  "oos": {
+   "trades": 57,
+   "per_month_pct": -0.32,
+   "worst_day_pct": -3.06,
+   "worst_week_pct": -3.06,
+   "max_dd_pct": 10.14,
+   "profitable_months": "11/19",
+   "peak_margin": 70047
+  }
+ },
+ "best_oos_hindsight": {
+  "name": "pin t14:45 d50 z0.5",
+  "is": {
+   "trades": 118,
+   "per_month_pct": -0.24,
+   "worst_day_pct": -3.2,
+   "worst_week_pct": -3.2,
+   "max_dd_pct": 13.95,
+   "profitable_months": "20/38",
+   "peak_margin": 66575
+  },
+  "oos": {
+   "trades": 67,
+   "per_month_pct": 0.07,
+   "worst_day_pct": -3.06,
+   "worst_week_pct": -3.06,
+   "max_dd_pct": 5.58,
+   "profitable_months": "13/19",
+   "peak_margin": 70022
+  },
+  "all": {
+   "trades": 185,
+   "per_month_pct": -0.14,
+   "worst_day_pct": -3.2,
+   "worst_week_pct": -3.2,
+   "max_dd_pct": 16.0,
+   "profitable_months": "33/57",
+   "peak_margin": 70022
+  }
+ },
+ "top5_by_is": [
+  {
+   "name": "pin t14:45 d25 z0.5",
+   "is": {
+    "trades": 95,
+    "per_month_pct": -0.12,
+    "worst_day_pct": -2.99,
+    "worst_week_pct": -2.99,
+    "max_dd_pct": 8.38,
+    "profitable_months": "23/38",
+    "peak_margin": 66575
+   },
+   "oos": {
+    "trades": 57,
+    "per_month_pct": -0.32,
+    "worst_day_pct": -3.06,
+    "worst_week_pct": -3.06,
+    "max_dd_pct": 10.14,
+    "profitable_months": "11/19",
+    "peak_margin": 70047
+   }
+  },
+  {
+   "name": "pin t14:45 d25 z0.0",
+   "is": {
+    "trades": 95,
+    "per_month_pct": -0.18,
+    "worst_day_pct": -2.99,
+    "worst_week_pct": -2.99,
+    "max_dd_pct": 11.11,
+    "profitable_months": "22/38",
+    "peak_margin": 66575
+   },
+   "oos": {
+    "trades": 57,
+    "per_month_pct": -0.33,
+    "worst_day_pct": -3.06,
+    "worst_week_pct": -3.06,
+    "max_dd_pct": 10.46,
+    "profitable_months": "11/19",
+    "peak_margin": 70047
+   }
+  },
+  {
+   "name": "pin t14:45 d50 z0.0",
+   "is": {
+    "trades": 124,
+    "per_month_pct": -0.21,
+    "worst_day_pct": -2.99,
+    "worst_week_pct": -2.99,
+    "max_dd_pct": 13.45,
+    "profitable_months": "23/38",
+    "peak_margin": 66575
+   },
+   "oos": {
+    "trades": 68,
+    "per_month_pct": -0.27,
+    "worst_day_pct": -3.06,
+    "worst_week_pct": -3.06,
+    "max_dd_pct": 11.79,
+    "profitable_months": "13/19",
+    "peak_margin": 70022
+   }
+  }
+ ]
+}

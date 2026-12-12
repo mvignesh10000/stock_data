@@ -267,7 +267,7 @@ class TS(Strategy):
             ctx.close_all(m, "TIME")
         elif ctx.legs:
             for l in ctx.legs:
-                if l.side == "S" and (p := ctx.px(l.expiry, l.strike, l.opt, m)) is not None:
+                if l.side == "S" and id(l) in self.sl0 and (p := ctx.px(l.expiry, l.strike, l.opt, m)) is not None:
                     l.sl = min(l.sl, self.sl0[id(l)] - self.st * max(0, math.floor((l.entry - p) / self.st)))
 
     def on_stop(self, ctx, legs, m):

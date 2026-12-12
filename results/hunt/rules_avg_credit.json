@@ -1,0 +1,199 @@
+{
+ "spec": "rules_avg_credit",
+ "configs": 72,
+ "note": "settlement-window spreads held to the 15:00-15:30 average proxy; data to 2026-07-31",
+ "split": 20250101,
+ "capital": 100000,
+ "is_eligible_configs": 14,
+ "configs_passing_all_criteria_both_halves": [
+  "avg t15:05 z0.0 eoff ml2000",
+  "avg t15:05 z0.0 e1.0 ml2000",
+  "avg t15:05 z0.0 e3.0 ml3250",
+  "avg t15:05 z0.0 e3.0 ml2000",
+  "avg t15:05 z0.5 eoff ml3250",
+  "avg t15:05 z0.5 e3.0 ml3250",
+  "avg t15:05 z1.0 eoff ml3250",
+  "avg t15:05 z1.0 e1.0 ml3250",
+  "avg t15:05 z1.0 e3.0 ml3250",
+  "avg t15:15 z0.5 eoff ml3250",
+  "avg t15:15 z0.5 e1.0 ml3250",
+  "avg t15:15 z1.0 eoff ml3250",
+  "avg t15:15 z1.0 e1.0 ml3250",
+  "avg t15:20 z0.0 eoff ml3250",
+  "avg t15:20 z0.0 e1.0 ml3250",
+  "avg t15:20 z0.0 e3.0 ml3250",
+  "avg t15:20 z0.5 eoff ml3250",
+  "avg t15:20 z0.5 e1.0 ml3250",
+  "avg t15:20 z0.5 e3.0 ml3250",
+  "avg t15:20 z1.0 eoff ml3250",
+  "avg t15:20 z1.0 e1.0 ml3250"
+ ],
+ "configs_fitting_and_profitable_oos": 21,
+ "pick": {
+  "name": "avg t15:05 z0.0 e3.0 ml3250",
+  "all": {
+   "trades": 61,
+   "per_month_pct": 0.22,
+   "worst_day_pct": -1.47,
+   "worst_week_pct": -1.47,
+   "max_dd_pct": 2.77,
+   "profitable_months": "29/57",
+   "peak_margin": 68881
+  },
+  "is": {
+   "trades": 48,
+   "per_month_pct": 0.32,
+   "worst_day_pct": -0.76,
+   "worst_week_pct": -0.76,
+   "max_dd_pct": 0.9,
+   "profitable_months": "24/38",
+   "peak_margin": 66199
+  },
+  "oos": {
+   "trades": 13,
+   "per_month_pct": 0.01,
+   "worst_day_pct": -1.47,
+   "worst_week_pct": -1.47,
+   "max_dd_pct": 2.77,
+   "profitable_months": "5/19",
+   "peak_margin": 68881
+  }
+ },
+ "best_oos_hindsight": {
+  "name": "avg t15:05 z1.0 eoff ml3250",
+  "is": {
+   "trades": 56,
+   "per_month_pct": 0.06,
+   "worst_day_pct": -2.31,
+   "worst_week_pct": -2.31,
+   "max_dd_pct": 4.99,
+   "profitable_months": "26/38",
+   "peak_margin": 66199
+  },
+  "oos": {
+   "trades": 15,
+   "per_month_pct": 0.09,
+   "worst_day_pct": -0.22,
+   "worst_week_pct": -0.22,
+   "max_dd_pct": 0.22,
+   "profitable_months": "9/19",
+   "peak_margin": 69298
+  },
+  "all": {
+   "trades": 71,
+   "per_month_pct": 0.07,
+   "worst_day_pct": -2.31,
+   "worst_week_pct": -2.31,
+   "max_dd_pct": 4.99,
+   "profitable_months": "35/57",
+   "peak_margin": 69298
+  }
+ },
+ "top5_by_is": [
+  {
+   "name": "avg t15:05 z0.0 e3.0 ml3250",
+   "is": {
+    "trades": 48,
+    "per_month_pct": 0.32,
+    "worst_day_pct": -0.76,
+    "worst_week_pct": -0.76,
+    "max_dd_pct": 0.9,
+    "profitable_months": "24/38",
+    "peak_margin": 66199
+   },
+   "oos": {
+    "trades": 13,
+    "per_month_pct": 0.01,
+    "worst_day_pct": -1.47,
+    "worst_week_pct": -1.47,
+    "max_dd_pct": 2.77,
+    "profitable_months": "5/19",
+    "peak_margin": 68881
+   }
+  },
+  {
+   "name": "avg t15:05 z0.5 e3.0 ml3250",
+   "is": {
+    "trades": 38,
+    "per_month_pct": 0.32,
+    "worst_day_pct": -0.11,
+    "worst_week_pct": -0.11,
+    "max_dd_pct": 0.11,
+    "profitable_months": "22/38",
+    "peak_margin": 66199
+   },
+   "oos": {
+    "trades": 7,
+    "per_month_pct": 0.04,
+    "worst_day_pct": -0.9,
+    "worst_week_pct": -0.9,
+    "max_dd_pct": 0.9,
+    "profitable_months": "5/19",
+    "peak_margin": 68881
+   }
+  },
+  {
+   "name": "avg t15:05 z0.0 e1.0 ml3250",
+   "is": {
+    "trades": 99,
+    "per_month_pct": 0.23,
+    "worst_day_pct": -2.28,
+    "worst_week_pct": -2.28,
+    "max_dd_pct": 2.47,
+    "profitable_months": "26/38",
+    "peak_margin": 66199
+   },
+   "oos": {
+    "trades": 30,
+    "per_month_pct": 0.0,
+    "worst_day_pct": -1.48,
+    "worst_week_pct": -1.48,
+    "max_dd_pct": 3.33,
+    "profitable_months": "10/19",
+    "peak_margin": 69472
+   }
+  },
+  {
+   "name": "avg t15:05 z0.5 e1.0 ml3250",
+   "is": {
+    "trades": 81,
+    "per_month_pct": 0.23,
+    "worst_day_pct": -2.28,
+    "worst_week_pct": -2.28,
+    "max_dd_pct": 2.8,
+    "profitable_months": "23/38",
+    "peak_margin": 66199
+   },
+   "oos": {
+    "trades": 24,
+    "per_month_pct": -0.03,
+    "worst_day_pct": -1.48,
+    "worst_week_pct": -1.48,
+    "max_dd_pct": 2.61,
+    "profitable_months": "10/19",
+    "peak_margin": 69449
+   }
+  },
+  {
+   "name": "avg t15:05 z0.5 eoff ml3250",
+   "is": {
+    "trades": 101,
+    "per_month_pct": 0.21,
+    "worst_day_pct": -2.28,
+    "worst_week_pct": -2.28,
+    "max_dd_pct": 3.07,
+    "profitable_months": "23/38",
+    "peak_margin": 66199
+   },
+   "oos": {
+    "trades": 40,
+    "per_month_pct": 0.04,
+    "worst_day_pct": -1.73,
+    "worst_week_pct": -1.73,
+    "max_dd_pct": 2.12,
+    "profitable_months": "13/19",
+    "peak_margin": 69449
+   }
+  }
+ ]
+}

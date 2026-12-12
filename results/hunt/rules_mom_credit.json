@@ -1,0 +1,114 @@
+{
+ "spec": "rules_mom_credit",
+ "configs": 18,
+ "note": "settlement-window spreads held to the 15:00-15:30 average proxy; data to 2026-07-31",
+ "split": 20250101,
+ "capital": 100000,
+ "is_eligible_configs": 2,
+ "configs_passing_all_criteria_both_halves": [],
+ "configs_fitting_and_profitable_oos": 2,
+ "pick": {
+  "name": "mom t15:00 thr0.3 against",
+  "all": {
+   "trades": 78,
+   "per_month_pct": -0.06,
+   "worst_day_pct": -3.04,
+   "worst_week_pct": -3.04,
+   "max_dd_pct": 7.66,
+   "profitable_months": "28/57",
+   "peak_margin": 69619
+  },
+  "is": {
+   "trades": 56,
+   "per_month_pct": -0.03,
+   "worst_day_pct": -2.93,
+   "worst_week_pct": -2.93,
+   "max_dd_pct": 7.66,
+   "profitable_months": "18/38",
+   "peak_margin": 36061
+  },
+  "oos": {
+   "trades": 22,
+   "per_month_pct": -0.12,
+   "worst_day_pct": -3.04,
+   "worst_week_pct": -3.04,
+   "max_dd_pct": 4.24,
+   "profitable_months": "10/19",
+   "peak_margin": 69619
+  }
+ },
+ "best_oos_hindsight": {
+  "name": "mom t14:30 thr0.3 against",
+  "is": {
+   "trades": 79,
+   "per_month_pct": -0.2,
+   "worst_day_pct": -3.1,
+   "worst_week_pct": -3.1,
+   "max_dd_pct": 11.17,
+   "profitable_months": "24/38",
+   "peak_margin": 66608
+  },
+  "oos": {
+   "trades": 37,
+   "per_month_pct": 0.3,
+   "worst_day_pct": -3.0,
+   "worst_week_pct": -3.0,
+   "max_dd_pct": 3.0,
+   "profitable_months": "15/19",
+   "peak_margin": 69701
+  },
+  "all": {
+   "trades": 116,
+   "per_month_pct": -0.04,
+   "worst_day_pct": -3.1,
+   "worst_week_pct": -3.1,
+   "max_dd_pct": 11.17,
+   "profitable_months": "39/57",
+   "peak_margin": 69701
+  }
+ },
+ "top5_by_is": [
+  {
+   "name": "mom t15:00 thr0.3 against",
+   "is": {
+    "trades": 56,
+    "per_month_pct": -0.03,
+    "worst_day_pct": -2.93,
+    "worst_week_pct": -2.93,
+    "max_dd_pct": 7.66,
+    "profitable_months": "18/38",
+    "peak_margin": 36061
+   },
+   "oos": {
+    "trades": 22,
+    "per_month_pct": -0.12,
+    "worst_day_pct": -3.04,
+    "worst_week_pct": -3.04,
+    "max_dd_pct": 4.24,
+    "profitable_months": "10/19",
+    "peak_margin": 69619
+   }
+  },
+  {
+   "name": "mom t15:00 thr0.6 against",
+   "is": {
+    "trades": 39,
+    "per_month_pct": -0.05,
+    "worst_day_pct": -2.93,
+    "worst_week_pct": -2.93,
+    "max_dd_pct": 6.43,
+    "profitable_months": "16/38",
+    "peak_margin": 36061
+   },
+   "oos": {
+    "trades": 9,
+    "per_month_pct": -0.3,
+    "worst_day_pct": -3.04,
+    "worst_week_pct": -3.04,
+    "max_dd_pct": 5.98,
+    "profitable_months": "4/19",
+    "peak_margin": 67842
+   }
+  }
+ ]
+}

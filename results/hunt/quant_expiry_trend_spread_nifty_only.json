@@ -1,0 +1,185 @@
+{
+ "spec": "quant_expiry_trend_spread_nifty_only",
+ "configs": 48,
+ "note": "NIFTY only (full 5 years)",
+ "split": 20250101,
+ "capital": 100000,
+ "is_eligible_configs": 29,
+ "configs_passing_all_criteria_both_halves": [
+  "QT nifty cs2 t1130 r0.2",
+  "QT nifty cs2 t1130 r0.3",
+  "QT nifty cs2 t1230 r0.5",
+  "QT nifty csitm t1230 r0.5",
+  "QT nifty long t1230 r0.5",
+  "QT nifty cs1 t1330 r0.2",
+  "QT nifty csitm t1330 r0.3"
+ ],
+ "configs_fitting_and_profitable_oos": 32,
+ "pick": {
+  "name": "QT nifty long t1230 r0.5",
+  "all": {
+   "trades": 66,
+   "per_month_pct": 1.06,
+   "worst_day_pct": -2.38,
+   "worst_week_pct": -2.38,
+   "max_dd_pct": 11.88,
+   "profitable_months": "18/61",
+   "peak_margin": 0
+  },
+  "is": {
+   "trades": 49,
+   "per_month_pct": 0.71,
+   "worst_day_pct": -2.38,
+   "worst_week_pct": -2.38,
+   "max_dd_pct": 11.88,
+   "profitable_months": "11/38",
+   "peak_margin": 0
+  },
+  "oos": {
+   "trades": 17,
+   "per_month_pct": 1.66,
+   "worst_day_pct": -1.94,
+   "worst_week_pct": -1.94,
+   "max_dd_pct": 9.02,
+   "profitable_months": "7/23",
+   "peak_margin": 0
+  }
+ },
+ "best_oos_hindsight": {
+  "name": "QT nifty long t1130 r0.2",
+  "is": {
+   "trades": 101,
+   "per_month_pct": 0.77,
+   "worst_day_pct": -3.89,
+   "worst_week_pct": -3.89,
+   "max_dd_pct": 12.02,
+   "profitable_months": "16/38",
+   "peak_margin": 0
+  },
+  "oos": {
+   "trades": 57,
+   "per_month_pct": 2.79,
+   "worst_day_pct": -2.62,
+   "worst_week_pct": -2.62,
+   "max_dd_pct": 13.08,
+   "profitable_months": "9/23",
+   "peak_margin": 0
+  },
+  "all": {
+   "trades": 158,
+   "per_month_pct": 1.52,
+   "worst_day_pct": -3.89,
+   "worst_week_pct": -3.89,
+   "max_dd_pct": 13.44,
+   "profitable_months": "25/61",
+   "peak_margin": 0
+  }
+ },
+ "top5_by_is": [
+  {
+   "name": "QT nifty long t1230 r0.5",
+   "is": {
+    "trades": 49,
+    "per_month_pct": 0.71,
+    "worst_day_pct": -2.38,
+    "worst_week_pct": -2.38,
+    "max_dd_pct": 11.88,
+    "profitable_months": "11/38",
+    "peak_margin": 0
+   },
+   "oos": {
+    "trades": 17,
+    "per_month_pct": 1.66,
+    "worst_day_pct": -1.94,
+    "worst_week_pct": -1.94,
+    "max_dd_pct": 9.02,
+    "profitable_months": "7/23",
+    "peak_margin": 0
+   }
+  },
+  {
+   "name": "QT nifty cs1 t1330 r0.3",
+   "is": {
+    "trades": 86,
+    "per_month_pct": 0.5,
+    "worst_day_pct": -2.29,
+    "worst_week_pct": -2.29,
+    "max_dd_pct": 9.09,
+    "profitable_months": "26/38",
+    "peak_margin": 65978
+   },
+   "oos": {
+    "trades": 46,
+    "per_month_pct": -0.18,
+    "worst_day_pct": -2.38,
+    "worst_week_pct": -2.38,
+    "max_dd_pct": 12.7,
+    "profitable_months": "12/23",
+    "peak_margin": 69686
+   }
+  },
+  {
+   "name": "QT nifty cs2 t1230 r0.5",
+   "is": {
+    "trades": 49,
+    "per_month_pct": 0.43,
+    "worst_day_pct": -2.94,
+    "worst_week_pct": -2.94,
+    "max_dd_pct": 9.23,
+    "profitable_months": "20/38",
+    "peak_margin": 68079
+   },
+   "oos": {
+    "trades": 17,
+    "per_month_pct": 0.21,
+    "worst_day_pct": -2.62,
+    "worst_week_pct": -2.62,
+    "max_dd_pct": 7.45,
+    "profitable_months": "8/23",
+    "peak_margin": 71489
+   }
+  },
+  {
+   "name": "QT nifty cs1 t1330 r0.2",
+   "is": {
+    "trades": 109,
+    "per_month_pct": 0.37,
+    "worst_day_pct": -2.29,
+    "worst_week_pct": -2.29,
+    "max_dd_pct": 12.87,
+    "profitable_months": "24/38",
+    "peak_margin": 65978
+   },
+   "oos": {
+    "trades": 59,
+    "per_month_pct": 0.04,
+    "worst_day_pct": -2.38,
+    "worst_week_pct": -2.38,
+    "max_dd_pct": 7.52,
+    "profitable_months": "13/23",
+    "peak_margin": 69686
+   }
+  },
+  {
+   "name": "QT nifty cs1 t1330 r0.5",
+   "is": {
+    "trades": 55,
+    "per_month_pct": 0.35,
+    "worst_day_pct": -2.29,
+    "worst_week_pct": -2.29,
+    "max_dd_pct": 9.43,
+    "profitable_months": "21/38",
+    "peak_margin": 64507
+   },
+   "oos": {
+    "trades": 29,
+    "per_month_pct": -0.09,
+    "worst_day_pct": -2.38,
+    "worst_week_pct": -2.38,
+    "max_dd_pct": 10.44,
+    "profitable_months": "11/23",
+    "peak_margin": 68715
+   }
+  }
+ ]
+}

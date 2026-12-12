@@ -1,0 +1,42 @@
+{
+ "spec": "trader_ufly",
+ "configs": 16,
+ "note": "Python simulator on synthetic-free real 1-min NIFTY chain; sim margin is approximate SPAN",
+ "split": 20250101,
+ "capital": 100000,
+ "is_eligible_configs": 0,
+ "configs_passing_all_criteria_both_halves": [],
+ "configs_fitting_and_profitable_oos": 0,
+ "pick": null,
+ "best_oos_hindsight": {
+  "name": "UFLY 09:30 sl0.35 tg0.8 w200",
+  "is": {
+   "trades": 612,
+   "per_month_pct": -6.49,
+   "worst_day_pct": -3.59,
+   "worst_week_pct": -8.05,
+   "max_dd_pct": 244.72,
+   "profitable_months": "3/38",
+   "peak_margin": 152405
+  },
+  "oos": {
+   "trades": 360,
+   "per_month_pct": -6.76,
+   "worst_day_pct": -3.43,
+   "worst_week_pct": -6.46,
+   "max_dd_pct": 152.99,
+   "profitable_months": "2/23",
+   "peak_margin": 85830
+  },
+  "all": {
+   "trades": 972,
+   "per_month_pct": -6.59,
+   "worst_day_pct": -3.59,
+   "worst_week_pct": -8.05,
+   "max_dd_pct": 397.71,
+   "profitable_months": "5/61",
+   "peak_margin": 152405
+  }
+ },
+ "top5_by_is": []
+}

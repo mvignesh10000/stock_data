@@ -1,0 +1,42 @@
+{
+ "spec": "trader_gng",
+ "configs": 72,
+ "note": "Python simulator on synthetic-free real 1-min NIFTY chain; sim margin is approximate SPAN",
+ "split": 20250101,
+ "capital": 100000,
+ "is_eligible_configs": 0,
+ "configs_passing_all_criteria_both_halves": [],
+ "configs_fitting_and_profitable_oos": 0,
+ "pick": null,
+ "best_oos_hindsight": {
+  "name": "GNG itm150 sl30 cap2500 trail30 arm15",
+  "is": {
+   "trades": 258,
+   "per_month_pct": 0.45,
+   "worst_day_pct": -5.38,
+   "worst_week_pct": -12.61,
+   "max_dd_pct": 57.02,
+   "profitable_months": "20/38",
+   "peak_margin": 32416
+  },
+  "oos": {
+   "trades": 140,
+   "per_month_pct": 0.38,
+   "worst_day_pct": -3.78,
+   "worst_week_pct": -11.83,
+   "max_dd_pct": 62.96,
+   "profitable_months": "13/23",
+   "peak_margin": 31215
+  },
+  "all": {
+   "trades": 398,
+   "per_month_pct": 0.43,
+   "worst_day_pct": -5.38,
+   "worst_week_pct": -12.61,
+   "max_dd_pct": 77.63,
+   "profitable_months": "33/61",
+   "peak_margin": 32416
+  }
+ },
+ "top5_by_is": []
+}

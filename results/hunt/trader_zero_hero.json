@@ -1,0 +1,177 @@
+{
+ "spec": "trader_zero_hero",
+ "configs": 24,
+ "note": "Python simulator on synthetic-free real 1-min NIFTY chain; sim margin is approximate SPAN",
+ "split": 20250101,
+ "capital": 100000,
+ "is_eligible_configs": 24,
+ "configs_passing_all_criteria_both_halves": [],
+ "configs_fitting_and_profitable_oos": 3,
+ "pick": {
+  "name": "ZH trend p20 13:00 t3.0",
+  "all": {
+   "trades": 259,
+   "per_month_pct": -0.19,
+   "worst_day_pct": -0.99,
+   "worst_week_pct": -0.99,
+   "max_dd_pct": 19.84,
+   "profitable_months": "30/61",
+   "peak_margin": 4085
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": -0.25,
+   "worst_day_pct": -0.94,
+   "worst_week_pct": -0.94,
+   "max_dd_pct": 19.19,
+   "profitable_months": "18/38",
+   "peak_margin": 4085
+  },
+  "oos": {
+   "trades": 97,
+   "per_month_pct": -0.11,
+   "worst_day_pct": -0.99,
+   "worst_week_pct": -0.99,
+   "max_dd_pct": 10.11,
+   "profitable_months": "12/23",
+   "peak_margin": 3692
+  }
+ },
+ "best_oos_hindsight": {
+  "name": "ZH trend p20 13:00 t4.0",
+  "is": {
+   "trades": 162,
+   "per_month_pct": -0.35,
+   "worst_day_pct": -0.94,
+   "worst_week_pct": -0.94,
+   "max_dd_pct": 19.67,
+   "profitable_months": "19/38",
+   "peak_margin": 4953
+  },
+  "oos": {
+   "trades": 97,
+   "per_month_pct": 0.36,
+   "worst_day_pct": -0.99,
+   "worst_week_pct": -0.99,
+   "max_dd_pct": 7.53,
+   "profitable_months": "14/23",
+   "peak_margin": 3692
+  },
+  "all": {
+   "trades": 259,
+   "per_month_pct": -0.09,
+   "worst_day_pct": -0.99,
+   "worst_week_pct": -0.99,
+   "max_dd_pct": 21.51,
+   "profitable_months": "33/61",
+   "peak_margin": 4953
+  }
+ },
+ "top5_by_is": [
+  {
+   "name": "ZH trend p20 13:00 t3.0",
+   "is": {
+    "trades": 162,
+    "per_month_pct": -0.25,
+    "worst_day_pct": -0.94,
+    "worst_week_pct": -0.94,
+    "max_dd_pct": 19.19,
+    "profitable_months": "18/38",
+    "peak_margin": 4085
+   },
+   "oos": {
+    "trades": 97,
+    "per_month_pct": -0.11,
+    "worst_day_pct": -0.99,
+    "worst_week_pct": -0.99,
+    "max_dd_pct": 10.11,
+    "profitable_months": "12/23",
+    "peak_margin": 3692
+   }
+  },
+  {
+   "name": "ZH trend p10 14:00 t3.0",
+   "is": {
+    "trades": 162,
+    "per_month_pct": -0.31,
+    "worst_day_pct": -0.6,
+    "worst_week_pct": -0.6,
+    "max_dd_pct": 13.22,
+    "profitable_months": "16/38",
+    "peak_margin": 1336
+   },
+   "oos": {
+    "trades": 97,
+    "per_month_pct": -0.46,
+    "worst_day_pct": -0.55,
+    "worst_week_pct": -0.55,
+    "max_dd_pct": 12.91,
+    "profitable_months": "8/23",
+    "peak_margin": 874
+   }
+  },
+  {
+   "name": "ZH trend p20 13:00 t4.0",
+   "is": {
+    "trades": 162,
+    "per_month_pct": -0.35,
+    "worst_day_pct": -0.94,
+    "worst_week_pct": -0.94,
+    "max_dd_pct": 19.67,
+    "profitable_months": "19/38",
+    "peak_margin": 4953
+   },
+   "oos": {
+    "trades": 97,
+    "per_month_pct": 0.36,
+    "worst_day_pct": -0.99,
+    "worst_week_pct": -0.99,
+    "max_dd_pct": 7.53,
+    "profitable_months": "14/23",
+    "peak_margin": 3692
+   }
+  },
+  {
+   "name": "ZH trend p10 13:30 t4.0",
+   "is": {
+    "trades": 162,
+    "per_month_pct": -0.36,
+    "worst_day_pct": -0.56,
+    "worst_week_pct": -0.56,
+    "max_dd_pct": 15.54,
+    "profitable_months": "17/38",
+    "peak_margin": 2659
+   },
+   "oos": {
+    "trades": 97,
+    "per_month_pct": 0.12,
+    "worst_day_pct": -0.56,
+    "worst_week_pct": -0.56,
+    "max_dd_pct": 10.59,
+    "profitable_months": "8/23",
+    "peak_margin": 1479
+   }
+  },
+  {
+   "name": "ZH trend p10 13:00 t4.0",
+   "is": {
+    "trades": 162,
+    "per_month_pct": -0.37,
+    "worst_day_pct": -0.55,
+    "worst_week_pct": -0.55,
+    "max_dd_pct": 16.33,
+    "profitable_months": "17/38",
+    "peak_margin": 3276
+   },
+   "oos": {
+    "trades": 97,
+    "per_month_pct": -0.15,
+    "worst_day_pct": -0.55,
+    "worst_week_pct": -0.55,
+    "max_dd_pct": 13.13,
+    "profitable_months": "10/23",
+    "peak_margin": 874
+   }
+  }
+ ]
+}
