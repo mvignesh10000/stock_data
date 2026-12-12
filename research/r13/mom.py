@@ -3,14 +3,16 @@
 Signal at `sig` (close of the previous minute): r = spot / spot(09:20) - 1. r > thr -> bullish (sell ATM PE), r < -thr -> bearish
 (sell ATM CE). overnight=True: exit next trading day at `exit_`; False: exit the same day at `exit_`.
 align="d5": trade only when the 5-day return (15:19 closes, or the signal-time spot today) has the same sign as the signal.
-struct: naked | ps (short + long wing `wing` % beyond) | syn. sl = leg stop % on the short leg (intraday only). legs = "both"|"up"|"dn"."""
+struct: naked | ps (short + long wing `wing` % beyond, or `width` points beyond when width > 0; skip when the net credit is under
+`min_credit` points) | syn. sl = leg stop % on the short leg (intraday only). legs = "both"|"up"|"dn"."""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import *
 
 class MOM(Strategy):
-    def __init__(self, sig="15:20", exit_="09:20", overnight=True, thr=0.3, struct="naked", wing=4.0, align=None, legs="both", sl=None, expiry_day=True, lots=1):
+    def __init__(self, sig="15:20", exit_="09:20", overnight=True, thr=0.3, struct="naked", wing=4.0, align=None, legs="both", sl=None, expiry_day=True, lots=1, width=0, min_credit=0.0):
         self.ms, self.mx, self.on, self.thr, self.struct, self.wing, self.align, self.which, self.sl, self.xd, self.lots = IDX(sig), IDX(exit_), overnight, thr, struct, wing, align, legs, sl, expiry_day, lots
+        self.width, self.min_credit = width, min_credit
         self.hist = []
     def on_minute(self, ctx, m):
         if ctx.legs and m == self.mx and (not self.on or ctx.legs[0].entry_date != ctx.date): ctx.close_all(m, "time")
@@ -36,10 +38,12 @@ class MOM(Strategy):
             ch = ctx.day["chains"][e]; t = 0 if Bo == "CE" else 1
             ok = ~np.isnan(ch["c"][t, :, m]) & (ch["c"][t, :, m] > 0.3)
             if not ok.any(): return
-            ks = ch["strikes"][ok]; w = int(ks[np.argmin(np.abs(ks - s * (1 + sg * self.wing / 100)))])
-            if w == k: return
+            ks = ch["strikes"][ok]
+            w = k + sg * self.width if self.width else int(ks[np.argmin(np.abs(ks - s * (1 + sg * self.wing / 100)))])
+            if w == k or w not in ks: return
         legs = {"naked": [(Bo, k, "S")], "ps": [(Bo, w, "B"), (Bo, k, "S")], "syn": [(A, k, "B"), (Bo, k, "S")]}[self.struct]
         if any(ctx.px(e, kk, o, m) is None for o, kk, _ in legs): return
+        if w is not None and self.min_credit and ctx.px(e, k, Bo, m) - ctx.px(e, w, Bo, m) < self.min_credit: return
         for o, kk, sd in legs:
             leg = ctx.open(e, kk, o, sd, self.lots, m, self.struct)
             if leg and sd == "S" and self.sl: leg.sl = leg.entry * (1 + self.sl / 100)
