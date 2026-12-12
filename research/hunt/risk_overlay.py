@@ -5,8 +5,8 @@
 
 Weekly kill switch: once the week's realised P&L is at or below -kill, no new trade until next Monday. It only uses P&L
 already booked before the day's 09:20 entry, so applying it to the daily series is exact for one trade a day.
-Usage: python3 research/hunt/risk_overlay.py results/hunt/risk_halffly.json [more.json ...] [--kill 4000] [--capital 100000]
-Writes results/hunt/risk_overlay.json.
+Usage: python3 research/hunt/risk_overlay.py results/hunt/risk_halffly.json [more.json ...] [--kill 4000] [--capital 100000] [--out path]
+Writes results/hunt/risk_overlay.json, or --out path.
 """
 import collections, datetime as dt, json, os, sys
 
@@ -62,7 +62,7 @@ def main():
     for name, b in sorted(res.items(), key=lambda kv: -kv[1]["oos"].get("per_month_pct", -99)):
         if b["oos"]:
             print(f"{name[:40]:40s} {b['is'].get('per_month_pct', 0):8.2f} " + " ".join(f"{str(b['oos'][c]):>12s}" for c in cols))
-    out = os.path.join(HERE, "..", "..", "results/hunt/risk_overlay.json")
+    out = a[a.index("--out") + 1] if "--out" in a else os.path.join(HERE, "..", "..", "results/hunt/risk_overlay.json")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     json.dump(res, open(out, "w"), indent=1)
 
