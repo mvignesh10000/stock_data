@@ -3,6 +3,7 @@
 
 pub mod algotest;
 pub mod nd_seller;
+pub mod settle;
 
 use core_types::{DayMetadata, OhlcBar, SpotBar, TradingDayData};
 use oms_simulator::VirtualOms;

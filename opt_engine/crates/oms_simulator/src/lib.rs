@@ -20,6 +20,8 @@ pub struct CostModel {
     pub sebi_pct: f64,
     pub stamp_buy_pct: f64,
     pub gst_pct: f64,
+    /// STT on the intrinsic value of options exercised at expiry (0.15 % from 1-Apr-2026).
+    pub stt_exercise_pct: f64,
 }
 
 impl Default for CostModel {
@@ -31,6 +33,7 @@ impl Default for CostModel {
             sebi_pct: 0.0001,
             stamp_buy_pct: 0.003,
             gst_pct: 18.0,
+            stt_exercise_pct: 0.15,
         }
     }
 }
@@ -588,6 +591,28 @@ impl<'a> VirtualOms<'a> {
         ids.sort_by_key(|&i| if self.positions[i].side == Side::Sell { 0 } else { 1 });
         for id in ids {
             let _ = self.close_position(id, reason);
+        }
+    }
+
+    /// Expiry settlement: every open position closes at its intrinsic value against `price` (the exchange
+    /// settlement value), with no slippage. An in-the-money long pays STT on the exercised intrinsic value;
+    /// every in-the-money leg pays one brokerage (+GST), as most brokers charge for exercise/assignment.
+    pub fn settle_expiry(&mut self, price: f64, reason: &str) {
+        let m = self.minute;
+        for id in self.open_ids() {
+            let (strike, is_call, side, lots) = { let p = &self.positions[id]; (p.strike, p.is_call, p.side, p.lots) };
+            let intr = if is_call { (price - strike as f64).max(0.0) } else { (strike as f64 - price).max(0.0) };
+            if intr > 0.0 {
+                let c = &self.cfg.costs;
+                let stt = if side == Side::Buy { intr * lots as f64 * self.cfg.lot_size * c.stt_exercise_pct / 100.0 } else { 0.0 };
+                self.charges += stt + c.brokerage_per_order * (1.0 + c.gst_pct / 100.0);
+            }
+            let p = &mut self.positions[id];
+            p.exit_price = Some(intr);
+            p.exit_minute = Some(m);
+            p.exit_reason = Some(reason.to_string());
+            self.last_reason = reason.to_string();
+            self.last_exit_minute = m;
         }
     }
 

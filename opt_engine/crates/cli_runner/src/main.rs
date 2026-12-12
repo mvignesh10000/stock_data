@@ -4,12 +4,14 @@
 //!   opt_engine info        --cache FILE
 //!   opt_engine backtest    --cache FILE --strategy-config CFG.json [--date-from N] [--date-to N] --out OUT.json
 //!   opt_engine batch-sweep --cache FILE --batch-file GRID.jsonl [--date-from N] [--date-to N] --out OUT.json [--with-daily]
+//!   opt_engine settle-study --cache FILE --out ROWS.csv [--date-from N] [--date-to N] [--official CLOSES.csv] [--split N]
 //!
 //! A strategy config is either a bare `NdConfig` object, or
 //! `{"strategy": {...}, "exec": {...}, "gates": {...}}`, or a portfolio
 //! `{"portfolio": [cfg, cfg, ...], "exec": {...}, "gates": {...}}` whose daily P&L is summed.
 
 mod metrics;
+mod study;
 
 use core_types::{ChainCache, TradingDayData, MINUTES};
 use metrics::{compute, DayRow, GateConfig};
@@ -22,6 +24,7 @@ use std::path::PathBuf;
 use std::time::Instant;
 use strategy_api::algotest::AlgoTestStrategy;
 use strategy_api::nd_seller::NdSeller;
+use strategy_api::settle::SettleStrategy;
 use strategy_api::{IntradayStrategy, MarketView};
 
 struct Args {
@@ -75,6 +78,7 @@ pub struct DayOut {
 fn run_single(days: &[TradingDayData], strat_cfg: &Value, exec: &ExecConfig, keep_trades: bool) -> Result<Vec<DayOut>, String> {
     let mut strat: Box<dyn IntradayStrategy> = match strat_cfg.get("kind").and_then(|k| k.as_str()) {
         Some("algotest") => Box::new(AlgoTestStrategy::from_value(strat_cfg.clone())?),
+        Some("settle") => Box::new(SettleStrategy::from_value(strat_cfg.clone())?),
         _ => Box::new(NdSeller::from_value(strat_cfg.clone())?),
     };
     let mut out = Vec::with_capacity(days.len());
@@ -130,6 +134,7 @@ fn item_exec(v: &Value, idx: usize) -> ExecConfig {
 fn make_strategy(cfg: &Value) -> Result<Box<dyn IntradayStrategy>, String> {
     Ok(match cfg.get("kind").and_then(|k| k.as_str()) {
         Some("algotest") => Box::new(AlgoTestStrategy::from_value(cfg.clone())?),
+        Some("settle") => Box::new(SettleStrategy::from_value(cfg.clone())?),
         _ => Box::new(NdSeller::from_value(cfg.clone())?),
     })
 }
@@ -346,6 +351,12 @@ fn main() {
             } else {
                 println!("{}", s);
             }
+        }
+        "settle-study" => {
+            let cache = data_loader::load_cache(&PathBuf::from(a.req("cache")));
+            let days = slice_days(&cache, a.num("date-from", 0), a.num("date-to", 99_999_999));
+            let rep = study::run(days, a.req("out"), a.get("official"), a.num("split", 20240701));
+            println!("{}", rep);
         }
         "batch-sweep" => {
             let t0 = Instant::now();
