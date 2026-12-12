@@ -25,6 +25,9 @@ LOT = 65
 IDX = lambda hhmm: int(hhmm[:2]) * 60 + int(hhmm[3:5]) - 556
 
 
+STOP_SLIP = 0.01  # extra adverse fill on a triggered stop; diagnostics may set 0 (fill at the level)
+
+
 def slip(p):
     return max(0.005 * p, 0.10)
 
@@ -225,7 +228,7 @@ def run(strategy, days, features, date_from=0, date_to=99999999):
                     o, h, c, lo = b
                     if leg.side == "S":
                         if leg.sl is not None and h >= leg.sl:
-                            ctx._fill_close(leg, max(leg.sl, o) * 1.01, m, "SL", stop=True)
+                            ctx._fill_close(leg, max(leg.sl, o) * (1 + STOP_SLIP), m, "SL", stop=True)
                             fired.append(leg)
                             continue
                         if leg.tgt is not None and lo <= leg.tgt:
@@ -233,7 +236,7 @@ def run(strategy, days, features, date_from=0, date_to=99999999):
                             continue
                     else:
                         if leg.sl is not None and lo <= leg.sl:
-                            ctx._fill_close(leg, min(leg.sl, o) * 0.99, m, "SL", stop=True)
+                            ctx._fill_close(leg, min(leg.sl, o) * (1 - STOP_SLIP), m, "SL", stop=True)
                             fired.append(leg)
                             continue
                         if leg.tgt is not None and h >= leg.tgt:

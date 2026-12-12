@@ -237,7 +237,7 @@ class ZH(Strategy):
             leg = k and ctx.open(e, k, opt, "B", 1, m, "zh")
             if leg:
                 leg.sl, leg.tgt = leg.entry * 0.5, leg.entry * self.tgt
-        elif m == self.x and ctx.legs:
+        elif m >= self.x and ctx.legs:  # >=: a missing 1-min bar must not carry legs overnight
             ctx.close_all(m, "TIME")
 
 
@@ -245,7 +245,8 @@ class TS(Strategy):
     """At `entry` sell ATM CE+PE and buy wings `w` points away. Each short starts with a stop `sl`% above its entry;
     for every `step` points its premium falls below entry the stop moves down `step` points (whole steps only, never
     up). A stopped short takes its wing out with it. Everything left closes at `exit_`. `days`='nonexp' trades only
-    days before expiry (two shorts on expiry day need about 1.3 lakh); 'all' is the source's every-day version."""
+    days before expiry (two shorts on expiry day need about 1.3 lakh); 'all' is the source's every-day version; 'exp'
+    expiry days only. w=0 trades the naked straddle (the source's form; diagnostics only, it doesn't fit 1 lakh)."""
 
     def __init__(self, entry="11:00", sl=30, step=5, w=200, exit_="14:30", days="nonexp"):
         self.e, self.sl, self.st, self.w, self.x, self.days = IDX(entry), sl, step, w, IDX(exit_), days
@@ -254,16 +255,17 @@ class TS(Strategy):
         self.pairs, self.sl0 = {}, {}
 
     def on_minute(self, ctx, m):
-        if m == self.e and ctx.expiries and (self.days == "all" or ctx.tdte(ctx.expiries[0]) >= 1):
+        if m == self.e and ctx.expiries and {"all": True, "nonexp": ctx.tdte(ctx.expiries[0]) >= 1,
+                                              "exp": ctx.tdte(ctx.expiries[0]) == 0}[self.days]:
             e, k = ctx.expiries[0], ctx.atm(m)
             if any(ctx.px(e, kk, o, m) is None for kk, o in ((k + self.w, "CE"), (k - self.w, "PE"), (k, "CE"), (k, "PE"))):
                 return
             for o, kw in (("CE", k + self.w), ("PE", k - self.w)):
-                wing = ctx.open(e, kw, o, "B", 1, m, "wing")
+                wing = ctx.open(e, kw, o, "B", 1, m, "wing") if self.w else None
                 short = ctx.open(e, k, o, "S", 1, m, "short")
                 self.sl0[id(short)] = short.sl = short.entry * (1 + self.sl / 100)
                 self.pairs[id(short)] = wing
-        elif m == self.x and ctx.legs:
+        elif m >= self.x and ctx.legs:  # >=: a missing 1-min bar must not carry legs overnight
             ctx.close_all(m, "TIME")
         elif ctx.legs:
             for l in ctx.legs:
