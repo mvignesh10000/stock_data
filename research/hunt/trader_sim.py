@@ -8,8 +8,9 @@ Families:
   HC    hedged intraday delta condor with a Rs stop/target per lot (u/ProfessionalPark8990, r/IndiaAlgoTrading, 2026)
   UFLY  09:30 straddle with underlying-% stop/target, hold the survivor at cost (u/insomniaccapricorn, r/IndianStreetBets), as a fly
   ZH    expiry-day afternoon cheap OTM buying, "hero-zero" (r/NSEbets, r/IndiaAlgoTrading threads, 2026)
+  TS    11:00 straddle, 30 % leg stops trailed 5 pts per 5 pts of decay, exit 14:30 (Quantsapp library), with wings
 Output: results/hunt/trader_sim.json as {name: [[yyyymmdd, net_rs, margin_rs], ...]} (score with research/hunt/risk_overlay.py).
-Usage: python3 research/hunt/trader_sim.py [GNG|HC|UFLY|ZH ...] [--slip2] [--only NAME ...]
+Usage: python3 research/hunt/trader_sim.py [GNG|HC|UFLY|ZH|TS ...] [--slip2] [--only NAME ...]
   default: all families; resumes from the output file. --slip2 doubles slippage (stress) and writes trader_sim_slip2.json;
   --only runs just the named configs (use it for the stress rerun of the in-sample picks).
 """
@@ -240,6 +241,42 @@ class ZH(Strategy):
             ctx.close_all(m, "TIME")
 
 
+class TS(Strategy):
+    """At `entry` sell ATM CE+PE and buy wings `w` points away. Each short starts with a stop `sl`% above its entry;
+    for every `step` points its premium falls below entry the stop moves down `step` points (whole steps only, never
+    up). A stopped short takes its wing out with it. Everything left closes at `exit_`. `days`='nonexp' trades only
+    days before expiry (two shorts on expiry day need about 1.3 lakh); 'all' is the source's every-day version."""
+
+    def __init__(self, entry="11:00", sl=30, step=5, w=200, exit_="14:30", days="nonexp"):
+        self.e, self.sl, self.st, self.w, self.x, self.days = IDX(entry), sl, step, w, IDX(exit_), days
+
+    def on_day(self, ctx):
+        self.pairs, self.sl0 = {}, {}
+
+    def on_minute(self, ctx, m):
+        if m == self.e and ctx.expiries and (self.days == "all" or ctx.tdte(ctx.expiries[0]) >= 1):
+            e, k = ctx.expiries[0], ctx.atm(m)
+            if any(ctx.px(e, kk, o, m) is None for kk, o in ((k + self.w, "CE"), (k - self.w, "PE"), (k, "CE"), (k, "PE"))):
+                return
+            for o, kw in (("CE", k + self.w), ("PE", k - self.w)):
+                wing = ctx.open(e, kw, o, "B", 1, m, "wing")
+                short = ctx.open(e, k, o, "S", 1, m, "short")
+                self.sl0[id(short)] = short.sl = short.entry * (1 + self.sl / 100)
+                self.pairs[id(short)] = wing
+        elif m == self.x and ctx.legs:
+            ctx.close_all(m, "TIME")
+        elif ctx.legs:
+            for l in ctx.legs:
+                if l.side == "S" and (p := ctx.px(l.expiry, l.strike, l.opt, m)) is not None:
+                    l.sl = min(l.sl, self.sl0[id(l)] - self.st * max(0, math.floor((l.entry - p) / self.st)))
+
+    def on_stop(self, ctx, legs, m):
+        for l in legs:
+            w = self.pairs.get(id(l))
+            if w is not None and w in ctx.legs:
+                ctx.close(w, m, "wing out")
+
+
 def grids():
     g = {}
     g["GNG"] = [(f"GNG itm{i} sl{s} cap{c} skip{int(k)} noexp{int(n)}", GNG, dict(itm=i, sl=s, cap=c, skip=k, no_expiry=n))
@@ -254,13 +291,16 @@ def grids():
                  for e, s, t, w in itertools.product(("09:30", "10:15"), (0.25, 0.35), (0.625, 0.8), (100, 200))]
     g["ZH"] = [(f"ZH {sd} p{p} {e} t{t}", ZH, dict(side=sd, prem=p, entry=e, tgt=t))
                for sd, p, e, t in itertools.product(("fade", "trend"), (10, 20), ("13:00", "13:30", "14:00"), (3.0, 4.0))]
+    g["TS"] = [(f"TS {e} sl{s} st{st} w{w} {d}", TS, dict(entry=e, sl=s, step=st, w=w, days=d))
+               for e, s, st, w, d in itertools.product(("11:00", "10:00"), (30, 40), (5, 10), (200, 300), ("nonexp", "all"))]
+    g["TS"].append(("TS 11:00 sl30 st5 w600 all", TS, dict(w=600, days="all")))  # nearest to the source's naked straddle
     return g
 
 
 if __name__ == "__main__":
     a = [x for x in sys.argv[1:] if x != "--slip2"]
     only = set(a[a.index("--only") + 1:]) if "--only" in a else None
-    fams = [x for x in (a[:a.index("--only")] if only else a)] or ["GNG", "HC", "UFLY", "ZH"]
+    fams = [x for x in (a[:a.index("--only")] if only else a)] or ["GNG", "HC", "UFLY", "ZH", "TS"]
     out = json.load(open(OUT)) if os.path.exists(OUT) else {}
     days, f = load()
     for fam in fams:
