@@ -175,6 +175,10 @@ pub struct AtConfig {
     pub allowed_dates: Vec<u32>,
     /// Optional trend-conditioned entry, see `TrendCfg`.
     pub trend: Option<TrendCfg>,
+    /// On expiry days (trading DTE 0) skip the time exit and let open legs settle on the
+    /// 15:00-15:30 average (`settle::settlement_proxy`), as expiring index options do since
+    /// 7-Dec-2026. Needs `exec.eod_minute` 375. Other days use `exit_time` as usual.
+    pub hold_to_settlement: bool,
 }
 
 impl Default for AtConfig {
@@ -194,6 +198,7 @@ impl Default for AtConfig {
             sizing: SizingCfg::default(),
             allowed_dates: vec![],
             trend: None,
+            hold_to_settlement: false,
         }
     }
 }
@@ -241,6 +246,10 @@ pub struct AlgoTestStrategy {
     pub last_margin_1x: f64,
     /// leg `opt` values as configured ("T"/"TC" are resolved per day when `trend` is set)
     opt_tmpl: Vec<String>,
+    /// today is the expiry day and `hold_to_settlement` is on
+    settle_today: bool,
+    /// full-day spot bars, captured at the last minute for the settlement proxy
+    spot_day: Vec<core_types::SpotBar>,
 }
 
 impl AlgoTestStrategy {
@@ -264,6 +273,8 @@ impl AlgoTestStrategy {
             last_multiplier: 0,
             last_margin_1x: 0.0,
             opt_tmpl: cfg.legs.iter().map(|l| l.opt.clone()).collect(),
+            settle_today: false,
+            spot_day: vec![],
             cfg,
         })
     }
@@ -496,10 +507,15 @@ impl IntradayStrategy for AlgoTestStrategy {
         let wd_ok = self.cfg.weekdays.is_empty() || self.cfg.weekdays.contains(&meta.weekday);
         let date_ok = self.cfg.allowed_dates.is_empty() || self.cfg.allowed_dates.binary_search(&meta.trade_date).is_ok();
         self.active = dte_ok && wd_ok && date_ok;
+        self.settle_today = self.cfg.hold_to_settlement && meta.tdte == 0;
+        self.spot_day.clear();
         self.active
     }
 
     fn on_minute(&mut self, m: usize, mk: &MarketView, oms: &mut VirtualOms) {
+        if self.settle_today && m == core_types::MINUTES - 1 {
+            self.spot_day = mk.spot_history().to_vec();
+        }
         if !self.active || self.done {
             return;
         }
@@ -724,7 +740,7 @@ impl IntradayStrategy for AlgoTestStrategy {
         }
 
         // ---------------------------------------------------------------- exit time
-        if m >= self.exit_m {
+        if m >= self.exit_m && !self.settle_today {
             return self.exit_all(oms, "TIME");
         }
 
@@ -832,6 +848,9 @@ impl IntradayStrategy for AlgoTestStrategy {
     }
 
     fn on_day_end(&mut self, oms: &mut VirtualOms) {
+        if self.settle_today && self.spot_day.len() == core_types::MINUTES && !oms.open_ids().is_empty() {
+            oms.settle_expiry(crate::settle::settlement_proxy(&self.spot_day), "SETTLE");
+        }
         oms.square_off_all("EOD");
     }
 }
@@ -899,5 +918,28 @@ mod tests {
         let t = serde_json::json!({"from": "09:20", "min_pct": 1.0, "unit": "straddle"});
         assert_eq!(entered_with(25700.0, t.clone()).len(), 2);
         assert!(entered_with(25530.0, t).is_empty());
+    }
+
+    fn exits(hold: bool) -> Vec<(String, f64)> {
+        let cfg = serde_json::json!({"entry_time": "09:20", "exit_time": "15:15", "hold_to_settlement": hold,
+            "legs": [{"side": "sell", "opt": "PE", "strike": {"mode": "atm"}}, {"side": "buy", "opt": "PE", "strike": {"mode": "otm", "n": 2}}]});
+        let mut s = AlgoTestStrategy::from_value(cfg).unwrap();
+        let d = day(25500.0);
+        let ec = ExecConfig::default();
+        let mut oms = VirtualOms::new(&d, &ec);
+        s.on_day_start(&d.meta());
+        for m in 0..core_types::MINUTES {
+            oms.minute = m;
+            s.on_minute(m, &MarketView::new(&d, m), &mut oms);
+        }
+        s.on_day_end(&mut oms);
+        oms.positions.iter().map(|p| (p.exit_reason.clone().unwrap_or_default(), p.exit_price.unwrap_or(-1.0))).collect()
+    }
+
+    #[test]
+    fn hold_to_settlement_settles_on_expiry_only() {
+        // flat day at 25,500: both puts finish out of the money and settle at 0
+        assert_eq!(exits(true), vec![("SETTLE".to_string(), 0.0), ("SETTLE".to_string(), 0.0)]);
+        assert!(exits(false).iter().all(|(r, _)| r == "TIME"));
     }
 }

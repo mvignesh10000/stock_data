@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Account overlay for Rs 1 lakh (spec research/hunt/specs/risk_overlay.md): scores opt_engine daily series in sample
 (before 2024-07-01) and out of sample (from 2024-07-01), with and without a weekly kill switch, and joins "PK ... put" /
-"PK ... call" pairs from risk_halffly_pick into one series.
+"PK ... call" pairs from risk_halffly_pick into one series; "JN <config> @<index>" parts (round2_two_expiry) are summed into
+"JN <config>", one account trading each index on its own expiry day.
 
 Weekly kill switch: once the week's realised P&L is at or below -kill, no new trade until next Monday. It only uses P&L
 already booked before the day's 09:20 entry, so applying it to the daily series is exact for one trade a day.
-Usage: python3 research/hunt/risk_overlay.py results/hunt/risk_halffly.json [more.json ...] [--kill 4000] [--capital 100000] [--out path]
+Usage: python3 research/hunt/risk_overlay.py results/hunt/risk_halffly.json [more.json ...] [--kill 4000] [--capital 100000] [--from YYYYMMDD] [--out path]
 Writes results/hunt/risk_overlay.json, or --out path.
 """
 import collections, datetime as dt, json, os, sys
@@ -31,7 +32,18 @@ def kill_switch(rows, kill):
 
 def pairs(series):
     out = {}
+    joined = collections.defaultdict(dict)
     for name, rows in series.items():
+        if name.startswith("JN ") and " @" in name:
+            # one account trading several underlyings ("JN <config> @nifty" + "JN <config> @sensex"):
+            # P&L and margin add up by date; each part is also kept on its own
+            acc = joined[name.split(" @")[0]]
+            for d, p, m in rows:
+                a = acc.setdefault(d, [d, 0.0, 0])
+                a[1] += p
+                a[2] += m
+            out[name] = rows
+            continue
         if name.startswith("PK ") and name.endswith(" put") and name[:-4] + " call" in series:
             acc = {}
             for d, p, m in rows + series[name[:-4] + " call"]:
@@ -41,19 +53,21 @@ def pairs(series):
             out[name[:-4]] = sorted(acc.values())
         elif not name.startswith("PK "):
             out[name] = rows
+    out.update({k: sorted(v.values()) for k, v in joined.items()})
     return out
 
 
 def main():
     a = sys.argv[1:]
     opt = lambda k, v: float(a[a.index(k) + 1]) if k in a else v
-    kill, cap = opt("--kill", 4000), opt("--capital", 100_000)
+    kill, cap, start = opt("--kill", 4000), opt("--capital", 100_000), opt("--from", 0)
     files = [x for i, x in enumerate(a) if not x.startswith("--") and (i == 0 or not a[i - 1].startswith("--"))]
     series = {}
     for f in files:
         series.update(load(f))
     res = {}
     for name, rows in pairs(series).items():
+        rows = [x for x in rows if x[0] >= start]
         for tag, r in (("", rows), (f" kill{int(kill)}", kill_switch(rows, kill))):
             res[name + tag] = {blk: score([x for x in r if lo <= x[0] < hi], cap)
                                for blk, lo, hi in (("all", 0, 99999999), ("is", 0, SPLIT), ("oos", SPLIT, 99999999))}
