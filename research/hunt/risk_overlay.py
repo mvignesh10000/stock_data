@@ -6,7 +6,7 @@
 
 Weekly kill switch: once the week's realised P&L is at or below -kill, no new trade until next Monday. It only uses P&L
 already booked before the day's 09:20 entry, so applying it to the daily series is exact for one trade a day.
-Usage: python3 research/hunt/risk_overlay.py results/hunt/risk_halffly.json [more.json ...] [--kill 4000] [--capital 100000] [--from YYYYMMDD] [--out path]
+Usage: python3 research/hunt/risk_overlay.py results/hunt/risk_halffly.json [more.json ...] [--kill 4000] [--capital 100000] [--from YYYYMMDD] [--split YYYYMMDD] [--out path]
 Writes results/hunt/risk_overlay.json, or --out path.
 """
 import collections, datetime as dt, json, os, sys
@@ -57,10 +57,28 @@ def pairs(series):
     return out
 
 
+def book_stats(series, name, lo=SPLIT):
+    """For a "JN" book: correlation of its parts' P&L on days both traded, and the t-stat of the book's traded days from lo."""
+    parts = [dict((d, p) for d, p, m in r if p) for k, r in series.items() if k.startswith(name + " @")]
+    both = sorted(set(parts[0]).intersection(*parts[1:])) if len(parts) == 2 else []
+    corr = None
+    if len(both) > 2:
+        x, y = [parts[0][d] for d in both], [parts[1][d] for d in both]
+        mx, my = sum(x) / len(x), sum(y) / len(y)
+        sx, sy = sum((v - mx) ** 2 for v in x) ** 0.5, sum((v - my) ** 2 for v in y) ** 0.5
+        corr = round(sum((a - mx) * (b - my) for a, b in zip(x, y)) / (sx * sy), 3) if sx and sy else None
+    pnl = [sum(part.get(d, 0) for part in parts) for d in sorted({d for part in parts for d in part if d >= lo})]
+    n = len(pnl)
+    m = sum(pnl) / n if n else 0
+    sd = (sum((v - m) ** 2 for v in pnl) / (n - 1)) ** 0.5 if n > 1 else 0
+    return {"days_both_traded": len(both), "parts_corr_both_days": corr, "oos_traded_days": n,
+            "oos_tstat": round(m / sd * n ** 0.5, 2) if sd else None}
+
+
 def main():
     a = sys.argv[1:]
     opt = lambda k, v: float(a[a.index(k) + 1]) if k in a else v
-    kill, cap, start = opt("--kill", 4000), opt("--capital", 100_000), opt("--from", 0)
+    kill, cap, start, split = opt("--kill", 4000), opt("--capital", 100_000), opt("--from", 0), int(opt("--split", SPLIT))
     files = [x for i, x in enumerate(a) if not x.startswith("--") and (i == 0 or not a[i - 1].startswith("--"))]
     series = {}
     for f in files:
@@ -70,7 +88,9 @@ def main():
         rows = [x for x in rows if x[0] >= start]
         for tag, r in (("", rows), (f" kill{int(kill)}", kill_switch(rows, kill))):
             res[name + tag] = {blk: score([x for x in r if lo <= x[0] < hi], cap)
-                               for blk, lo, hi in (("all", 0, 99999999), ("is", 0, SPLIT), ("oos", SPLIT, 99999999))}
+                               for blk, lo, hi in (("all", 0, 99999999), ("is", 0, split), ("oos", split, 99999999))}
+        if name.startswith("JN ") and " @" not in name:
+            res[name]["book"] = book_stats(series, name, max(split, start))
     cols = ("per_month_pct", "worst_day_pct", "worst_week_pct", "max_dd_pct", "profitable_months", "peak_margin", "fits")
     print(f"{'series':40s} {'IS %/mo':>8s} " + " ".join(f"{c[:12]:>12s}" for c in cols) + "  (OOS)")
     for name, b in sorted(res.items(), key=lambda kv: -kv[1]["oos"].get("per_month_pct", -99)):
