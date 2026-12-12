@@ -36,3 +36,19 @@ research/sim/engine.py now has `STOP_SLIP` (default 0.01, the old hard-coded val
 - Part B: one table, rows = legs × days × costs × stop fill, columns = 2021-23, 2024-26 and the Quantsapp window, net and
   per trade. The naked, all-days, no-cost, at-level row in the Quantsapp window should land near Quantsapp's +₹1.34L; each
   step back to our setting shows what each difference costs.
+
+## Round-2 leads checked and not specced (12 Dec 2026)
+- Quantsapp library "Overnight credit spread 15:20-09:20" (sell the richer side's 0.20-delta Nifty weekly, wing 4 strikes
+  out, no stop): its own page shows 1 Oct 2025-30 Sep 2026, 242 trades, -Rs 9,066 before costs and -Rs 32,969 after
+  Rs 20/order and slippage (statutory charges not even included), PF 0.89. Agrees with the repo's finding that narrow
+  overnight spreads lose; nothing to add.
+- Quantsapp "Turn-of-month long futures": same window, 13 trades, -Rs 73,254 before costs, worst trade -Rs 52,260.
+  Dropped (loses, and 1 lot of futures needs well over Rs 1 lakh).
+- Quantsapp "Post-large-down-day rebound" (buy futures after a -2 % day, hold 5 sessions): +Rs 59,351 on 3 trades, one
+  of them +Rs 59,911. Too few trades to judge, and futures margin exceeds Rs 1 lakh.
+- Lemonn "Simple option selling, only 3 losing months since 2024" (YouTube rgqt2-EHtgw): naked Nifty OTM2 strangle
+  09:30-10:30 and ATM straddle 13:30-14:30 with 60 % leg stops, Sensex ATM straddle 13:30-14:30 with 35 % stops. Intraday
+  naked selling: needs about 2+ lakh margin and is the family rounds 9-11 found dies on costs. Not specced.
+- Reddit r/IndiaAlgoTrading, u/thippesh7 (tested 150+ Indian strategies on real costs): "Intraday option buying and
+  selling setups almost all die on costs" and exact-fill platform backtests "flatter almost everything". Matches what
+  this note found for Gap-and-Go and the trailing straddle.
