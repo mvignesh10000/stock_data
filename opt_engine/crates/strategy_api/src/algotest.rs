@@ -93,6 +93,25 @@ impl Default for LegCfg {
     }
 }
 
+/// Trend-conditioned entry (not an AlgoTest setting). At the entry time, r = spot / spot(`from`) - 1 in %.
+/// Enter only when |r| >= `min_pct` (and |r| <= `max_pct` when `max_pct` > 0) and the direction is allowed by `only`
+/// ("both" | "up" | "down"). Legs may then use opt "T" (the option whose SHORT gains if the move continues: PE after an
+/// up move, CE after a down move) or "TC" (the option whose LONG gains if it continues: CE after up, PE after down).
+#[derive(Clone, Debug, Serialize, Deserialize)]
+#[serde(default)]
+pub struct TrendCfg {
+    pub from: String,
+    pub min_pct: f64,
+    pub max_pct: f64,
+    pub only: String,
+}
+
+impl Default for TrendCfg {
+    fn default() -> Self {
+        TrendCfg { from: "09:20".into(), min_pct: 0.3, max_pct: 0.0, only: "both".into() }
+    }
+}
+
 #[derive(Clone, Debug, Serialize, Deserialize, Default)]
 #[serde(default)]
 pub struct OverallCfg {
@@ -151,6 +170,8 @@ pub struct AtConfig {
     pub sizing: SizingCfg,
     /// Manual activation calendar (e.g. VIX regime decided before the open). Empty = every day.
     pub allowed_dates: Vec<u32>,
+    /// Optional trend-conditioned entry, see `TrendCfg`.
+    pub trend: Option<TrendCfg>,
 }
 
 impl Default for AtConfig {
@@ -169,6 +190,7 @@ impl Default for AtConfig {
             overall: OverallCfg::default(),
             sizing: SizingCfg::default(),
             allowed_dates: vec![],
+            trend: None,
         }
     }
 }
@@ -214,6 +236,8 @@ pub struct AlgoTestStrategy {
     peak_mtm: f64,
     pub last_multiplier: u32,
     pub last_margin_1x: f64,
+    /// leg `opt` values as configured ("T"/"TC" are resolved per day when `trend` is set)
+    opt_tmpl: Vec<String>,
 }
 
 impl AlgoTestStrategy {
@@ -226,7 +250,6 @@ impl AlgoTestStrategy {
             entry_m: hhmm_to_idx(&cfg.entry_time),
             exit_m: hhmm_to_idx(&cfg.exit_time),
             noreent_m: hhmm_to_idx(&cfg.no_reentry_after),
-            cfg,
             active: false,
             done: false,
             entered: false,
@@ -237,6 +260,8 @@ impl AlgoTestStrategy {
             peak_mtm: 0.0,
             last_multiplier: 0,
             last_margin_1x: 0.0,
+            opt_tmpl: cfg.legs.iter().map(|l| l.opt.clone()).collect(),
+            cfg,
         })
     }
 
@@ -447,6 +472,9 @@ impl AlgoTestStrategy {
 
 impl IntradayStrategy for AlgoTestStrategy {
     fn on_day_start(&mut self, meta: &DayMetadata) -> bool {
+        for (l, o) in self.cfg.legs.iter_mut().zip(&self.opt_tmpl) {
+            l.opt = o.clone();
+        }
         self.legs = self
             .cfg
             .legs
@@ -478,6 +506,23 @@ impl IntradayStrategy for AlgoTestStrategy {
                 return;
             }
             self.entered = true;
+            if let Some(t) = self.cfg.trend.clone() {
+                let s0 = mk.spot_history()[hhmm_to_idx(&t.from).min(m)].close as f64;
+                let r = (mk.spot().close as f64 / s0 - 1.0) * 100.0;
+                let up = r > 0.0;
+                let dir_ok = t.only == "both" || (t.only == "up" && up) || (t.only == "down" && !up);
+                if s0 <= 0.0 || r.abs() < t.min_pct || (t.max_pct > 0.0 && r.abs() > t.max_pct) || !dir_ok {
+                    self.done = true;
+                    return;
+                }
+                for l in self.cfg.legs.iter_mut() {
+                    if l.opt == "T" {
+                        l.opt = if up { "PE" } else { "CE" }.into();
+                    } else if l.opt == "TC" {
+                        l.opt = if up { "CE" } else { "PE" }.into();
+                    }
+                }
+            }
             // strikes for all legs at entry time
             let mut strikes = vec![];
             for l in self.cfg.legs.clone() {
@@ -774,3 +819,56 @@ impl IntradayStrategy for AlgoTestStrategy {
     }
 }
 
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use core_types::{OhlcBar, SpotBar, TradingDayData};
+    use oms_simulator::ExecConfig;
+
+    fn day(end_spot: f32) -> TradingDayData {
+        let (min_strike, step, n) = (25000u32, 50u32, 21u32);
+        let spot: Vec<SpotBar> = (0..375)
+            .map(|m| {
+                let s = 25500.0 + (end_spot - 25500.0) * (m.min(165) as f32 / 165.0);
+                SpotBar { open: s, high: s, low: s, close: s }
+            })
+            .collect();
+        let bar = |p: f32| OhlcBar { open: p, high: p, low: p, close: p, volume: 1, oi: 1 };
+        let (mut calls, mut puts) = (vec![], vec![]);
+        for i in 0..n {
+            let k = (min_strike + i * step) as f32;
+            for sb in &spot {
+                calls.push(bar((sb.close - k).max(0.0) + 20.0));
+                puts.push(bar((k - sb.close).max(0.0) + 20.0));
+            }
+        }
+        TradingDayData { trade_date: 20261215, expiry_date: 20261215, dte: 0, expiry_rank: 0, weekday: 2, tdte: 0, strike_step: step, min_strike, n_strikes: n, spot, calls, puts }
+    }
+
+    fn entered(end_spot: f32) -> Vec<(u32, bool, Side)> {
+        let cfg = serde_json::json!({"entry_time": "12:00", "exit_time": "15:15", "trend": {"from": "09:20", "min_pct": 0.3},
+            "legs": [{"side": "sell", "opt": "T", "strike": {"mode": "atm"}}, {"side": "buy", "opt": "T", "strike": {"mode": "otm", "n": 1}}]});
+        let mut s = AlgoTestStrategy::from_value(cfg).unwrap();
+        let d = day(end_spot);
+        let ec = ExecConfig::default();
+        let mut oms = VirtualOms::new(&d, &ec);
+        s.on_day_start(&d.meta());
+        for m in 0..=hhmm_to_idx("12:00") {
+            oms.minute = m;
+            s.on_minute(m, &MarketView::new(&d, m), &mut oms);
+        }
+        oms.positions.iter().map(|p| (p.strike, p.is_call, p.side)).collect()
+    }
+
+    #[test]
+    fn trend_entry_resolves_direction() {
+        let mut up = entered(25700.0);
+        up.sort_by_key(|x| x.0);
+        assert_eq!(up, vec![(25650, false, Side::Buy), (25700, false, Side::Sell)]);
+        let mut dn = entered(25300.0);
+        dn.sort_by_key(|x| x.0);
+        assert_eq!(dn, vec![(25300, true, Side::Sell), (25350, true, Side::Buy)]);
+        assert!(entered(25550.0).is_empty());
+    }
+}
