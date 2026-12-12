@@ -97,6 +97,8 @@ impl Default for LegCfg {
 /// Enter only when |r| >= `min_pct` (and |r| <= `max_pct` when `max_pct` > 0) and the direction is allowed by `only`
 /// ("both" | "up" | "down"). Legs may then use opt "T" (the option whose SHORT gains if the move continues: PE after an
 /// up move, CE after a down move) or "TC" (the option whose LONG gains if it continues: CE after up, PE after down).
+/// `unit` "straddle": the move is measured as |spot - spot(`from`)| / ATM straddle at `from` (CE + PE close at the strike
+/// nearest spot(`from`)), i.e. in units of the move the market priced to expiry; `min_pct`/`max_pct` then hold that ratio.
 #[derive(Clone, Debug, Serialize, Deserialize)]
 #[serde(default)]
 pub struct TrendCfg {
@@ -104,11 +106,12 @@ pub struct TrendCfg {
     pub min_pct: f64,
     pub max_pct: f64,
     pub only: String,
+    pub unit: String, // "pct" | "straddle"
 }
 
 impl Default for TrendCfg {
     fn default() -> Self {
-        TrendCfg { from: "09:20".into(), min_pct: 0.3, max_pct: 0.0, only: "both".into() }
+        TrendCfg { from: "09:20".into(), min_pct: 0.3, max_pct: 0.0, only: "both".into(), unit: "pct".into() }
     }
 }
 
@@ -507,9 +510,23 @@ impl IntradayStrategy for AlgoTestStrategy {
             }
             self.entered = true;
             if let Some(t) = self.cfg.trend.clone() {
-                let s0 = mk.spot_history()[hhmm_to_idx(&t.from).min(m)].close as f64;
-                let r = (mk.spot().close as f64 / s0 - 1.0) * 100.0;
+                let k0 = hhmm_to_idx(&t.from).min(m);
+                let s0 = mk.spot_history()[k0].close as f64;
+                let mut r = (mk.spot().close as f64 / s0 - 1.0) * 100.0;
                 let up = r > 0.0;
+                if t.unit == "straddle" && s0 > 0.0 {
+                    let step = mk.strike_step() as f64;
+                    let k = ((s0 / step).round() * step) as u32;
+                    let st = match (mk.option_bar_at(k, true, k0), mk.option_bar_at(k, false, k0)) {
+                        (Some(c), Some(p)) => (c.close + p.close) as f64,
+                        _ => 0.0,
+                    };
+                    if st <= 0.0 {
+                        self.done = true;
+                        return;
+                    }
+                    r = (mk.spot().close as f64 - s0) / st;
+                }
                 let dir_ok = t.only == "both" || (t.only == "up" && up) || (t.only == "down" && !up);
                 if s0 <= 0.0 || r.abs() < t.min_pct || (t.max_pct > 0.0 && r.abs() > t.max_pct) || !dir_ok {
                     self.done = true;
@@ -847,7 +864,11 @@ mod tests {
     }
 
     fn entered(end_spot: f32) -> Vec<(u32, bool, Side)> {
-        let cfg = serde_json::json!({"entry_time": "12:00", "exit_time": "15:15", "trend": {"from": "09:20", "min_pct": 0.3},
+        entered_with(end_spot, serde_json::json!({"from": "09:20", "min_pct": 0.3}))
+    }
+
+    fn entered_with(end_spot: f32, trend: serde_json::Value) -> Vec<(u32, bool, Side)> {
+        let cfg = serde_json::json!({"entry_time": "12:00", "exit_time": "15:15", "trend": trend,
             "legs": [{"side": "sell", "opt": "T", "strike": {"mode": "atm"}}, {"side": "buy", "opt": "T", "strike": {"mode": "otm", "n": 1}}]});
         let mut s = AlgoTestStrategy::from_value(cfg).unwrap();
         let d = day(end_spot);
@@ -870,5 +891,13 @@ mod tests {
         dn.sort_by_key(|x| x.0);
         assert_eq!(dn, vec![(25300, true, Side::Sell), (25350, true, Side::Buy)]);
         assert!(entered(25550.0).is_empty());
+    }
+
+    #[test]
+    fn trend_entry_in_straddle_units() {
+        // 09:20 straddle is ~46 points; a 194-point move is ~4.2 straddles, a 29-point move ~0.6
+        let t = serde_json::json!({"from": "09:20", "min_pct": 1.0, "unit": "straddle"});
+        assert_eq!(entered_with(25700.0, t.clone()).len(), 2);
+        assert!(entered_with(25530.0, t).is_empty());
     }
 }
