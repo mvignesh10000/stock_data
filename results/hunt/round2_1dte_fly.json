@@ -1,0 +1,179 @@
+{
+ "spec": "round2_1dte_fly",
+ "configs": 24,
+ "note": "NIFTY day before expiry; gross-before-cost not available from the engine daily series",
+ "split": 20250101,
+ "capital": 100000,
+ "is_eligible_configs": 9,
+ "configs_passing_all_criteria_both_halves": [],
+ "configs_fitting_and_profitable_oos": 0,
+ "pick": {
+  "name": "D1 fly300 t1030 lsl50 sl1500",
+  "all": {
+   "trades": 259,
+   "per_month_pct": -0.4,
+   "worst_day_pct": -3.58,
+   "worst_week_pct": -3.58,
+   "max_dd_pct": 57.72,
+   "profitable_months": "21/61",
+   "peak_margin": 85866
+  },
+  "is": {
+   "trades": 161,
+   "per_month_pct": 0.62,
+   "worst_day_pct": -2.43,
+   "worst_week_pct": -2.43,
+   "max_dd_pct": 20.86,
+   "profitable_months": "17/38",
+   "peak_margin": 84754
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": -2.12,
+   "worst_day_pct": -3.58,
+   "worst_week_pct": -3.58,
+   "max_dd_pct": 47.63,
+   "profitable_months": "4/23",
+   "peak_margin": 85866
+  }
+ },
+ "best_oos_hindsight": {
+  "name": "D1 fly300 t1030 lsl30 sl1500",
+  "is": {
+   "trades": 161,
+   "per_month_pct": -0.06,
+   "worst_day_pct": -2.99,
+   "worst_week_pct": -2.99,
+   "max_dd_pct": 39.32,
+   "profitable_months": "14/38",
+   "peak_margin": 84754
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": -0.52,
+   "worst_day_pct": -2.86,
+   "worst_week_pct": -3.72,
+   "max_dd_pct": 22.14,
+   "profitable_months": "12/23",
+   "peak_margin": 85866
+  },
+  "all": {
+   "trades": 259,
+   "per_month_pct": -0.23,
+   "worst_day_pct": -2.99,
+   "worst_week_pct": -3.72,
+   "max_dd_pct": 47.67,
+   "profitable_months": "26/61",
+   "peak_margin": 85866
+  }
+ },
+ "top5_by_is": [
+  {
+   "name": "D1 fly300 t1030 lsl50 sl1500",
+   "is": {
+    "trades": 161,
+    "per_month_pct": 0.62,
+    "worst_day_pct": -2.43,
+    "worst_week_pct": -2.43,
+    "max_dd_pct": 20.86,
+    "profitable_months": "17/38",
+    "peak_margin": 84754
+   },
+   "oos": {
+    "trades": 98,
+    "per_month_pct": -2.12,
+    "worst_day_pct": -3.58,
+    "worst_week_pct": -3.58,
+    "max_dd_pct": 47.63,
+    "profitable_months": "4/23",
+    "peak_margin": 85866
+   }
+  },
+  {
+   "name": "D1 condor100x300 t1030 lsl50 sl1500",
+   "is": {
+    "trades": 161,
+    "per_month_pct": 0.13,
+    "worst_day_pct": -2.38,
+    "worst_week_pct": -2.38,
+    "max_dd_pct": 19.16,
+    "profitable_months": "15/38",
+    "peak_margin": 78059
+   },
+   "oos": {
+    "trades": 98,
+    "per_month_pct": -1.83,
+    "worst_day_pct": -2.49,
+    "worst_week_pct": -2.49,
+    "max_dd_pct": 41.77,
+    "profitable_months": "5/23",
+    "peak_margin": 79171
+   }
+  },
+  {
+   "name": "D1 fly300 t1030 lsl30 sl1500",
+   "is": {
+    "trades": 161,
+    "per_month_pct": -0.06,
+    "worst_day_pct": -2.99,
+    "worst_week_pct": -2.99,
+    "max_dd_pct": 39.32,
+    "profitable_months": "14/38",
+    "peak_margin": 84754
+   },
+   "oos": {
+    "trades": 98,
+    "per_month_pct": -0.52,
+    "worst_day_pct": -2.86,
+    "worst_week_pct": -3.72,
+    "max_dd_pct": 22.14,
+    "profitable_months": "12/23",
+    "peak_margin": 85866
+   }
+  },
+  {
+   "name": "D1 condor100x300 t0920 lsl30 sl1500",
+   "is": {
+    "trades": 161,
+    "per_month_pct": -0.21,
+    "worst_day_pct": -2.63,
+    "worst_week_pct": -2.63,
+    "max_dd_pct": 39.06,
+    "profitable_months": "12/38",
+    "peak_margin": 78102
+   },
+   "oos": {
+    "trades": 97,
+    "per_month_pct": -0.83,
+    "worst_day_pct": -2.82,
+    "worst_week_pct": -4.01,
+    "max_dd_pct": 30.65,
+    "profitable_months": "10/23",
+    "peak_margin": 79135
+   }
+  },
+  {
+   "name": "D1 condor100x300 t0920 lsl50 sl1500",
+   "is": {
+    "trades": 161,
+    "per_month_pct": -0.23,
+    "worst_day_pct": -2.32,
+    "worst_week_pct": -2.32,
+    "max_dd_pct": 23.76,
+    "profitable_months": "15/38",
+    "peak_margin": 78102
+   },
+   "oos": {
+    "trades": 97,
+    "per_month_pct": -1.99,
+    "worst_day_pct": -3.06,
+    "worst_week_pct": -3.66,
+    "max_dd_pct": 47.68,
+    "profitable_months": "6/23",
+    "peak_margin": 79135
+   }
+  }
+ ],
+ "cells_profitable_oos": "0/24",
+ "killed_by_spec_rule": true
+}

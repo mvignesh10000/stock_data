@@ -1,0 +1,96 @@
+{
+ "dte0": {
+  "pick": "R2B nifty d0 t1230 z0.7 itm1 sl35",
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "worst_week_pct": -2.82,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "peak_margin": 0
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "worst_week_pct": -2.41,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "peak_margin": 0
+  },
+  "oos_tstat": 1.67,
+  "neighbours_oos_pct_per_month": {
+   "R2B nifty d0 t1130 z0.7 itm1 sl35": 2.52,
+   "R2B nifty d0 t1230 z0.5 itm1 sl35": 2.15,
+   "R2B nifty d0 t1330 z0.7 itm1 sl35": 0.77,
+   "R2B nifty d0 t1230 z0.7 atm sl35": 0.89,
+   "R2B nifty d0 t1230 z0.7 itm1 sl60": 1.79
+  },
+  "neighbours_positive": "5/5",
+  "sensex_same_params": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "worst_week_pct": -2.09,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "peak_margin": 0
+  },
+  "pass": false
+ },
+ "dte1": {
+  "pick": "R2B nifty d1 t1330 z0.5 atm sl35",
+  "is": {
+   "trades": 65,
+   "per_month_pct": 0.2,
+   "worst_day_pct": -2.82,
+   "worst_week_pct": -2.82,
+   "max_dd_pct": 19.58,
+   "profitable_months": "16/38",
+   "peak_margin": 0
+  },
+  "oos": {
+   "trades": 27,
+   "per_month_pct": -0.2,
+   "worst_day_pct": -3.06,
+   "worst_week_pct": -3.06,
+   "max_dd_pct": 12.12,
+   "profitable_months": "6/23",
+   "peak_margin": 0
+  },
+  "oos_tstat": -0.5,
+  "neighbours_oos_pct_per_month": {
+   "R2B nifty d1 t1230 z0.5 atm sl35": 0.3,
+   "R2B nifty d1 t1330 z0.3 atm sl35": -0.54,
+   "R2B nifty d1 t1330 z0.7 atm sl35": 0.02,
+   "R2B nifty d1 t1330 z0.5 itm1 sl35": -0.01,
+   "R2B nifty d1 t1330 z0.5 atm sl60": -0.23
+  },
+  "neighbours_positive": "2/5",
+  "sensex_same_params": {
+   "trades": 22,
+   "per_month_pct": -1.94,
+   "worst_day_pct": -3.88,
+   "worst_week_pct": -3.88,
+   "max_dd_pct": 26.22,
+   "profitable_months": "1/15",
+   "peak_margin": 0
+  },
+  "pass": false
+ },
+ "joined": {
+  "oos": {
+   "trades": 69,
+   "per_month_pct": 1.88,
+   "worst_day_pct": -3.06,
+   "worst_week_pct": -4.79,
+   "max_dd_pct": 22.82,
+   "profitable_months": "12/23",
+   "peak_margin": 0
+  },
+  "oos_tstat": 1.42
+ },
+ "cells_fitting_and_profitable_oos": 49,
+ "cells_total": 144
+}

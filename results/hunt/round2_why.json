@@ -1,0 +1,1070 @@
+{
+ "A_gap_and_go": {
+  "match": {
+   "audit_trades": 182,
+   "sim_trades": 207,
+   "both": 155,
+   "same_side": 155,
+   "same_strike": 155,
+   "same_exit_reason": 155,
+   "mean_entry_diff": 0.66,
+   "audit_net_on_both": 77783,
+   "sim_gross_on_both": 78949,
+   "audit_net_only_audit": 10155,
+   "sim_gross_only_sim": -9074,
+   "audit_yearly": {
+    "2024": 41371,
+    "2025": 30036,
+    "2026": 16532
+   },
+   "sim_gross_yearly": {
+    "2024": 45313,
+    "2025": 15033,
+    "2026": 9530
+   },
+   "only_audit": [
+    {
+     "date": 20240304,
+     "gap": 0.27,
+     "opt": "CE",
+     "entry_time": "10:40",
+     "net": -3226
+    },
+    {
+     "date": 20250103,
+     "gap": -0.15,
+     "opt": "PE",
+     "entry_time": "09:52",
+     "net": -2169
+    },
+    {
+     "date": 20250211,
+     "gap": -0.14,
+     "opt": "PE",
+     "entry_time": "09:56",
+     "net": 9950
+    },
+    {
+     "date": 20250212,
+     "gap": -0.14,
+     "opt": "PE",
+     "entry_time": "09:50",
+     "net": -427
+    },
+    {
+     "date": 20250305,
+     "gap": 0.22,
+     "opt": "CE",
+     "entry_time": "09:48",
+     "net": 2971
+    },
+    {
+     "date": 20250313,
+     "gap": 0.18,
+     "opt": "CE",
+     "entry_time": "09:56",
+     "net": 28
+    },
+    {
+     "date": 20250402,
+     "gap": 0.14,
+     "opt": "CE",
+     "entry_time": "10:53",
+     "net": -1225
+    },
+    {
+     "date": 20250502,
+     "gap": 0.41,
+     "opt": "CE",
+     "entry_time": "09:56",
+     "net": -6654
+    },
+    {
+     "date": 20250611,
+     "gap": 0.03,
+     "opt": "CE",
+     "entry_time": "10:00",
+     "net": 1887
+    },
+    {
+     "date": 20250620,
+     "gap": 0.28,
+     "opt": "CE",
+     "entry_time": "09:48",
+     "net": 9972
+    },
+    {
+     "date": 20250714,
+     "gap": -0.12,
+     "opt": "PE",
+     "entry_time": "11:29",
+     "net": -1479
+    },
+    {
+     "date": 20250716,
+     "gap": -0.14,
+     "opt": "PE",
+     "entry_time": "10:47",
+     "net": -2962
+    },
+    {
+     "date": 20250724,
+     "gap": -0.03,
+     "opt": "PE",
+     "entry_time": "09:50",
+     "net": 6310
+    },
+    {
+     "date": 20250805,
+     "gap": -0.04,
+     "opt": "PE",
+     "entry_time": "09:51",
+     "net": -2075
+    },
+    {
+     "date": 20250822,
+     "gap": -0.13,
+     "opt": "PE",
+     "entry_time": "10:18",
+     "net": 2116
+    },
+    {
+     "date": 20250919,
+     "gap": -0.12,
+     "opt": "PE",
+     "entry_time": "10:00",
+     "net": -1548
+    },
+    {
+     "date": 20251006,
+     "gap": 0.11,
+     "opt": "CE",
+     "entry_time": "09:51",
+     "net": 8549
+    },
+    {
+     "date": 20251007,
+     "gap": 0.18,
+     "opt": "CE",
+     "entry_time": "09:48",
+     "net": -599
+    },
+    {
+     "date": 20251110,
+     "gap": 0.27,
+     "opt": "CE",
+     "entry_time": "09:52",
+     "net": -469
+    },
+    {
+     "date": 20251118,
+     "gap": -0.25,
+     "opt": "PE",
+     "entry_time": "09:50",
+     "net": -1252
+    }
+   ],
+   "only_sim": [
+    {
+     "date": 20240302,
+     "opt": "CE",
+     "entry_m": 31,
+     "gross": -276
+    },
+    {
+     "date": 20260325,
+     "opt": "CE",
+     "entry_m": 39,
+     "gross": 168
+    },
+    {
+     "date": 20260327,
+     "opt": "PE",
+     "entry_m": 42,
+     "gross": 5184
+    },
+    {
+     "date": 20260402,
+     "opt": "PE",
+     "entry_m": 37,
+     "gross": -7477
+    },
+    {
+     "date": 20260408,
+     "opt": "CE",
+     "entry_m": 32,
+     "gross": 1306
+    },
+    {
+     "date": 20260410,
+     "opt": "CE",
+     "entry_m": 32,
+     "gross": -1274
+    },
+    {
+     "date": 20260415,
+     "opt": "CE",
+     "entry_m": 51,
+     "gross": -1382
+    },
+    {
+     "date": 20260422,
+     "opt": "PE",
+     "entry_m": 31,
+     "gross": -2403
+    },
+    {
+     "date": 20260427,
+     "opt": "CE",
+     "entry_m": 31,
+     "gross": -2024
+    },
+    {
+     "date": 20260429,
+     "opt": "CE",
+     "entry_m": 32,
+     "gross": 2676
+    },
+    {
+     "date": 20260430,
+     "opt": "PE",
+     "entry_m": 46,
+     "gross": -1097
+    },
+    {
+     "date": 20260505,
+     "opt": "PE",
+     "entry_m": 60,
+     "gross": -149
+    },
+    {
+     "date": 20260511,
+     "opt": "PE",
+     "entry_m": 64,
+     "gross": -4302
+    },
+    {
+     "date": 20260512,
+     "opt": "PE",
+     "entry_m": 73,
+     "gross": 15302
+    },
+    {
+     "date": 20260518,
+     "opt": "PE",
+     "entry_m": 33,
+     "gross": -2758
+    },
+    {
+     "date": 20260519,
+     "opt": "CE",
+     "entry_m": 90,
+     "gross": -1835
+    },
+    {
+     "date": 20260522,
+     "opt": "CE",
+     "entry_m": 37,
+     "gross": -1385
+    },
+    {
+     "date": 20260525,
+     "opt": "CE",
+     "entry_m": 91,
+     "gross": 1890
+    },
+    {
+     "date": 20260603,
+     "opt": "PE",
+     "entry_m": 40,
+     "gross": -698
+    },
+    {
+     "date": 20260615,
+     "opt": "CE",
+     "entry_m": 31,
+     "gross": -1110
+    }
+   ],
+   "biggest_diffs": [
+    {
+     "date": 20241223,
+     "audit_net": -2204,
+     "sim_gross": -3877,
+     "audit": [
+      259.91,
+      227.17,
+      "TRAIL",
+      "11:59"
+     ],
+     "sim": [
+      379.33,
+      319.68,
+      "TRAIL",
+      187
+     ]
+    },
+    {
+     "date": 20250512,
+     "audit_net": 18320,
+     "sim_gross": 16751,
+     "audit": [
+      244.24,
+      527.67,
+      "TIME",
+      "15:15"
+     ],
+     "sim": [
+      244.24,
+      501.95,
+      "TIME",
+      359
+     ]
+    },
+    {
+     "date": 20260306,
+     "audit_net": 7880,
+     "sim_gross": 6559,
+     "audit": [
+      297.5,
+      420.18,
+      "TIME",
+      "15:15"
+     ],
+     "sim": [
+      297.5,
+      398.4,
+      "TIME",
+      359
+     ]
+    },
+    {
+     "date": 20240603,
+     "audit_net": 6031,
+     "sim_gross": 4840,
+     "audit": [
+      377.58,
+      471.93,
+      "TIME",
+      "15:15"
+     ],
+     "sim": [
+      378.78,
+      453.25,
+      "TIME",
+      359
+     ]
+    },
+    {
+     "date": 20251208,
+     "audit_net": 10186,
+     "sim_gross": 9107,
+     "audit": [
+      150.0,
+      307.94,
+      "TIME",
+      "15:15"
+     ],
+     "sim": [
+      150.0,
+      290.11,
+      "TIME",
+      359
+     ]
+    },
+    {
+     "date": 20260318,
+     "audit_net": 169,
+     "sim_gross": 1056,
+     "audit": [
+      315.47,
+      319.38,
+      "TIME",
+      "15:15"
+     ],
+     "sim": [
+      315.47,
+      331.72,
+      "TIME",
+      359
+     ]
+    },
+    {
+     "date": 20240321,
+     "audit_net": -864,
+     "sim_gross": -115,
+     "audit": [
+      143.44,
+      131.12,
+      "TRAIL",
+      "11:40"
+     ],
+     "sim": [
+      133.63,
+      131.87,
+      "TRAIL",
+      144
+     ]
+    },
+    {
+     "date": 20241119,
+     "audit_net": -1542,
+     "sim_gross": -2226,
+     "audit": [
+      194.14,
+      171.48,
+      "TRAIL",
+      "12:46"
+     ],
+     "sim": [
+      192.59,
+      158.34,
+      "TRAIL",
+      94
+     ]
+    },
+    {
+     "date": 20240726,
+     "audit_net": 17430,
+     "sim_gross": 18105,
+     "audit": [
+      237.54,
+      507.24,
+      "TIME",
+      "15:15"
+     ],
+     "sim": [
+      237.89,
+      516.43,
+      "TIME",
+      359
+     ]
+    },
+    {
+     "date": 20260319,
+     "audit_net": 10428,
+     "sim_gross": 9755,
+     "audit": [
+      336.14,
+      498.15,
+      "TIME",
+      "15:15"
+     ],
+     "sim": [
+      336.14,
+      486.21,
+      "TIME",
+      359
+     ]
+    },
+    {
+     "date": 20240923,
+     "audit_net": -1922,
+     "sim_gross": -2528,
+     "audit": [
+      262.11,
+      233.72,
+      "TIME",
+      "15:15"
+     ],
+     "sim": [
+      263.06,
+      224.18,
+      "TIME",
+      359
+     ]
+    },
+    {
+     "date": 20251029,
+     "audit_net": 786,
+     "sim_gross": 242,
+     "audit": [
+      283.68,
+      297.05,
+      "TIME",
+      "15:15"
+     ],
+     "sim": [
+      283.68,
+      287.41,
+      "TIME",
+      359
+     ]
+    },
+    {
+     "date": 20251231,
+     "audit_net": 5559,
+     "sim_gross": 5016,
+     "audit": [
+      219.17,
+      305.94,
+      "TIME",
+      "15:15"
+     ],
+     "sim": [
+      219.17,
+      296.34,
+      "TIME",
+      359
+     ]
+    },
+    {
+     "date": 20241014,
+     "audit_net": -922,
+     "sim_gross": -1454,
+     "audit": [
+      244.84,
+      231.82,
+      "TIME",
+      "15:15"
+     ],
+     "sim": [
+      245.75,
+      223.38,
+      "TIME",
+      359
+     ]
+    },
+    {
+     "date": 20251001,
+     "audit_net": 6624,
+     "sim_gross": 6106,
+     "audit": [
+      236.19,
+      339.41,
+      "TIME",
+      "15:15"
+     ],
+     "sim": [
+      236.19,
+      330.12,
+      "TIME",
+      359
+     ]
+    }
+   ]
+  },
+  "source_light": {
+   "2021-23": {
+    "trades": 187,
+    "net": 15266,
+    "per_trade": 82,
+    "worst_day": -5336
+   },
+   "2024-26": {
+    "trades": 207,
+    "net": 52845,
+    "per_trade": 255,
+    "worst_day": -7566
+   },
+   "qs_window": {
+    "trades": 85,
+    "net": 3451,
+    "per_trade": 41,
+    "worst_day": -7566
+   }
+  },
+  "source_engine": {
+   "2021-23": {
+    "trades": 187,
+    "net": 8237,
+    "per_trade": 44,
+    "worst_day": -5452
+   },
+   "2024-26": {
+    "trades": 207,
+    "net": 28692,
+    "per_trade": 139,
+    "worst_day": -7728
+   },
+   "qs_window": {
+    "trades": 85,
+    "net": -6397,
+    "per_trade": -75,
+    "worst_day": -7728
+   }
+  }
+ },
+ "B_trail_straddle": {
+  "TS w0 all cost-engine stopslip0.01": {
+   "2021-23": {
+    "trades": 526,
+    "net": -30402,
+    "per_trade": -58,
+    "worst_day": -4805
+   },
+   "2024-26": {
+    "trades": 704,
+    "net": -15619,
+    "per_trade": -22,
+    "worst_day": -6462
+   },
+   "qs_window": {
+    "trades": 246,
+    "net": 22969,
+    "per_trade": 93,
+    "worst_day": -6462
+   }
+  },
+  "TS w0 all cost-engine stopslip0.0": {
+   "2021-23": {
+    "trades": 526,
+    "net": 8667,
+    "per_trade": 16,
+    "worst_day": -4498
+   },
+   "2024-26": {
+    "trades": 704,
+    "net": 50640,
+    "per_trade": 72,
+    "worst_day": -6149
+   },
+   "qs_window": {
+    "trades": 246,
+    "net": 45100,
+    "per_trade": 183,
+    "worst_day": -6149
+   }
+  },
+  "TS w0 all cost-none stopslip0.01": {
+   "2021-23": {
+    "trades": 526,
+    "net": 100723,
+    "per_trade": 191,
+    "worst_day": -4688
+   },
+   "2024-26": {
+    "trades": 704,
+    "net": 152870,
+    "per_trade": 217,
+    "worst_day": -6345
+   },
+   "qs_window": {
+    "trades": 246,
+    "net": 90280,
+    "per_trade": 367,
+    "worst_day": -6345
+   }
+  },
+  "TS w0 all cost-none stopslip0.0": {
+   "2021-23": {
+    "trades": 526,
+    "net": 138807,
+    "per_trade": 264,
+    "worst_day": -4379
+   },
+   "2024-26": {
+    "trades": 704,
+    "net": 218605,
+    "per_trade": 311,
+    "worst_day": -6030
+   },
+   "qs_window": {
+    "trades": 246,
+    "net": 111997,
+    "per_trade": 455,
+    "worst_day": -6030
+   }
+  },
+  "TS w0 nonexp cost-engine stopslip0.01": {
+   "2021-23": {
+    "trades": 415,
+    "net": -48460,
+    "per_trade": -117,
+    "worst_day": -4805
+   },
+   "2024-26": {
+    "trades": 556,
+    "net": -49668,
+    "per_trade": -89,
+    "worst_day": -6462
+   },
+   "qs_window": {
+    "trades": 194,
+    "net": -8,
+    "per_trade": 0,
+    "worst_day": -6462
+   }
+  },
+  "TS w0 nonexp cost-engine stopslip0.0": {
+   "2021-23": {
+    "trades": 415,
+    "net": -14634,
+    "per_trade": -35,
+    "worst_day": -4498
+   },
+   "2024-26": {
+    "trades": 556,
+    "net": 8302,
+    "per_trade": 15,
+    "worst_day": -6149
+   },
+   "qs_window": {
+    "trades": 194,
+    "net": 19186,
+    "per_trade": 99,
+    "worst_day": -6149
+   }
+  },
+  "TS w0 nonexp cost-none stopslip0.01": {
+   "2021-23": {
+    "trades": 415,
+    "net": 55788,
+    "per_trade": 134,
+    "worst_day": -4688
+   },
+   "2024-26": {
+    "trades": 556,
+    "net": 97771,
+    "per_trade": 176,
+    "worst_day": -6345
+   },
+   "qs_window": {
+    "trades": 194,
+    "net": 57802,
+    "per_trade": 298,
+    "worst_day": -6345
+   }
+  },
+  "TS w0 nonexp cost-none stopslip0.0": {
+   "2021-23": {
+    "trades": 415,
+    "net": 88757,
+    "per_trade": 214,
+    "worst_day": -4379
+   },
+   "2024-26": {
+    "trades": 556,
+    "net": 155232,
+    "per_trade": 279,
+    "worst_day": -6030
+   },
+   "qs_window": {
+    "trades": 194,
+    "net": 76605,
+    "per_trade": 395,
+    "worst_day": -6030
+   }
+  },
+  "TS w0 exp cost-engine stopslip0.01": {
+   "2021-23": {
+    "trades": 111,
+    "net": 18058,
+    "per_trade": 163,
+    "worst_day": -1723
+   },
+   "2024-26": {
+    "trades": 148,
+    "net": 34048,
+    "per_trade": 230,
+    "worst_day": -3227
+   },
+   "qs_window": {
+    "trades": 52,
+    "net": 22977,
+    "per_trade": 442,
+    "worst_day": -2394
+   }
+  },
+  "TS w0 exp cost-engine stopslip0.0": {
+   "2021-23": {
+    "trades": 111,
+    "net": 23301,
+    "per_trade": 210,
+    "worst_day": -1625
+   },
+   "2024-26": {
+    "trades": 148,
+    "net": 42338,
+    "per_trade": 286,
+    "worst_day": -3077
+   },
+   "qs_window": {
+    "trades": 52,
+    "net": 25914,
+    "per_trade": 498,
+    "worst_day": -2259
+   }
+  },
+  "TS w0 exp cost-none stopslip0.01": {
+   "2021-23": {
+    "trades": 111,
+    "net": 44935,
+    "per_trade": 405,
+    "worst_day": -1621
+   },
+   "2024-26": {
+    "trades": 148,
+    "net": 55098,
+    "per_trade": 372,
+    "worst_day": -3121
+   },
+   "qs_window": {
+    "trades": 52,
+    "net": 32478,
+    "per_trade": 625,
+    "worst_day": -2290
+   }
+  },
+  "TS w0 exp cost-none stopslip0.0": {
+   "2021-23": {
+    "trades": 111,
+    "net": 50050,
+    "per_trade": 451,
+    "worst_day": -1523
+   },
+   "2024-26": {
+    "trades": 148,
+    "net": 63373,
+    "per_trade": 428,
+    "worst_day": -2971
+   },
+   "qs_window": {
+    "trades": 52,
+    "net": 35392,
+    "per_trade": 681,
+    "worst_day": -2154
+   }
+  },
+  "TS w300 all cost-engine stopslip0.01": {
+   "2021-23": {
+    "trades": 524,
+    "net": -135580,
+    "per_trade": -259,
+    "worst_day": -3339
+   },
+   "2024-26": {
+    "trades": 702,
+    "net": -181993,
+    "per_trade": -259,
+    "worst_day": -3729
+   },
+   "qs_window": {
+    "trades": 246,
+    "net": -44309,
+    "per_trade": -180,
+    "worst_day": -3169
+   }
+  },
+  "TS w300 all cost-engine stopslip0.0": {
+   "2021-23": {
+    "trades": 524,
+    "net": -96599,
+    "per_trade": -184,
+    "worst_day": -3033
+   },
+   "2024-26": {
+    "trades": 702,
+    "net": -115993,
+    "per_trade": -165,
+    "worst_day": -3471
+   },
+   "qs_window": {
+    "trades": 246,
+    "net": -22178,
+    "per_trade": -90,
+    "worst_day": -2856
+   }
+  },
+  "TS w300 all cost-none stopslip0.01": {
+   "2021-23": {
+    "trades": 524,
+    "net": 63443,
+    "per_trade": 121,
+    "worst_day": -2972
+   },
+   "2024-26": {
+    "trades": 702,
+    "net": 89623,
+    "per_trade": 128,
+    "worst_day": -3123
+   },
+   "qs_window": {
+    "trades": 246,
+    "net": 59126,
+    "per_trade": 240,
+    "worst_day": -2796
+   }
+  },
+  "TS w300 all cost-none stopslip0.0": {
+   "2021-23": {
+    "trades": 524,
+    "net": 101437,
+    "per_trade": 194,
+    "worst_day": -2663
+   },
+   "2024-26": {
+    "trades": 702,
+    "net": 155097,
+    "per_trade": 221,
+    "worst_day": -2867
+   },
+   "qs_window": {
+    "trades": 246,
+    "net": 80843,
+    "per_trade": 329,
+    "worst_day": -2481
+   }
+  },
+  "TS w300 nonexp cost-engine stopslip0.01": {
+   "2021-23": {
+    "trades": 414,
+    "net": -136371,
+    "per_trade": -329,
+    "worst_day": -3339
+   },
+   "2024-26": {
+    "trades": 554,
+    "net": -191189,
+    "per_trade": -345,
+    "worst_day": -3729
+   },
+   "qs_window": {
+    "trades": 194,
+    "net": -57836,
+    "per_trade": -298,
+    "worst_day": -3169
+   }
+  },
+  "TS w300 nonexp cost-engine stopslip0.0": {
+   "2021-23": {
+    "trades": 414,
+    "net": -102593,
+    "per_trade": -248,
+    "worst_day": -3033
+   },
+   "2024-26": {
+    "trades": 554,
+    "net": -133479,
+    "per_trade": -241,
+    "worst_day": -3471
+   },
+   "qs_window": {
+    "trades": 194,
+    "net": -38642,
+    "per_trade": -199,
+    "worst_day": -2856
+   }
+  },
+  "TS w300 nonexp cost-none stopslip0.01": {
+   "2021-23": {
+    "trades": 414,
+    "net": 22678,
+    "per_trade": 55,
+    "worst_day": -2972
+   },
+   "2024-26": {
+    "trades": 554,
+    "net": 41551,
+    "per_trade": 75,
+    "worst_day": -3123
+   },
+   "qs_window": {
+    "trades": 194,
+    "net": 29910,
+    "per_trade": 154,
+    "worst_day": -2796
+   }
+  },
+  "TS w300 nonexp cost-none stopslip0.0": {
+   "2021-23": {
+    "trades": 414,
+    "net": 55598,
+    "per_trade": 134,
+    "worst_day": -2663
+   },
+   "2024-26": {
+    "trades": 554,
+    "net": 98751,
+    "per_trade": 178,
+    "worst_day": -2867
+   },
+   "qs_window": {
+    "trades": 194,
+    "net": 48714,
+    "per_trade": 251,
+    "worst_day": -2481
+   }
+  },
+  "TS w300 exp cost-engine stopslip0.01": {
+   "2021-23": {
+    "trades": 110,
+    "net": 790,
+    "per_trade": 7,
+    "worst_day": -1835
+   },
+   "2024-26": {
+    "trades": 148,
+    "net": 9196,
+    "per_trade": 62,
+    "worst_day": -2363
+   },
+   "qs_window": {
+    "trades": 52,
+    "net": 13527,
+    "per_trade": 260,
+    "worst_day": -2352
+   }
+  },
+  "TS w300 exp cost-engine stopslip0.0": {
+   "2021-23": {
+    "trades": 110,
+    "net": 5994,
+    "per_trade": 54,
+    "worst_day": -1737
+   },
+   "2024-26": {
+    "trades": 148,
+    "net": 17486,
+    "per_trade": 118,
+    "worst_day": -2255
+   },
+   "qs_window": {
+    "trades": 52,
+    "net": 16464,
+    "per_trade": 317,
+    "worst_day": -2217
+   }
+  },
+  "TS w300 exp cost-none stopslip0.01": {
+   "2021-23": {
+    "trades": 110,
+    "net": 40764,
+    "per_trade": 371,
+    "worst_day": -1611
+   },
+   "2024-26": {
+    "trades": 148,
+    "net": 48072,
+    "per_trade": 325,
+    "worst_day": -2137
+   },
+   "qs_window": {
+    "trades": 52,
+    "net": 29216,
+    "per_trade": 562,
+    "worst_day": -2124
+   }
+  },
+  "TS w300 exp cost-none stopslip0.0": {
+   "2021-23": {
+    "trades": 110,
+    "net": 45840,
+    "per_trade": 417,
+    "worst_day": -1514
+   },
+   "2024-26": {
+    "trades": 148,
+    "net": 56347,
+    "per_trade": 381,
+    "worst_day": -2028
+   },
+   "qs_window": {
+    "trades": 52,
+    "net": 32129,
+    "per_trade": 618,
+    "worst_day": -1988
+   }
+  }
+ }
+}

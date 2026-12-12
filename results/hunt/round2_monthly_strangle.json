@@ -1,0 +1,42 @@
+{
+ "spec": "round2_monthly_strangle",
+ "configs": 16,
+ "note": "Python simulator, proxy contracts (store holds only the nearest two weekly expiries); approximate SPAN",
+ "split": 20250101,
+ "capital": 100000,
+ "is_eligible_configs": 0,
+ "configs_passing_all_criteria_both_halves": [],
+ "configs_fitting_and_profitable_oos": 0,
+ "pick": null,
+ "best_oos_hindsight": {
+  "name": "MSTR d0.15 dmax0.35 adj3 09:30",
+  "is": {
+   "trades": 633,
+   "per_month_pct": -2.02,
+   "worst_day_pct": -27.84,
+   "worst_week_pct": -25.8,
+   "max_dd_pct": 88.08,
+   "profitable_months": "10/38",
+   "peak_margin": 253688
+  },
+  "oos": {
+   "trades": 451,
+   "per_month_pct": 3.84,
+   "worst_day_pct": -12.35,
+   "worst_week_pct": -11.41,
+   "max_dd_pct": 31.95,
+   "profitable_months": "19/23",
+   "peak_margin": 223597
+  },
+  "all": {
+   "trades": 1084,
+   "per_month_pct": 0.15,
+   "worst_day_pct": -27.84,
+   "worst_week_pct": -25.8,
+   "max_dd_pct": 88.71,
+   "profitable_months": "29/61",
+   "peak_margin": 253688
+  }
+ },
+ "top5_by_is": []
+}

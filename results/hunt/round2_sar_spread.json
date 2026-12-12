@@ -1,0 +1,42 @@
+{
+ "spec": "round2_sar_spread",
+ "configs": 17,
+ "note": "Python simulator, proxy contracts (store holds only the nearest two weekly expiries); approximate SPAN",
+ "split": 20250101,
+ "capital": 100000,
+ "is_eligible_configs": 0,
+ "configs_passing_all_criteria_both_halves": [],
+ "configs_fitting_and_profitable_oos": 0,
+ "pick": null,
+ "best_oos_hindsight": {
+  "name": "SAR r0 w600 c115 b0.2 roll1",
+  "is": {
+   "trades": 509,
+   "per_month_pct": 1.61,
+   "worst_day_pct": -12.01,
+   "worst_week_pct": -19.51,
+   "max_dd_pct": 108.3,
+   "profitable_months": "21/38",
+   "peak_margin": 77077
+  },
+  "oos": {
+   "trades": 459,
+   "per_month_pct": 5.54,
+   "worst_day_pct": -12.32,
+   "worst_week_pct": -22.44,
+   "max_dd_pct": 59.47,
+   "profitable_months": "13/23",
+   "peak_margin": 77585
+  },
+  "all": {
+   "trades": 968,
+   "per_month_pct": 3.07,
+   "worst_day_pct": -12.32,
+   "worst_week_pct": -22.44,
+   "max_dd_pct": 108.3,
+   "profitable_months": "34/61",
+   "peak_margin": 77585
+  }
+ },
+ "top5_by_is": []
+}

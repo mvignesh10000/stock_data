@@ -1,0 +1,61 @@
+{
+ "W18": {
+  "oos_from_2025": {
+   "trades": 98,
+   "per_month_pct": -0.65,
+   "worst_day_pct": -3.04,
+   "worst_week_pct": -4.1,
+   "max_dd_pct": 41.34,
+   "profitable_months": "9/23",
+   "peak_margin": 80137
+  },
+  "pick_changes_per_slot": {
+   "nifty_d0": 17,
+   "nifty_d1": 6
+  },
+  "months_per_slot": {
+   "nifty_d0": 43,
+   "nifty_d1": 43
+  },
+  "pass": false
+ },
+ "W24": {
+  "oos_from_2025": {
+   "trades": 93,
+   "per_month_pct": -0.66,
+   "worst_day_pct": -3.06,
+   "worst_week_pct": -4.19,
+   "max_dd_pct": 34.43,
+   "profitable_months": "9/23",
+   "peak_margin": 80137
+  },
+  "pick_changes_per_slot": {
+   "nifty_d0": 14,
+   "nifty_d1": 13
+  },
+  "months_per_slot": {
+   "nifty_d0": 37,
+   "nifty_d1": 37
+  },
+  "pass": false
+ },
+ "round1_pool_only_W18": {
+  "oos_from_2025": {
+   "trades": 80,
+   "per_month_pct": -1.44,
+   "worst_day_pct": -3.04,
+   "worst_week_pct": -3.04,
+   "max_dd_pct": 42.81,
+   "profitable_months": "9/23",
+   "peak_margin": 80137
+  },
+  "pick_changes_per_slot": {
+   "nifty_d0": 19
+  },
+  "months_per_slot": {
+   "nifty_d0": 43
+  },
+  "pass": false
+ },
+ "pass": false
+}

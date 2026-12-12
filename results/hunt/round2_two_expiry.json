@@ -1,0 +1,698 @@
+{
+ "JN call w150 lsl30 sl1500 x1445 @nifty": {
+  "all": {
+   "trades": 63,
+   "per_month_pct": -0.21,
+   "worst_day_pct": -2.48,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.48,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.02,
+   "profitable_months": "8/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 76789,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 63,
+   "per_month_pct": -0.21,
+   "worst_day_pct": -2.48,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.48,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.02,
+   "profitable_months": "8/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 76789,
+   "fits": true
+  }
+ },
+ "JN call w150 lsl30 sl1500 x1445 @nifty kill4000": {
+  "all": {
+   "trades": 63,
+   "per_month_pct": -0.21,
+   "worst_day_pct": -2.48,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.48,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.02,
+   "profitable_months": "8/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 76789,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 63,
+   "per_month_pct": -0.21,
+   "worst_day_pct": -2.48,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.48,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.02,
+   "profitable_months": "8/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 76789,
+   "fits": true
+  }
+ },
+ "JN call w150 lsl30 sl1500 x1515 @nifty": {
+  "all": {
+   "trades": 63,
+   "per_month_pct": 0.47,
+   "worst_day_pct": -2.48,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.48,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 16.86,
+   "profitable_months": "8/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 76789,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 63,
+   "per_month_pct": 0.47,
+   "worst_day_pct": -2.48,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.48,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 16.86,
+   "profitable_months": "8/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 76789,
+   "fits": true
+  }
+ },
+ "JN call w150 lsl30 sl1500 x1515 @nifty kill4000": {
+  "all": {
+   "trades": 63,
+   "per_month_pct": 0.47,
+   "worst_day_pct": -2.48,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.48,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 16.86,
+   "profitable_months": "8/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 76789,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 63,
+   "per_month_pct": 0.47,
+   "worst_day_pct": -2.48,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.48,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 16.86,
+   "profitable_months": "8/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 76789,
+   "fits": true
+  }
+ },
+ "JN put w100 lsl30 sl1500 x1515 @nifty": {
+  "all": {
+   "trades": 63,
+   "per_month_pct": 1.11,
+   "worst_day_pct": -2.51,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.51,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.63,
+   "profitable_months": "8/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 73442,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 63,
+   "per_month_pct": 1.11,
+   "worst_day_pct": -2.51,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.51,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.63,
+   "profitable_months": "8/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 73442,
+   "fits": true
+  }
+ },
+ "JN put w100 lsl30 sl1500 x1515 @nifty kill4000": {
+  "all": {
+   "trades": 63,
+   "per_month_pct": 1.11,
+   "worst_day_pct": -2.51,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.51,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.63,
+   "profitable_months": "8/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 73442,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 63,
+   "per_month_pct": 1.11,
+   "worst_day_pct": -2.51,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.51,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.63,
+   "profitable_months": "8/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 73442,
+   "fits": true
+  }
+ },
+ "JN call w150 lsl50 sl2500 x1445 @nifty": {
+  "all": {
+   "trades": 63,
+   "per_month_pct": -1.59,
+   "worst_day_pct": -3.86,
+   "days_below_day_stop": 5,
+   "worst_week_pct": -4.03,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 29.7,
+   "profitable_months": "8/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 76789,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 63,
+   "per_month_pct": -1.59,
+   "worst_day_pct": -3.86,
+   "days_below_day_stop": 5,
+   "worst_week_pct": -4.03,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 29.7,
+   "profitable_months": "8/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 76789,
+   "fits": false
+  }
+ },
+ "JN call w150 lsl50 sl2500 x1445 @nifty kill4000": {
+  "all": {
+   "trades": 63,
+   "per_month_pct": -1.59,
+   "worst_day_pct": -3.86,
+   "days_below_day_stop": 5,
+   "worst_week_pct": -4.03,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 29.7,
+   "profitable_months": "8/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 76789,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 63,
+   "per_month_pct": -1.59,
+   "worst_day_pct": -3.86,
+   "days_below_day_stop": 5,
+   "worst_week_pct": -4.03,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 29.7,
+   "profitable_months": "8/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 76789,
+   "fits": false
+  }
+ },
+ "JN call w150 lsl30 sl1500 x1445 @sensex": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -1.72,
+   "worst_day_pct": -2.89,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.89,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 29.58,
+   "profitable_months": "4/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 77557,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -1.72,
+   "worst_day_pct": -2.89,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.89,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 29.58,
+   "profitable_months": "4/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 77557,
+   "fits": true
+  }
+ },
+ "JN call w150 lsl30 sl1500 x1445 @sensex kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -1.72,
+   "worst_day_pct": -2.89,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.89,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 29.58,
+   "profitable_months": "4/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 77557,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -1.72,
+   "worst_day_pct": -2.89,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.89,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 29.58,
+   "profitable_months": "4/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 77557,
+   "fits": true
+  }
+ },
+ "JN call w150 lsl30 sl1500 x1515 @sensex": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -2.15,
+   "worst_day_pct": -2.89,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.89,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 33.2,
+   "profitable_months": "4/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 77557,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -2.15,
+   "worst_day_pct": -2.89,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.89,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 33.2,
+   "profitable_months": "4/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 77557,
+   "fits": true
+  }
+ },
+ "JN call w150 lsl30 sl1500 x1515 @sensex kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -2.15,
+   "worst_day_pct": -2.89,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.89,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 33.2,
+   "profitable_months": "4/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 77557,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -2.15,
+   "worst_day_pct": -2.89,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.89,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 33.2,
+   "profitable_months": "4/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 77557,
+   "fits": true
+  }
+ },
+ "JN put w100 lsl30 sl1500 x1515 @sensex": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 1.3,
+   "worst_day_pct": -2.19,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.19,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 12.44,
+   "profitable_months": "9/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 73437,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 1.3,
+   "worst_day_pct": -2.19,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.19,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 12.44,
+   "profitable_months": "9/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 73437,
+   "fits": true
+  }
+ },
+ "JN put w100 lsl30 sl1500 x1515 @sensex kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 1.3,
+   "worst_day_pct": -2.19,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.19,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 12.44,
+   "profitable_months": "9/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 73437,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 1.3,
+   "worst_day_pct": -2.19,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.19,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 12.44,
+   "profitable_months": "9/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 73437,
+   "fits": true
+  }
+ },
+ "JN call w150 lsl50 sl2500 x1445 @sensex": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -1.56,
+   "worst_day_pct": -3.48,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.48,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 32.51,
+   "profitable_months": "5/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 77557,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -1.56,
+   "worst_day_pct": -3.48,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.48,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 32.51,
+   "profitable_months": "5/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 77557,
+   "fits": false
+  }
+ },
+ "JN call w150 lsl50 sl2500 x1445 @sensex kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -1.56,
+   "worst_day_pct": -3.48,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.48,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 32.51,
+   "profitable_months": "5/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 77557,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -1.56,
+   "worst_day_pct": -3.48,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.48,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 32.51,
+   "profitable_months": "5/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 77557,
+   "fits": false
+  }
+ },
+ "JN call w150 lsl30 sl1500 x1445": {
+  "all": {
+   "trades": 122,
+   "per_month_pct": -1.85,
+   "worst_day_pct": -2.89,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -5.37,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 45.84,
+   "profitable_months": "6/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 77557,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 122,
+   "per_month_pct": -1.85,
+   "worst_day_pct": -2.89,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -5.37,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 45.84,
+   "profitable_months": "6/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 77557,
+   "fits": false
+  }
+ },
+ "JN call w150 lsl30 sl1500 x1445 kill4000": {
+  "all": {
+   "trades": 122,
+   "per_month_pct": -1.85,
+   "worst_day_pct": -2.89,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -5.37,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 45.84,
+   "profitable_months": "6/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 77557,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 122,
+   "per_month_pct": -1.85,
+   "worst_day_pct": -2.89,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -5.37,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 45.84,
+   "profitable_months": "6/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 77557,
+   "fits": false
+  }
+ },
+ "JN call w150 lsl30 sl1500 x1515": {
+  "all": {
+   "trades": 122,
+   "per_month_pct": -1.58,
+   "worst_day_pct": -2.89,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -5.37,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 44.97,
+   "profitable_months": "4/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 77557,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 122,
+   "per_month_pct": -1.58,
+   "worst_day_pct": -2.89,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -5.37,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 44.97,
+   "profitable_months": "4/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 77557,
+   "fits": false
+  }
+ },
+ "JN call w150 lsl30 sl1500 x1515 kill4000": {
+  "all": {
+   "trades": 122,
+   "per_month_pct": -1.58,
+   "worst_day_pct": -2.89,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -5.37,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 44.97,
+   "profitable_months": "4/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 77557,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 122,
+   "per_month_pct": -1.58,
+   "worst_day_pct": -2.89,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -5.37,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 44.97,
+   "profitable_months": "4/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 77557,
+   "fits": false
+  }
+ },
+ "JN put w100 lsl30 sl1500 x1515": {
+  "all": {
+   "trades": 122,
+   "per_month_pct": 2.35,
+   "worst_day_pct": -2.51,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -3.84,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.65,
+   "profitable_months": "8/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 73442,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 122,
+   "per_month_pct": 2.35,
+   "worst_day_pct": -2.51,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -3.84,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.65,
+   "profitable_months": "8/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 73442,
+   "fits": true
+  }
+ },
+ "JN put w100 lsl30 sl1500 x1515 kill4000": {
+  "all": {
+   "trades": 122,
+   "per_month_pct": 2.35,
+   "worst_day_pct": -2.51,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -3.84,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.65,
+   "profitable_months": "8/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 73442,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 122,
+   "per_month_pct": 2.35,
+   "worst_day_pct": -2.51,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -3.84,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.65,
+   "profitable_months": "8/15",
+   "profitable_quarters": "3/6",
+   "peak_margin": 73442,
+   "fits": true
+  }
+ },
+ "JN call w150 lsl50 sl2500 x1445": {
+  "all": {
+   "trades": 122,
+   "per_month_pct": -3.07,
+   "worst_day_pct": -3.86,
+   "days_below_day_stop": 6,
+   "worst_week_pct": -7.34,
+   "weeks_below_week_stop": 9,
+   "max_dd_pct": 51.93,
+   "profitable_months": "5/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 77557,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 122,
+   "per_month_pct": -3.07,
+   "worst_day_pct": -3.86,
+   "days_below_day_stop": 6,
+   "worst_week_pct": -7.34,
+   "weeks_below_week_stop": 9,
+   "max_dd_pct": 51.93,
+   "profitable_months": "5/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 77557,
+   "fits": false
+  }
+ },
+ "JN call w150 lsl50 sl2500 x1445 kill4000": {
+  "all": {
+   "trades": 121,
+   "per_month_pct": -2.88,
+   "worst_day_pct": -3.86,
+   "days_below_day_stop": 6,
+   "worst_week_pct": -7.34,
+   "weeks_below_week_stop": 8,
+   "max_dd_pct": 51.93,
+   "profitable_months": "5/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 77557,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 121,
+   "per_month_pct": -2.88,
+   "worst_day_pct": -3.86,
+   "days_below_day_stop": 6,
+   "worst_week_pct": -7.34,
+   "weeks_below_week_stop": 8,
+   "max_dd_pct": 51.93,
+   "profitable_months": "5/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 77557,
+   "fits": false
+  }
+ }
+}
