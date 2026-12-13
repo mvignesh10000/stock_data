@@ -6,6 +6,8 @@
 //!   opt_engine batch-sweep --cache FILE --batch-file GRID.jsonl [--date-from N] [--date-to N] --out OUT.json [--with-daily]
 //!   opt_engine settle-study --cache FILE --out ROWS.csv [--date-from N] [--date-to N] [--official CLOSES.csv] [--split N]
 //!   opt_engine lead-study --cache FILE [--date-from N] [--date-to N] [--split N] [--from-time 09:45] [--to-time 15:00] [--window 30] [--min-valid 20]
+//!   opt_engine flow-study --cache FILE [--date-from N] [--date-to N] [--split N] [--from-time 10:00] [--to-time 14:30] [--every 5] [--window 30] [--k-steps 3]
+//!   opt_engine pcr-study --cache FILE [--date-from N] [--date-to N] [--split N] [--participant FII.csv] [--dates-out DATES.json]
 //!   opt_engine calendar-study --cache FILE [--date-from N] [--date-to N] [--split N] [--holidays FILE] [--dates-out DATES.json]
 //!
 //! A strategy config is either a bare `NdConfig` object, or
@@ -13,8 +15,10 @@
 //! `{"portfolio": [cfg, cfg, ...], "exec": {...}, "gates": {...}}` whose daily P&L is summed.
 
 mod calendar;
+mod flow_study;
 mod lead_study;
 mod metrics;
+mod pcr_study;
 mod study;
 
 use core_types::{ChainCache, TradingDayData, MINUTES};
@@ -28,6 +32,7 @@ use std::path::PathBuf;
 use std::time::Instant;
 use strategy_api::algotest::AlgoTestStrategy;
 use strategy_api::nd_seller::NdSeller;
+use strategy_api::flow::FlowStrategy;
 use strategy_api::lead::LeadStrategy;
 use strategy_api::settle::SettleStrategy;
 use strategy_api::{IntradayStrategy, MarketView};
@@ -85,6 +90,7 @@ fn run_single(days: &[TradingDayData], strat_cfg: &Value, exec: &ExecConfig, kee
         Some("algotest") => Box::new(AlgoTestStrategy::from_value(strat_cfg.clone())?),
         Some("settle") => Box::new(SettleStrategy::from_value(strat_cfg.clone())?),
         Some("lead") => Box::new(LeadStrategy::from_value(strat_cfg.clone())?),
+        Some("flow") => Box::new(FlowStrategy::from_value(strat_cfg.clone())?),
         _ => Box::new(NdSeller::from_value(strat_cfg.clone())?),
     };
     let mut out = Vec::with_capacity(days.len());
@@ -142,6 +148,7 @@ fn make_strategy(cfg: &Value) -> Result<Box<dyn IntradayStrategy>, String> {
         Some("algotest") => Box::new(AlgoTestStrategy::from_value(cfg.clone())?),
         Some("settle") => Box::new(SettleStrategy::from_value(cfg.clone())?),
         Some("lead") => Box::new(LeadStrategy::from_value(cfg.clone())?),
+        Some("flow") => Box::new(FlowStrategy::from_value(cfg.clone())?),
         _ => Box::new(NdSeller::from_value(cfg.clone())?),
     })
 }
@@ -372,6 +379,20 @@ fn main() {
                                       a.num("window", 30) as usize, a.num("min-valid", 20) as usize);
             println!("{}", rep);
         }
+        "flow-study" => {
+            let cache = data_loader::load_cache(&PathBuf::from(a.req("cache")));
+            let days = slice_days(&cache, a.num("date-from", 0), a.num("date-to", 99_999_999));
+            let rep = flow_study::run(days, a.num("split", 20250101), a.get("from-time").unwrap_or("10:00"), a.get("to-time").unwrap_or("14:30"),
+                                      a.num("every", 5) as usize, a.num("window", 30) as usize, a.num("k-steps", 3) as i64);
+            println!("{}", rep);
+        }
+        "pcr-study" => {
+            let cache = data_loader::load_cache(&PathBuf::from(a.req("cache")));
+            let days = slice_days(&cache, a.num("date-from", 0), a.num("date-to", 99_999_999));
+            let part = pcr_study::read_participant(a.get("participant"));
+            let rep = pcr_study::run(days, a.num("split", 20250101), &part, a.get("dates-out"));
+            println!("{}", rep);
+        }
         "calendar-study" => {
             let cache = data_loader::load_cache(&PathBuf::from(a.req("cache")));
             let days = slice_days(&cache, a.num("date-from", 0), a.num("date-to", 99_999_999));
@@ -418,7 +439,7 @@ fn main() {
             println!("{}", json!({"status": "SUCCESS", "runs": rep["runs"], "execution_time_ms": rep["execution_time_ms"]}));
         }
         _ => {
-            eprintln!("usage: opt_engine <build-cache|info|backtest|batch-sweep|settle-study|lead-study|calendar-study> ...");
+            eprintln!("usage: opt_engine <build-cache|info|backtest|batch-sweep|settle-study|lead-study|flow-study|pcr-study|calendar-study> ...");
             std::process::exit(2);
         }
     }

@@ -2,6 +2,7 @@
 //! the `IntradayStrategy` trait, and the built-in parameterised non-directional seller.
 
 pub mod algotest;
+pub mod flow;
 pub mod lead;
 pub mod nd_seller;
 pub mod settle;
