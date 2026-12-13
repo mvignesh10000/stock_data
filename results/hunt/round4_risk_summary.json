@@ -1,0 +1,1932 @@
+{
+ "tom_index": {
+  "h1 2013-end": {
+   "n": 142,
+   "tom_mean_pct": 0.178,
+   "t": 1.8,
+   "all_windows_mean_pct": 0.043
+  },
+  "h3 2013-end": {
+   "n": 142,
+   "tom_mean_pct": 0.326,
+   "t": 2.02,
+   "all_windows_mean_pct": 0.127
+  }
+ },
+ "event_vs_control": {
+  "EV india w100 e0925 x1030 sl0": {
+   "all": {
+    "n": 37,
+    "mean": -600,
+    "t": -14.89,
+    "worst": -1438,
+    "ctl_n": 32,
+    "ctl_mean": -422,
+    "diff": -178
+   },
+   "is": {
+    "n": 24,
+    "mean": -595,
+    "t": -11.22,
+    "worst": -1438,
+    "ctl_n": 23,
+    "ctl_mean": -385,
+    "diff": -210
+   },
+   "oos": {
+    "n": 13,
+    "mean": -610,
+    "t": -9.76,
+    "worst": -1005,
+    "ctl_n": 9,
+    "ctl_mean": -517,
+    "diff": -93
+   }
+  },
+  "EV india w100 e0925 x1030 sl1500": {
+   "all": {
+    "n": 37,
+    "mean": -600,
+    "t": -14.89,
+    "worst": -1438,
+    "ctl_n": 32,
+    "ctl_mean": -422,
+    "diff": -178
+   },
+   "is": {
+    "n": 24,
+    "mean": -595,
+    "t": -11.22,
+    "worst": -1438,
+    "ctl_n": 23,
+    "ctl_mean": -385,
+    "diff": -210
+   },
+   "oos": {
+    "n": 13,
+    "mean": -610,
+    "t": -9.76,
+    "worst": -1005,
+    "ctl_n": 9,
+    "ctl_mean": -517,
+    "diff": -93
+   }
+  },
+  "EV india w100 e0925 x1130 sl0": {
+   "all": {
+    "n": 37,
+    "mean": -597,
+    "t": -14.54,
+    "worst": -1202,
+    "ctl_n": 32,
+    "ctl_mean": -460,
+    "diff": -137
+   },
+   "is": {
+    "n": 24,
+    "mean": -557,
+    "t": -11.1,
+    "worst": -1021,
+    "ctl_n": 23,
+    "ctl_mean": -448,
+    "diff": -110
+   },
+   "oos": {
+    "n": 13,
+    "mean": -671,
+    "t": -9.7,
+    "worst": -1202,
+    "ctl_n": 9,
+    "ctl_mean": -491,
+    "diff": -180
+   }
+  },
+  "EV india w100 e0925 x1130 sl1500": {
+   "all": {
+    "n": 37,
+    "mean": -597,
+    "t": -14.54,
+    "worst": -1202,
+    "ctl_n": 32,
+    "ctl_mean": -460,
+    "diff": -137
+   },
+   "is": {
+    "n": 24,
+    "mean": -557,
+    "t": -11.1,
+    "worst": -1021,
+    "ctl_n": 23,
+    "ctl_mean": -448,
+    "diff": -110
+   },
+   "oos": {
+    "n": 13,
+    "mean": -671,
+    "t": -9.7,
+    "worst": -1202,
+    "ctl_n": 9,
+    "ctl_mean": -491,
+    "diff": -180
+   }
+  },
+  "EV india w100 e0925 x1515 sl0": {
+   "all": {
+    "n": 37,
+    "mean": -516,
+    "t": -7.37,
+    "worst": -1734,
+    "ctl_n": 32,
+    "ctl_mean": -331,
+    "diff": -186
+   },
+   "is": {
+    "n": 24,
+    "mean": -448,
+    "t": -4.75,
+    "worst": -1734,
+    "ctl_n": 23,
+    "ctl_mean": -258,
+    "diff": -190
+   },
+   "oos": {
+    "n": 13,
+    "mean": -642,
+    "t": -7.02,
+    "worst": -1267,
+    "ctl_n": 9,
+    "ctl_mean": -517,
+    "diff": -125
+   }
+  },
+  "EV india w100 e0925 x1515 sl1500": {
+   "all": {
+    "n": 37,
+    "mean": -546,
+    "t": -6.17,
+    "worst": -2842,
+    "ctl_n": 32,
+    "ctl_mean": -331,
+    "diff": -216
+   },
+   "is": {
+    "n": 24,
+    "mean": -494,
+    "t": -3.89,
+    "worst": -2842,
+    "ctl_n": 23,
+    "ctl_mean": -258,
+    "diff": -237
+   },
+   "oos": {
+    "n": 13,
+    "mean": -642,
+    "t": -7.02,
+    "worst": -1267,
+    "ctl_n": 9,
+    "ctl_mean": -517,
+    "diff": -125
+   }
+  },
+  "EV india w100 e0945 x1030 sl0": {
+   "all": {
+    "n": 37,
+    "mean": -553,
+    "t": -12.93,
+    "worst": -992,
+    "ctl_n": 34,
+    "ctl_mean": -555,
+    "diff": 2
+   },
+   "is": {
+    "n": 24,
+    "mean": -531,
+    "t": -9.81,
+    "worst": -992,
+    "ctl_n": 23,
+    "ctl_mean": -520,
+    "diff": -11
+   },
+   "oos": {
+    "n": 13,
+    "mean": -594,
+    "t": -8.36,
+    "worst": -965,
+    "ctl_n": 11,
+    "ctl_mean": -628,
+    "diff": 34
+   }
+  },
+  "EV india w100 e0945 x1030 sl1500": {
+   "all": {
+    "n": 37,
+    "mean": -553,
+    "t": -12.93,
+    "worst": -992,
+    "ctl_n": 34,
+    "ctl_mean": -555,
+    "diff": 2
+   },
+   "is": {
+    "n": 24,
+    "mean": -531,
+    "t": -9.81,
+    "worst": -992,
+    "ctl_n": 23,
+    "ctl_mean": -520,
+    "diff": -11
+   },
+   "oos": {
+    "n": 13,
+    "mean": -594,
+    "t": -8.36,
+    "worst": -965,
+    "ctl_n": 11,
+    "ctl_mean": -628,
+    "diff": 34
+   }
+  },
+  "EV india w100 e0945 x1130 sl0": {
+   "all": {
+    "n": 37,
+    "mean": -540,
+    "t": -7.95,
+    "worst": -1327,
+    "ctl_n": 34,
+    "ctl_mean": -542,
+    "diff": 1
+   },
+   "is": {
+    "n": 24,
+    "mean": -486,
+    "t": -5.1,
+    "worst": -1327,
+    "ctl_n": 23,
+    "ctl_mean": -502,
+    "diff": 16
+   },
+   "oos": {
+    "n": 13,
+    "mean": -641,
+    "t": -8.2,
+    "worst": -1163,
+    "ctl_n": 11,
+    "ctl_mean": -625,
+    "diff": -16
+   }
+  },
+  "EV india w100 e0945 x1130 sl1500": {
+   "all": {
+    "n": 37,
+    "mean": -540,
+    "t": -7.95,
+    "worst": -1327,
+    "ctl_n": 34,
+    "ctl_mean": -542,
+    "diff": 1
+   },
+   "is": {
+    "n": 24,
+    "mean": -486,
+    "t": -5.1,
+    "worst": -1327,
+    "ctl_n": 23,
+    "ctl_mean": -502,
+    "diff": 16
+   },
+   "oos": {
+    "n": 13,
+    "mean": -641,
+    "t": -8.2,
+    "worst": -1163,
+    "ctl_n": 11,
+    "ctl_mean": -625,
+    "diff": -16
+   }
+  },
+  "EV india w100 e0945 x1515 sl0": {
+   "all": {
+    "n": 37,
+    "mean": -469,
+    "t": -5.37,
+    "worst": -1715,
+    "ctl_n": 34,
+    "ctl_mean": -460,
+    "diff": -9
+   },
+   "is": {
+    "n": 24,
+    "mean": -378,
+    "t": -3.24,
+    "worst": -1715,
+    "ctl_n": 23,
+    "ctl_mean": -406,
+    "diff": 28
+   },
+   "oos": {
+    "n": 13,
+    "mean": -637,
+    "t": -5.55,
+    "worst": -1466,
+    "ctl_n": 11,
+    "ctl_mean": -573,
+    "diff": -64
+   }
+  },
+  "EV india w100 e0945 x1515 sl1500": {
+   "all": {
+    "n": 37,
+    "mean": -505,
+    "t": -4.72,
+    "worst": -3068,
+    "ctl_n": 34,
+    "ctl_mean": -460,
+    "diff": -45
+   },
+   "is": {
+    "n": 24,
+    "mean": -434,
+    "t": -2.84,
+    "worst": -3068,
+    "ctl_n": 23,
+    "ctl_mean": -406,
+    "diff": -28
+   },
+   "oos": {
+    "n": 13,
+    "mean": -637,
+    "t": -5.55,
+    "worst": -1466,
+    "ctl_n": 11,
+    "ctl_mean": -573,
+    "diff": -64
+   }
+  },
+  "EV india w150 e0925 x1030 sl0": {
+   "all": {
+    "n": 34,
+    "mean": -502,
+    "t": -10.22,
+    "worst": -1105,
+    "ctl_n": 29,
+    "ctl_mean": -419,
+    "diff": -82
+   },
+   "is": {
+    "n": 21,
+    "mean": -487,
+    "t": -7.48,
+    "worst": -1105,
+    "ctl_n": 19,
+    "ctl_mean": -350,
+    "diff": -138
+   },
+   "oos": {
+    "n": 13,
+    "mean": -524,
+    "t": -6.87,
+    "worst": -842,
+    "ctl_n": 10,
+    "ctl_mean": -552,
+    "diff": 27
+   }
+  },
+  "EV india w150 e0925 x1030 sl1500": {
+   "all": {
+    "n": 34,
+    "mean": -502,
+    "t": -10.22,
+    "worst": -1105,
+    "ctl_n": 29,
+    "ctl_mean": -419,
+    "diff": -82
+   },
+   "is": {
+    "n": 21,
+    "mean": -487,
+    "t": -7.48,
+    "worst": -1105,
+    "ctl_n": 19,
+    "ctl_mean": -350,
+    "diff": -138
+   },
+   "oos": {
+    "n": 13,
+    "mean": -524,
+    "t": -6.87,
+    "worst": -842,
+    "ctl_n": 10,
+    "ctl_mean": -552,
+    "diff": 27
+   }
+  },
+  "EV india w150 e0925 x1130 sl0": {
+   "all": {
+    "n": 34,
+    "mean": -474,
+    "t": -5.99,
+    "worst": -1129,
+    "ctl_n": 29,
+    "ctl_mean": -485,
+    "diff": 11
+   },
+   "is": {
+    "n": 21,
+    "mean": -386,
+    "t": -3.36,
+    "worst": -967,
+    "ctl_n": 19,
+    "ctl_mean": -445,
+    "diff": 59
+   },
+   "oos": {
+    "n": 13,
+    "mean": -616,
+    "t": -7.52,
+    "worst": -1129,
+    "ctl_n": 10,
+    "ctl_mean": -559,
+    "diff": -57
+   }
+  },
+  "EV india w150 e0925 x1130 sl1500": {
+   "all": {
+    "n": 34,
+    "mean": -523,
+    "t": -5.19,
+    "worst": -2649,
+    "ctl_n": 29,
+    "ctl_mean": -485,
+    "diff": -39
+   },
+   "is": {
+    "n": 21,
+    "mean": -466,
+    "t": -2.99,
+    "worst": -2649,
+    "ctl_n": 19,
+    "ctl_mean": -445,
+    "diff": -21
+   },
+   "oos": {
+    "n": 13,
+    "mean": -616,
+    "t": -7.52,
+    "worst": -1129,
+    "ctl_n": 10,
+    "ctl_mean": -559,
+    "diff": -57
+   }
+  },
+  "EV india w150 e0925 x1515 sl0": {
+   "all": {
+    "n": 34,
+    "mean": -307,
+    "t": -2.44,
+    "worst": -1695,
+    "ctl_n": 29,
+    "ctl_mean": -235,
+    "diff": -72
+   },
+   "is": {
+    "n": 21,
+    "mean": -137,
+    "t": -0.78,
+    "worst": -1695,
+    "ctl_n": 19,
+    "ctl_mean": -87,
+    "diff": -51
+   },
+   "oos": {
+    "n": 13,
+    "mean": -581,
+    "t": -4.04,
+    "worst": -1598,
+    "ctl_n": 10,
+    "ctl_mean": -516,
+    "diff": -65
+   }
+  },
+  "EV india w150 e0925 x1515 sl1500": {
+   "all": {
+    "n": 34,
+    "mean": -335,
+    "t": -2.43,
+    "worst": -2649,
+    "ctl_n": 29,
+    "ctl_mean": -235,
+    "diff": -100
+   },
+   "is": {
+    "n": 21,
+    "mean": -183,
+    "t": -0.91,
+    "worst": -2649,
+    "ctl_n": 19,
+    "ctl_mean": -87,
+    "diff": -96
+   },
+   "oos": {
+    "n": 13,
+    "mean": -581,
+    "t": -4.04,
+    "worst": -1598,
+    "ctl_n": 10,
+    "ctl_mean": -516,
+    "diff": -65
+   }
+  },
+  "EV india w150 e0945 x1030 sl0": {
+   "all": {
+    "n": 34,
+    "mean": -462,
+    "t": -6.25,
+    "worst": -1118,
+    "ctl_n": 29,
+    "ctl_mean": -537,
+    "diff": 75
+   },
+   "is": {
+    "n": 21,
+    "mean": -429,
+    "t": -4.0,
+    "worst": -1118,
+    "ctl_n": 19,
+    "ctl_mean": -521,
+    "diff": 93
+   },
+   "oos": {
+    "n": 13,
+    "mean": -515,
+    "t": -5.79,
+    "worst": -1006,
+    "ctl_n": 10,
+    "ctl_mean": -568,
+    "diff": 52
+   }
+  },
+  "EV india w150 e0945 x1030 sl1500": {
+   "all": {
+    "n": 34,
+    "mean": -462,
+    "t": -6.25,
+    "worst": -1118,
+    "ctl_n": 29,
+    "ctl_mean": -537,
+    "diff": 75
+   },
+   "is": {
+    "n": 21,
+    "mean": -429,
+    "t": -4.0,
+    "worst": -1118,
+    "ctl_n": 19,
+    "ctl_mean": -521,
+    "diff": 93
+   },
+   "oos": {
+    "n": 13,
+    "mean": -515,
+    "t": -5.79,
+    "worst": -1006,
+    "ctl_n": 10,
+    "ctl_mean": -568,
+    "diff": 52
+   }
+  },
+  "EV india w150 e0945 x1130 sl0": {
+   "all": {
+    "n": 34,
+    "mean": -424,
+    "t": -4.16,
+    "worst": -1274,
+    "ctl_n": 29,
+    "ctl_mean": -449,
+    "diff": 25
+   },
+   "is": {
+    "n": 21,
+    "mean": -336,
+    "t": -2.22,
+    "worst": -1274,
+    "ctl_n": 19,
+    "ctl_mean": -377,
+    "diff": 40
+   },
+   "oos": {
+    "n": 13,
+    "mean": -566,
+    "t": -5.56,
+    "worst": -1081,
+    "ctl_n": 10,
+    "ctl_mean": -587,
+    "diff": 21
+   }
+  },
+  "EV india w150 e0945 x1130 sl1500": {
+   "all": {
+    "n": 34,
+    "mean": -424,
+    "t": -4.16,
+    "worst": -1274,
+    "ctl_n": 29,
+    "ctl_mean": -449,
+    "diff": 25
+   },
+   "is": {
+    "n": 21,
+    "mean": -336,
+    "t": -2.22,
+    "worst": -1274,
+    "ctl_n": 19,
+    "ctl_mean": -377,
+    "diff": 40
+   },
+   "oos": {
+    "n": 13,
+    "mean": -566,
+    "t": -5.56,
+    "worst": -1081,
+    "ctl_n": 10,
+    "ctl_mean": -587,
+    "diff": 21
+   }
+  },
+  "EV india w150 e0945 x1515 sl0": {
+   "all": {
+    "n": 34,
+    "mean": -290,
+    "t": -2.0,
+    "worst": -2068,
+    "ctl_n": 29,
+    "ctl_mean": -312,
+    "diff": 23
+   },
+   "is": {
+    "n": 21,
+    "mean": -111,
+    "t": -0.55,
+    "worst": -2068,
+    "ctl_n": 19,
+    "ctl_mean": -233,
+    "diff": 122
+   },
+   "oos": {
+    "n": 13,
+    "mean": -579,
+    "t": -3.26,
+    "worst": -1930,
+    "ctl_n": 10,
+    "ctl_mean": -463,
+    "diff": -116
+   }
+  },
+  "EV india w150 e0945 x1515 sl1500": {
+   "all": {
+    "n": 34,
+    "mean": -311,
+    "t": -2.01,
+    "worst": -2799,
+    "ctl_n": 29,
+    "ctl_mean": -312,
+    "diff": 1
+   },
+   "is": {
+    "n": 21,
+    "mean": -146,
+    "t": -0.66,
+    "worst": -2799,
+    "ctl_n": 19,
+    "ctl_mean": -233,
+    "diff": 88
+   },
+   "oos": {
+    "n": 13,
+    "mean": -579,
+    "t": -3.26,
+    "worst": -1930,
+    "ctl_n": 10,
+    "ctl_mean": -463,
+    "diff": -116
+   }
+  },
+  "EV india w200 e0925 x1030 sl0": {
+   "all": {
+    "n": 19,
+    "mean": -643,
+    "t": -12.74,
+    "worst": -1064,
+    "ctl_n": 9,
+    "ctl_mean": -704,
+    "diff": 61
+   },
+   "is": {
+    "n": 11,
+    "mean": -661,
+    "t": -10.28,
+    "worst": -1064,
+    "ctl_n": 5,
+    "ctl_mean": -683,
+    "diff": 22
+   },
+   "oos": {
+    "n": 8,
+    "mean": -619,
+    "t": -7.24,
+    "worst": -854,
+    "ctl_n": 4,
+    "ctl_mean": -731,
+    "diff": 112
+   }
+  },
+  "EV india w200 e0925 x1030 sl1500": {
+   "all": {
+    "n": 19,
+    "mean": -643,
+    "t": -12.74,
+    "worst": -1064,
+    "ctl_n": 9,
+    "ctl_mean": -704,
+    "diff": 61
+   },
+   "is": {
+    "n": 11,
+    "mean": -661,
+    "t": -10.28,
+    "worst": -1064,
+    "ctl_n": 5,
+    "ctl_mean": -683,
+    "diff": 22
+   },
+   "oos": {
+    "n": 8,
+    "mean": -619,
+    "t": -7.24,
+    "worst": -854,
+    "ctl_n": 4,
+    "ctl_mean": -731,
+    "diff": 112
+   }
+  },
+  "EV india w200 e0925 x1130 sl0": {
+   "all": {
+    "n": 19,
+    "mean": -701,
+    "t": -10.87,
+    "worst": -1331,
+    "ctl_n": 9,
+    "ctl_mean": -798,
+    "diff": 98
+   },
+   "is": {
+    "n": 11,
+    "mean": -670,
+    "t": -9.12,
+    "worst": -1019,
+    "ctl_n": 5,
+    "ctl_mean": -671,
+    "diff": 1
+   },
+   "oos": {
+    "n": 8,
+    "mean": -743,
+    "t": -6.21,
+    "worst": -1331,
+    "ctl_n": 4,
+    "ctl_mean": -958,
+    "diff": 214
+   }
+  },
+  "EV india w200 e0925 x1130 sl1500": {
+   "all": {
+    "n": 19,
+    "mean": -701,
+    "t": -10.87,
+    "worst": -1331,
+    "ctl_n": 9,
+    "ctl_mean": -798,
+    "diff": 98
+   },
+   "is": {
+    "n": 11,
+    "mean": -670,
+    "t": -9.12,
+    "worst": -1019,
+    "ctl_n": 5,
+    "ctl_mean": -671,
+    "diff": 1
+   },
+   "oos": {
+    "n": 8,
+    "mean": -743,
+    "t": -6.21,
+    "worst": -1331,
+    "ctl_n": 4,
+    "ctl_mean": -958,
+    "diff": 214
+   }
+  },
+  "EV india w200 e0925 x1515 sl0": {
+   "all": {
+    "n": 19,
+    "mean": -512,
+    "t": -2.67,
+    "worst": -2056,
+    "ctl_n": 9,
+    "ctl_mean": -708,
+    "diff": 196
+   },
+   "is": {
+    "n": 11,
+    "mean": -475,
+    "t": -1.81,
+    "worst": -1854,
+    "ctl_n": 5,
+    "ctl_mean": -713,
+    "diff": 238
+   },
+   "oos": {
+    "n": 8,
+    "mean": -563,
+    "t": -1.88,
+    "worst": -2056,
+    "ctl_n": 4,
+    "ctl_mean": -702,
+    "diff": 139
+   }
+  },
+  "EV india w200 e0925 x1515 sl1500": {
+   "all": {
+    "n": 19,
+    "mean": -591,
+    "t": -2.55,
+    "worst": -3178,
+    "ctl_n": 9,
+    "ctl_mean": -708,
+    "diff": 117
+   },
+   "is": {
+    "n": 11,
+    "mean": -596,
+    "t": -1.75,
+    "worst": -3178,
+    "ctl_n": 5,
+    "ctl_mean": -713,
+    "diff": 118
+   },
+   "oos": {
+    "n": 8,
+    "mean": -585,
+    "t": -1.85,
+    "worst": -2232,
+    "ctl_n": 4,
+    "ctl_mean": -702,
+    "diff": 117
+   }
+  },
+  "EV india w200 e0945 x1030 sl0": {
+   "all": {
+    "n": 18,
+    "mean": -646,
+    "t": -13.27,
+    "worst": -999,
+    "ctl_n": 9,
+    "ctl_mean": -697,
+    "diff": 51
+   },
+   "is": {
+    "n": 10,
+    "mean": -656,
+    "t": -9.36,
+    "worst": -999,
+    "ctl_n": 5,
+    "ctl_mean": -692,
+    "diff": 36
+   },
+   "oos": {
+    "n": 8,
+    "mean": -633,
+    "t": -8.95,
+    "worst": -903,
+    "ctl_n": 4,
+    "ctl_mean": -704,
+    "diff": 71
+   }
+  },
+  "EV india w200 e0945 x1030 sl1500": {
+   "all": {
+    "n": 18,
+    "mean": -646,
+    "t": -13.27,
+    "worst": -999,
+    "ctl_n": 9,
+    "ctl_mean": -697,
+    "diff": 51
+   },
+   "is": {
+    "n": 10,
+    "mean": -656,
+    "t": -9.36,
+    "worst": -999,
+    "ctl_n": 5,
+    "ctl_mean": -692,
+    "diff": 36
+   },
+   "oos": {
+    "n": 8,
+    "mean": -633,
+    "t": -8.95,
+    "worst": -903,
+    "ctl_n": 4,
+    "ctl_mean": -704,
+    "diff": 71
+   }
+  },
+  "EV india w200 e0945 x1130 sl0": {
+   "all": {
+    "n": 18,
+    "mean": -732,
+    "t": -10.83,
+    "worst": -1536,
+    "ctl_n": 9,
+    "ctl_mean": -763,
+    "diff": 31
+   },
+   "is": {
+    "n": 10,
+    "mean": -717,
+    "t": -7.35,
+    "worst": -1536,
+    "ctl_n": 5,
+    "ctl_mean": -674,
+    "diff": -44
+   },
+   "oos": {
+    "n": 8,
+    "mean": -752,
+    "t": -7.68,
+    "worst": -1225,
+    "ctl_n": 4,
+    "ctl_mean": -875,
+    "diff": 123
+   }
+  },
+  "EV india w200 e0945 x1130 sl1500": {
+   "all": {
+    "n": 18,
+    "mean": -804,
+    "t": -6.28,
+    "worst": -2818,
+    "ctl_n": 9,
+    "ctl_mean": -763,
+    "diff": -41
+   },
+   "is": {
+    "n": 10,
+    "mean": -845,
+    "t": -3.81,
+    "worst": -2818,
+    "ctl_n": 5,
+    "ctl_mean": -674,
+    "diff": -172
+   },
+   "oos": {
+    "n": 8,
+    "mean": -752,
+    "t": -7.68,
+    "worst": -1225,
+    "ctl_n": 4,
+    "ctl_mean": -875,
+    "diff": 123
+   }
+  },
+  "EV india w200 e0945 x1515 sl0": {
+   "all": {
+    "n": 18,
+    "mean": -577,
+    "t": -2.6,
+    "worst": -2474,
+    "ctl_n": 9,
+    "ctl_mean": -743,
+    "diff": 166
+   },
+   "is": {
+    "n": 10,
+    "mean": -489,
+    "t": -1.55,
+    "worst": -2446,
+    "ctl_n": 5,
+    "ctl_mean": -752,
+    "diff": 263
+   },
+   "oos": {
+    "n": 8,
+    "mean": -687,
+    "t": -2.1,
+    "worst": -2474,
+    "ctl_n": 4,
+    "ctl_mean": -731,
+    "diff": 44
+   }
+  },
+  "EV india w200 e0945 x1515 sl1500": {
+   "all": {
+    "n": 18,
+    "mean": -595,
+    "t": -2.57,
+    "worst": -2818,
+    "ctl_n": 9,
+    "ctl_mean": -743,
+    "diff": 148
+   },
+   "is": {
+    "n": 10,
+    "mean": -526,
+    "t": -1.54,
+    "worst": -2818,
+    "ctl_n": 5,
+    "ctl_mean": -752,
+    "diff": 226
+   },
+   "oos": {
+    "n": 8,
+    "mean": -680,
+    "t": -2.12,
+    "worst": -2423,
+    "ctl_n": 4,
+    "ctl_mean": -731,
+    "diff": 51
+   }
+  },
+  "EV fomc w100 x0920 sl0": {
+   "all": {
+    "n": 39,
+    "mean": 520,
+    "t": 1.46,
+    "worst": -1205,
+    "ctl_n": 39,
+    "ctl_mean": -279,
+    "diff": 799
+   },
+   "is": {
+    "n": 25,
+    "mean": 1197,
+    "t": 2.36,
+    "worst": -1007,
+    "ctl_n": 24,
+    "ctl_mean": -40,
+    "diff": 1237
+   },
+   "oos": {
+    "n": 14,
+    "mean": -690,
+    "t": -10.2,
+    "worst": -1205,
+    "ctl_n": 15,
+    "ctl_mean": -661,
+    "diff": -28
+   }
+  },
+  "EV fomc w100 x0920 sl1500": {
+   "all": {
+    "n": 39,
+    "mean": 520,
+    "t": 1.46,
+    "worst": -1205,
+    "ctl_n": 39,
+    "ctl_mean": -279,
+    "diff": 799
+   },
+   "is": {
+    "n": 25,
+    "mean": 1197,
+    "t": 2.36,
+    "worst": -1007,
+    "ctl_n": 24,
+    "ctl_mean": -40,
+    "diff": 1237
+   },
+   "oos": {
+    "n": 14,
+    "mean": -690,
+    "t": -10.2,
+    "worst": -1205,
+    "ctl_n": 15,
+    "ctl_mean": -661,
+    "diff": -28
+   }
+  },
+  "EV fomc w100 x0945 sl0": {
+   "all": {
+    "n": 39,
+    "mean": 461,
+    "t": 1.24,
+    "worst": -1364,
+    "ctl_n": 39,
+    "ctl_mean": -98,
+    "diff": 559
+   },
+   "is": {
+    "n": 25,
+    "mean": 1091,
+    "t": 2.02,
+    "worst": -859,
+    "ctl_n": 24,
+    "ctl_mean": 261,
+    "diff": 829
+   },
+   "oos": {
+    "n": 14,
+    "mean": -664,
+    "t": -8.89,
+    "worst": -1364,
+    "ctl_n": 15,
+    "ctl_mean": -672,
+    "diff": 9
+   }
+  },
+  "EV fomc w100 x0945 sl1500": {
+   "all": {
+    "n": 39,
+    "mean": 461,
+    "t": 1.24,
+    "worst": -1364,
+    "ctl_n": 39,
+    "ctl_mean": -98,
+    "diff": 559
+   },
+   "is": {
+    "n": 25,
+    "mean": 1091,
+    "t": 2.02,
+    "worst": -859,
+    "ctl_n": 24,
+    "ctl_mean": 261,
+    "diff": 829
+   },
+   "oos": {
+    "n": 14,
+    "mean": -664,
+    "t": -8.89,
+    "worst": -1364,
+    "ctl_n": 15,
+    "ctl_mean": -672,
+    "diff": 9
+   }
+  },
+  "EV fomc w100 x1030 sl0": {
+   "all": {
+    "n": 39,
+    "mean": 524,
+    "t": 1.19,
+    "worst": -1367,
+    "ctl_n": 39,
+    "ctl_mean": -132,
+    "diff": 657
+   },
+   "is": {
+    "n": 25,
+    "mean": 1217,
+    "t": 1.87,
+    "worst": -991,
+    "ctl_n": 24,
+    "ctl_mean": 184,
+    "diff": 1033
+   },
+   "oos": {
+    "n": 14,
+    "mean": -713,
+    "t": -9.17,
+    "worst": -1367,
+    "ctl_n": 15,
+    "ctl_mean": -639,
+    "diff": -74
+   }
+  },
+  "EV fomc w100 x1030 sl1500": {
+   "all": {
+    "n": 39,
+    "mean": 524,
+    "t": 1.19,
+    "worst": -1367,
+    "ctl_n": 39,
+    "ctl_mean": -132,
+    "diff": 657
+   },
+   "is": {
+    "n": 25,
+    "mean": 1217,
+    "t": 1.87,
+    "worst": -991,
+    "ctl_n": 24,
+    "ctl_mean": 184,
+    "diff": 1033
+   },
+   "oos": {
+    "n": 14,
+    "mean": -713,
+    "t": -9.17,
+    "worst": -1367,
+    "ctl_n": 15,
+    "ctl_mean": -639,
+    "diff": -74
+   }
+  },
+  "EV fomc w150 x0920 sl0": {
+   "all": {
+    "n": 40,
+    "mean": 515,
+    "t": 1.15,
+    "worst": -10357,
+    "ctl_n": 37,
+    "ctl_mean": 21,
+    "diff": 494
+   },
+   "is": {
+    "n": 25,
+    "mean": 1217,
+    "t": 1.78,
+    "worst": -10357,
+    "ctl_n": 22,
+    "ctl_mean": 475,
+    "diff": 742
+   },
+   "oos": {
+    "n": 15,
+    "mean": -655,
+    "t": -7.7,
+    "worst": -1393,
+    "ctl_n": 15,
+    "ctl_mean": -644,
+    "diff": -11
+   }
+  },
+  "EV fomc w150 x0920 sl1500": {
+   "all": {
+    "n": 40,
+    "mean": 548,
+    "t": 1.27,
+    "worst": -9053,
+    "ctl_n": 37,
+    "ctl_mean": 21,
+    "diff": 526
+   },
+   "is": {
+    "n": 25,
+    "mean": 1269,
+    "t": 1.96,
+    "worst": -9053,
+    "ctl_n": 22,
+    "ctl_mean": 475,
+    "diff": 794
+   },
+   "oos": {
+    "n": 15,
+    "mean": -655,
+    "t": -7.7,
+    "worst": -1393,
+    "ctl_n": 15,
+    "ctl_mean": -644,
+    "diff": -11
+   }
+  },
+  "EV fomc w150 x0945 sl0": {
+   "all": {
+    "n": 40,
+    "mean": 636,
+    "t": 1.76,
+    "worst": -1352,
+    "ctl_n": 37,
+    "ctl_mean": 17,
+    "diff": 619
+   },
+   "is": {
+    "n": 25,
+    "mean": 1396,
+    "t": 2.67,
+    "worst": -872,
+    "ctl_n": 22,
+    "ctl_mean": 458,
+    "diff": 938
+   },
+   "oos": {
+    "n": 15,
+    "mean": -630,
+    "t": -7.65,
+    "worst": -1352,
+    "ctl_n": 15,
+    "ctl_mean": -628,
+    "diff": -2
+   }
+  },
+  "EV fomc w150 x0945 sl1500": {
+   "all": {
+    "n": 40,
+    "mean": 427,
+    "t": 0.98,
+    "worst": -9053,
+    "ctl_n": 37,
+    "ctl_mean": 17,
+    "diff": 409
+   },
+   "is": {
+    "n": 25,
+    "mean": 1061,
+    "t": 1.59,
+    "worst": -9053,
+    "ctl_n": 22,
+    "ctl_mean": 458,
+    "diff": 603
+   },
+   "oos": {
+    "n": 15,
+    "mean": -630,
+    "t": -7.65,
+    "worst": -1352,
+    "ctl_n": 15,
+    "ctl_mean": -628,
+    "diff": -2
+   }
+  },
+  "EV fomc w150 x1030 sl0": {
+   "all": {
+    "n": 40,
+    "mean": 781,
+    "t": 1.85,
+    "worst": -1406,
+    "ctl_n": 37,
+    "ctl_mean": 65,
+    "diff": 716
+   },
+   "is": {
+    "n": 25,
+    "mean": 1656,
+    "t": 2.7,
+    "worst": -970,
+    "ctl_n": 22,
+    "ctl_mean": 506,
+    "diff": 1150
+   },
+   "oos": {
+    "n": 15,
+    "mean": -677,
+    "t": -7.54,
+    "worst": -1406,
+    "ctl_n": 15,
+    "ctl_mean": -583,
+    "diff": -94
+   }
+  },
+  "EV fomc w150 x1030 sl1500": {
+   "all": {
+    "n": 40,
+    "mean": 579,
+    "t": 1.19,
+    "worst": -9053,
+    "ctl_n": 37,
+    "ctl_mean": 65,
+    "diff": 514
+   },
+   "is": {
+    "n": 25,
+    "mean": 1333,
+    "t": 1.79,
+    "worst": -9053,
+    "ctl_n": 22,
+    "ctl_mean": 506,
+    "diff": 826
+   },
+   "oos": {
+    "n": 15,
+    "mean": -677,
+    "t": -7.54,
+    "worst": -1406,
+    "ctl_n": 15,
+    "ctl_mean": -583,
+    "diff": -94
+   }
+  },
+  "EV fomc w200 x0920 sl0": {
+   "all": {
+    "n": 17,
+    "mean": -783,
+    "t": -8.84,
+    "worst": -1751,
+    "ctl_n": 14,
+    "ctl_mean": -122,
+    "diff": -661
+   },
+   "is": {
+    "n": 8,
+    "mean": -777,
+    "t": -7.95,
+    "worst": -1436,
+    "ctl_n": 5,
+    "ctl_mean": 858,
+    "diff": -1635
+   },
+   "oos": {
+    "n": 9,
+    "mean": -789,
+    "t": -5.29,
+    "worst": -1751,
+    "ctl_n": 9,
+    "ctl_mean": -666,
+    "diff": -123
+   }
+  },
+  "EV fomc w200 x0920 sl1500": {
+   "all": {
+    "n": 17,
+    "mean": -783,
+    "t": -8.84,
+    "worst": -1751,
+    "ctl_n": 14,
+    "ctl_mean": -122,
+    "diff": -661
+   },
+   "is": {
+    "n": 8,
+    "mean": -777,
+    "t": -7.95,
+    "worst": -1436,
+    "ctl_n": 5,
+    "ctl_mean": 858,
+    "diff": -1635
+   },
+   "oos": {
+    "n": 9,
+    "mean": -789,
+    "t": -5.29,
+    "worst": -1751,
+    "ctl_n": 9,
+    "ctl_mean": -666,
+    "diff": -123
+   }
+  },
+  "EV fomc w200 x0945 sl0": {
+   "all": {
+    "n": 17,
+    "mean": -717,
+    "t": -8.61,
+    "worst": -1665,
+    "ctl_n": 14,
+    "ctl_mean": -268,
+    "diff": -449
+   },
+   "is": {
+    "n": 8,
+    "mean": -666,
+    "t": -9.99,
+    "worst": -1022,
+    "ctl_n": 5,
+    "ctl_mean": 384,
+    "diff": -1050
+   },
+   "oos": {
+    "n": 9,
+    "mean": -763,
+    "t": -5.11,
+    "worst": -1665,
+    "ctl_n": 9,
+    "ctl_mean": -630,
+    "diff": -133
+   }
+  },
+  "EV fomc w200 x0945 sl1500": {
+   "all": {
+    "n": 17,
+    "mean": -717,
+    "t": -8.61,
+    "worst": -1665,
+    "ctl_n": 14,
+    "ctl_mean": -268,
+    "diff": -449
+   },
+   "is": {
+    "n": 8,
+    "mean": -666,
+    "t": -9.99,
+    "worst": -1022,
+    "ctl_n": 5,
+    "ctl_mean": 384,
+    "diff": -1050
+   },
+   "oos": {
+    "n": 9,
+    "mean": -763,
+    "t": -5.11,
+    "worst": -1665,
+    "ctl_n": 9,
+    "ctl_mean": -630,
+    "diff": -133
+   }
+  },
+  "EV fomc w200 x1030 sl0": {
+   "all": {
+    "n": 17,
+    "mean": -748,
+    "t": -7.86,
+    "worst": -1836,
+    "ctl_n": 14,
+    "ctl_mean": 64,
+    "diff": -812
+   },
+   "is": {
+    "n": 8,
+    "mean": -638,
+    "t": -6.16,
+    "worst": -1074,
+    "ctl_n": 5,
+    "ctl_mean": 1160,
+    "diff": -1798
+   },
+   "oos": {
+    "n": 9,
+    "mean": -845,
+    "t": -5.53,
+    "worst": -1836,
+    "ctl_n": 9,
+    "ctl_mean": -545,
+    "diff": -300
+   }
+  },
+  "EV fomc w200 x1030 sl1500": {
+   "all": {
+    "n": 17,
+    "mean": -748,
+    "t": -7.86,
+    "worst": -1836,
+    "ctl_n": 14,
+    "ctl_mean": 64,
+    "diff": -812
+   },
+   "is": {
+    "n": 8,
+    "mean": -638,
+    "t": -6.16,
+    "worst": -1074,
+    "ctl_n": 5,
+    "ctl_mean": 1160,
+    "diff": -1798
+   },
+   "oos": {
+    "n": 9,
+    "mean": -845,
+    "t": -5.53,
+    "worst": -1836,
+    "ctl_n": 9,
+    "ctl_mean": -545,
+    "diff": -300
+   }
+  },
+  "TOM pcs w50 off0 h1": {
+   "all": {
+    "n": 60,
+    "mean": -238,
+    "t": -2.31,
+    "worst": -2453,
+    "ctl_n": 59,
+    "ctl_mean": 15,
+    "diff": -253
+   },
+   "is": {
+    "n": 38,
+    "mean": -146,
+    "t": -1.24,
+    "worst": -2453,
+    "ctl_n": 37,
+    "ctl_mean": 17,
+    "diff": -163
+   },
+   "oos": {
+    "n": 22,
+    "mean": -398,
+    "t": -2.05,
+    "worst": -2157,
+    "ctl_n": 22,
+    "ctl_mean": 11,
+    "diff": -409
+   }
+  },
+  "TOM pcs w50 off0 h3": {
+   "all": {
+    "n": 59,
+    "mean": 38,
+    "t": 0.27,
+    "worst": -3042,
+    "ctl_n": 59,
+    "ctl_mean": -157,
+    "diff": 195
+   },
+   "is": {
+    "n": 38,
+    "mean": 198,
+    "t": 1.12,
+    "worst": -3042,
+    "ctl_n": 37,
+    "ctl_mean": -113,
+    "diff": 311
+   },
+   "oos": {
+    "n": 21,
+    "mean": -253,
+    "t": -1.19,
+    "worst": -1886,
+    "ctl_n": 22,
+    "ctl_mean": -232,
+    "diff": -21
+   }
+  },
+  "TOM pcs w50 off100 h1": {
+   "all": {
+    "n": 60,
+    "mean": -137,
+    "t": -1.6,
+    "worst": -2068,
+    "ctl_n": 59,
+    "ctl_mean": -9,
+    "diff": -128
+   },
+   "is": {
+    "n": 38,
+    "mean": -19,
+    "t": -0.21,
+    "worst": -1098,
+    "ctl_n": 37,
+    "ctl_mean": -24,
+    "diff": 5
+   },
+   "oos": {
+    "n": 22,
+    "mean": -340,
+    "t": -2.02,
+    "worst": -2068,
+    "ctl_n": 22,
+    "ctl_mean": 16,
+    "diff": -356
+   }
+  },
+  "TOM pcs w50 off100 h3": {
+   "all": {
+    "n": 59,
+    "mean": -60,
+    "t": -0.49,
+    "worst": -2903,
+    "ctl_n": 59,
+    "ctl_mean": -346,
+    "diff": 286
+   },
+   "is": {
+    "n": 38,
+    "mean": -6,
+    "t": -0.04,
+    "worst": -2903,
+    "ctl_n": 37,
+    "ctl_mean": -436,
+    "diff": 430
+   },
+   "oos": {
+    "n": 21,
+    "mean": -157,
+    "t": -0.86,
+    "worst": -1792,
+    "ctl_n": 22,
+    "ctl_mean": -194,
+    "diff": 37
+   }
+  },
+  "TOM pcs w100 off0 h1": {
+   "all": {
+    "n": 0,
+    "mean": null,
+    "t": null,
+    "worst": null,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "is": {
+    "n": 0,
+    "mean": null,
+    "t": null,
+    "worst": null,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "oos": {
+    "n": 0,
+    "mean": null,
+    "t": null,
+    "worst": null,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   }
+  },
+  "TOM pcs w100 off0 h3": {
+   "all": {
+    "n": 0,
+    "mean": null,
+    "t": null,
+    "worst": null,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "is": {
+    "n": 0,
+    "mean": null,
+    "t": null,
+    "worst": null,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "oos": {
+    "n": 0,
+    "mean": null,
+    "t": null,
+    "worst": null,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   }
+  },
+  "TOM pcs w100 off100 h1": {
+   "all": {
+    "n": 0,
+    "mean": null,
+    "t": null,
+    "worst": null,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "is": {
+    "n": 0,
+    "mean": null,
+    "t": null,
+    "worst": null,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "oos": {
+    "n": 0,
+    "mean": null,
+    "t": null,
+    "worst": null,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   }
+  },
+  "TOM pcs w100 off100 h3": {
+   "all": {
+    "n": 0,
+    "mean": null,
+    "t": null,
+    "worst": null,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "is": {
+    "n": 0,
+    "mean": null,
+    "t": null,
+    "worst": null,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "oos": {
+    "n": 0,
+    "mean": null,
+    "t": null,
+    "worst": null,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   }
+  },
+  "TOM cds w50 h1": {
+   "all": {
+    "n": 60,
+    "mean": -305,
+    "t": -3.38,
+    "worst": -1911,
+    "ctl_n": 59,
+    "ctl_mean": -123,
+    "diff": -182
+   },
+   "is": {
+    "n": 38,
+    "mean": -229,
+    "t": -2.25,
+    "worst": -1911,
+    "ctl_n": 37,
+    "ctl_mean": -155,
+    "diff": -74
+   },
+   "oos": {
+    "n": 22,
+    "mean": -436,
+    "t": -2.54,
+    "worst": -1729,
+    "ctl_n": 22,
+    "ctl_mean": -69,
+    "diff": -367
+   }
+  },
+  "TOM cds w50 h3": {
+   "all": {
+    "n": 59,
+    "mean": -454,
+    "t": -3.61,
+    "worst": -2505,
+    "ctl_n": 59,
+    "ctl_mean": -599,
+    "diff": 145
+   },
+   "is": {
+    "n": 38,
+    "mean": -485,
+    "t": -2.86,
+    "worst": -2505,
+    "ctl_n": 37,
+    "ctl_mean": -756,
+    "diff": 271
+   },
+   "oos": {
+    "n": 21,
+    "mean": -397,
+    "t": -2.22,
+    "worst": -1628,
+    "ctl_n": 22,
+    "ctl_mean": -334,
+    "diff": -63
+   }
+  },
+  "TOM cds w100 h1": {
+   "all": {
+    "n": 4,
+    "mean": 426,
+    "t": 0.42,
+    "worst": -2124,
+    "ctl_n": 7,
+    "ctl_mean": -269,
+    "diff": 695
+   },
+   "is": {
+    "n": 2,
+    "mean": -245,
+    "t": null,
+    "worst": -2124,
+    "ctl_n": 5,
+    "ctl_mean": -186,
+    "diff": -59
+   },
+   "oos": {
+    "n": 2,
+    "mean": 1098,
+    "t": null,
+    "worst": -224,
+    "ctl_n": 2,
+    "ctl_mean": -476,
+    "diff": 1573
+   }
+  },
+  "TOM cds w100 h3": {
+   "all": {
+    "n": 1,
+    "mean": 2850,
+    "t": null,
+    "worst": 2850,
+    "ctl_n": 1,
+    "ctl_mean": 1716,
+    "diff": 1134
+   },
+   "is": {
+    "n": 1,
+    "mean": 2850,
+    "t": null,
+    "worst": 2850,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "oos": {
+    "n": 0,
+    "mean": null,
+    "t": null,
+    "worst": null,
+    "ctl_n": 1,
+    "ctl_mean": 1716,
+    "diff": null
+   }
+  }
+ }
+}

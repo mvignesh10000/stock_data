@@ -93,3 +93,32 @@ Round-3 caveats:
 - The hedged-book account guard (skip the buy if the spread is down Rs 1,500 by 12:30) is not in the backtest, per the spec, which is the harsher case for the day limit.
 - SENSEX cache starts 2025-09, so every SENSEX check has 19-59 trades.
 - Raw round-3 series are in results/hunt/raw (git-ignored). Reproduce: round3_grid.py, round3_risk_grid.py, round3_mbig.py, the batch-sweeps in the specs, round2_risk_robust.py, round2_wf.py, risk_overlay.py (book), round3_snoop.py (A, B, C), then `python3 research/hunt/round3_score.py`.
+
+# Round 4
+
+Walk-forward: fit 2021-11..2024-12, OOS 2025-01 on. Limits: Rs 1 lakh, margin <= Rs 1 lakh, day >= -3%, week >= -5%. Each spec's own index pre-check was run first; option cells only where the check passed (or reported only, marked "ineligible").
+
+**Nothing in round 4 passes. No Tier 1, no Tier 2.**
+
+| Spec | Pre-check result | Verdict |
+|---|---|---|
+| round4_synthetic_lead (rules) | Step 1 FAIL. Forward move after a futures/spot lead is <= ~1.2 bps in every cell (needs >= 3.5 bps, |t| >= 3). Index "catches up" more than the option does. | FAIL, no Step 2 |
+| round4_calendar_flows (rules) | Step 1 FAIL. Turn-of-month day mean +5.8 bps IS (t 1.03), pre-holiday +12.5 bps (t 1.2); gate needs >= 15 bps, t >= 2 IS and >= 10 bps OOS. Range uplift +8% vs +20% needed. | FAIL, no Step 2 |
+| round4_dealer_gamma (quant) | FAIL. GEX tercile IS ratio low .767 / mid .791 / high .836 (diff .069 < .10). OOS continuation not weaker in high-gamma (low 5.09 vs high 0.85, wrong way). | FAIL, engine grid (`configs/hunt/round4_gates.jsonl`) not run |
+| round4_term_slope (quant) | FAIL. Slope separates ratio (diff .118) and OOS order holds, but continuation is stronger in the lowest-ratio tercile (IS 5.02 vs 0.68 / 1.19). Slope-VIX corr 0.007. | FAIL, Part B not run |
+| round4_flow_calendar (quant) | Part A FAIL: TOM diff +14.99 bp but t 0.69 (pre-holiday -9.94 bp, t -0.79). Part B (ineligible, reported): TOM off0 PF 0.85 (OOS 0.54), pre-holiday off0 PF 0.35, both PF 0.67, Rs 32-38k margin. | FAIL |
+| round4_rsi2_dip (trader) | Part A FAIL. RSI2 t5 h5: n 70, mean +0.29%, excess t 1.19; t10: n 134, excess t -0.44. 2025-26 negative. | FAIL, Part B not run |
+| round4_swing_trend (trader) | Part A FAIL. Donchian 20/10: n 131, excess -0.243%, t -0.75; 55/20: n 57, excess -0.061%, t -0.1 (+1.13 in 2015-20, -1.13 in 2021-26). | FAIL, Part B not run |
+| round4_event_crush (risk) | No cell positive in both halves. India events (RBI/Budget/election) fly: 37 trades, all lose, mean -Rs 600, t -14.9. FOMC best IS cell (w150 x10:30, IS +1,656/trade, t 2.7) is -677 OOS. | FAIL |
+| round4_turn_of_month (risk) | Step 1 index: h1 t 1.80, h3 t 2.02 (diff vs all days 0.199 %, borderline); the required 2000-2012 half is not available (index history starts 2015). Option cells (reported anyway): put credit spread w50 h1 -238/trade t -2.31; call debit spread h1 t -3.38, h3 t -3.61. | FAIL |
+
+**Month-turn family** (flow_calendar + calendar_flows + turn_of_month judged as one family): index edge t 0.7-2.0 with sign flips across halves; every option structure loses after costs. Family-wise nothing survives, so no luck adjustment is needed to reject it.
+
+**Luck test, event-crush grid** (54 cells, White Reality Check / Hansen SPA, `round3_snoop.py`): best cell "EV fomc w150 x1030 sl0", t 1.69, RC p 0.086, SPA_c p 0.135, 80 trades; about 110 trades (~23 more months) would be needed for t = 2. Not significant.
+
+Round-4 caveats:
+- No UPSTOX_ACCESS_TOKEN here, so official-close checks could not run (none of the round-4 specs needed them for the verdicts).
+- NSE holiday list is not in the repo: holidays were inferred from gaps in the 1-min cache, so pre-holiday days are approximate.
+- NIFTY daily index starts 2015 only; the turn-of-month 2000-2012 half and 2013-onward label in `round4_risk_sim.py` output cannot be satisfied as specified. SENSEX data starts 2025-09; there is no BANKNIFTY data.
+- Part B of the gate and daily specs was deliberately not run because their pre-checks failed, as the specs require.
+- Reproduce: `round4_gates.py`, `round4_calendar.py`, `round4_daily.py A`, `round4_risk_sim.py --index <nifty daily csv>`, engine `lead-study` and `calendar-study`, `round3_snoop.py` on the EV cells. Outputs are `results/hunt/round4_*.json`.

@@ -1,0 +1,384 @@
+{
+ "closes": [
+  20150109,
+  20261106,
+  2915
+ ],
+ "drift_pct_per_day": 0.0432,
+ "RSI2 t5 h5": {
+  "all": {
+   "n": 70,
+   "mean_pct": 0.29,
+   "mean_pts": 42.7,
+   "excess_pct": 0.242,
+   "t": 1.42,
+   "t_excess": 1.19,
+   "win_pct": 64,
+   "worst_pct": -5.61,
+   "hold_days": 3.6
+  },
+  "long": {
+   "n": 48,
+   "mean_pct": 0.471,
+   "mean_pts": 75.8,
+   "excess_pct": 0.324,
+   "t": 2.36,
+   "t_excess": 1.58,
+   "win_pct": 73,
+   "worst_pct": -3.75,
+   "hold_days": 3.4
+  },
+  "short": {
+   "n": 22,
+   "mean_pct": -0.105,
+   "mean_pts": -29.7,
+   "excess_pct": 0.062,
+   "t": -0.22,
+   "t_excess": 0.13,
+   "win_pct": 45,
+   "worst_pct": -5.61,
+   "hold_days": 3.9
+  },
+  "2015-20": {
+   "n": 31,
+   "mean_pct": 0.277,
+   "mean_pts": 26.1,
+   "excess_pct": 0.225,
+   "t": 0.8,
+   "t_excess": 0.65,
+   "win_pct": 65,
+   "worst_pct": -5.61,
+   "hold_days": 3.5
+  },
+  "2021-26": {
+   "n": 39,
+   "mean_pct": 0.301,
+   "mean_pts": 55.8,
+   "excess_pct": 0.255,
+   "t": 1.22,
+   "t_excess": 1.05,
+   "win_pct": 64,
+   "worst_pct": -3.75,
+   "hold_days": 3.6
+  },
+  "2021-24": {
+   "n": 28,
+   "mean_pct": 0.49,
+   "mean_pts": 93.9,
+   "excess_pct": 0.405,
+   "t": 1.62,
+   "t_excess": 1.36,
+   "win_pct": 75,
+   "worst_pct": -3.75,
+   "hold_days": 3.5
+  },
+  "2025-26": {
+   "n": 11,
+   "mean_pct": -0.18,
+   "mean_pts": -41.0,
+   "excess_pct": -0.129,
+   "t": -0.45,
+   "t_excess": -0.33,
+   "win_pct": 36,
+   "worst_pct": -2.53,
+   "hold_days": 4.1
+  },
+  "years_pct": {
+   "2015": 0.83,
+   "2016": 4.08,
+   "2017": -0.43,
+   "2018": 1.45,
+   "2019": -2.33,
+   "2020": 4.97,
+   "2021": 9.09,
+   "2022": -1.72,
+   "2023": -1.93,
+   "2024": 8.28,
+   "2025": -3.27,
+   "2026": 1.29
+  },
+  "years_positive": "7/12"
+ },
+ "RSI2 t10 h5": {
+  "all": {
+   "n": 134,
+   "mean_pct": -0.01,
+   "mean_pts": -1.9,
+   "excess_pct": -0.072,
+   "t": -0.06,
+   "t_excess": -0.44,
+   "win_pct": 61,
+   "worst_pct": -8.38,
+   "hold_days": 3.4
+  },
+  "long": {
+   "n": 99,
+   "mean_pct": 0.202,
+   "mean_pts": 37.9,
+   "excess_pct": 0.061,
+   "t": 1.28,
+   "t_excess": 0.37,
+   "win_pct": 67,
+   "worst_pct": -5.78,
+   "hold_days": 3.3
+  },
+  "short": {
+   "n": 35,
+   "mean_pct": -0.611,
+   "mean_pts": -114.7,
+   "excess_pct": -0.445,
+   "t": -1.46,
+   "t_excess": -1.08,
+   "win_pct": 46,
+   "worst_pct": -8.38,
+   "hold_days": 3.8
+  },
+  "2015-20": {
+   "n": 56,
+   "mean_pct": -0.078,
+   "mean_pts": -10.3,
+   "excess_pct": -0.133,
+   "t": -0.31,
+   "t_excess": -0.52,
+   "win_pct": 59,
+   "worst_pct": -7.69,
+   "hold_days": 3.4
+  },
+  "2021-26": {
+   "n": 78,
+   "mean_pct": 0.039,
+   "mean_pts": 4.1,
+   "excess_pct": -0.027,
+   "t": 0.18,
+   "t_excess": -0.13,
+   "win_pct": 63,
+   "worst_pct": -8.38,
+   "hold_days": 3.5
+  },
+  "2021-24": {
+   "n": 51,
+   "mean_pct": 0.158,
+   "mean_pts": 25.6,
+   "excess_pct": 0.051,
+   "t": 0.67,
+   "t_excess": 0.22,
+   "win_pct": 63,
+   "worst_pct": -4.54,
+   "hold_days": 3.4
+  },
+  "2025-26": {
+   "n": 27,
+   "mean_pct": -0.186,
+   "mean_pts": -36.5,
+   "excess_pct": -0.176,
+   "t": -0.44,
+   "t_excess": -0.43,
+   "win_pct": 63,
+   "worst_pct": -8.38,
+   "hold_days": 3.6
+  },
+  "years_pct": {
+   "2015": 1.42,
+   "2016": 3.37,
+   "2017": -0.62,
+   "2018": -0.54,
+   "2019": -2.23,
+   "2020": -5.77,
+   "2021": 9.71,
+   "2022": -6.24,
+   "2023": 0.69,
+   "2024": 3.89,
+   "2025": -1.6,
+   "2026": -3.41
+  },
+  "years_positive": "5/12"
+ },
+ "DON 20/10": {
+  "all": {
+   "n": 131,
+   "mean_pct": -0.076,
+   "mean_pts": -29.3,
+   "excess_pct": -0.243,
+   "t": -0.22,
+   "t_excess": -0.75,
+   "win_pct": 36,
+   "worst_pct": -7.76,
+   "hold_days": 16.7
+  },
+  "long": {
+   "n": 68,
+   "mean_pct": 0.658,
+   "mean_pts": 76.6,
+   "excess_pct": -0.197,
+   "t": 1.52,
+   "t_excess": -0.53,
+   "win_pct": 46,
+   "worst_pct": -4.67,
+   "hold_days": 19.8
+  },
+  "short": {
+   "n": 63,
+   "mean_pct": -0.868,
+   "mean_pts": -143.5,
+   "excess_pct": -0.292,
+   "t": -1.7,
+   "t_excess": -0.53,
+   "win_pct": 25,
+   "worst_pct": -7.76,
+   "hold_days": 13.3
+  },
+  "2015-20": {
+   "n": 67,
+   "mean_pct": 0.155,
+   "mean_pts": 26.1,
+   "excess_pct": -0.052,
+   "t": 0.3,
+   "t_excess": -0.1,
+   "win_pct": 37,
+   "worst_pct": -7.76,
+   "hold_days": 16.8
+  },
+  "2021-26": {
+   "n": 64,
+   "mean_pct": -0.318,
+   "mean_pts": -87.2,
+   "excess_pct": -0.442,
+   "t": -0.73,
+   "t_excess": -1.14,
+   "win_pct": 34,
+   "worst_pct": -7.56,
+   "hold_days": 16.6
+  },
+  "2021-24": {
+   "n": 41,
+   "mean_pct": -0.002,
+   "mean_pts": -19.1,
+   "excess_pct": -0.172,
+   "t": -0.0,
+   "t_excess": -0.32,
+   "win_pct": 39,
+   "worst_pct": -6.29,
+   "hold_days": 18.4
+  },
+  "2025-26": {
+   "n": 23,
+   "mean_pct": -0.881,
+   "mean_pts": -208.8,
+   "excess_pct": -0.924,
+   "t": -1.85,
+   "t_excess": -1.74,
+   "win_pct": 26,
+   "worst_pct": -7.56,
+   "hold_days": 13.3
+  },
+  "years_pct": {
+   "2015": -11.65,
+   "2016": 0.7,
+   "2017": 5.62,
+   "2018": 3.4,
+   "2019": -9.83,
+   "2020": 22.15,
+   "2021": -4.18,
+   "2022": 10.84,
+   "2023": 14.3,
+   "2024": -21.06,
+   "2025": -15.01,
+   "2026": -5.26
+  },
+  "years_positive": "6/12"
+ },
+ "DON 55/20": {
+  "all": {
+   "n": 57,
+   "mean_pct": 0.463,
+   "mean_pts": 10.9,
+   "excess_pct": -0.061,
+   "t": 0.66,
+   "t_excess": -0.1,
+   "win_pct": 42,
+   "worst_pct": -6.75,
+   "hold_days": 33.7
+  },
+  "long": {
+   "n": 35,
+   "mean_pct": 1.315,
+   "mean_pts": 134.1,
+   "excess_pct": -0.298,
+   "t": 1.5,
+   "t_excess": -0.41,
+   "win_pct": 51,
+   "worst_pct": -6.51,
+   "hold_days": 37.3
+  },
+  "short": {
+   "n": 22,
+   "mean_pct": -0.892,
+   "mean_pts": -185.0,
+   "excess_pct": 0.315,
+   "t": -0.79,
+   "t_excess": 0.26,
+   "win_pct": 27,
+   "worst_pct": -6.75,
+   "hold_days": 28.0
+  },
+  "2015-20": {
+   "n": 27,
+   "mean_pct": 1.762,
+   "mean_pts": 197.9,
+   "excess_pct": 1.13,
+   "t": 1.4,
+   "t_excess": 0.96,
+   "win_pct": 48,
+   "worst_pct": -4.97,
+   "hold_days": 37.7
+  },
+  "2021-26": {
+   "n": 30,
+   "mean_pct": -0.706,
+   "mean_pts": -157.3,
+   "excess_pct": -1.133,
+   "t": -1.07,
+   "t_excess": -2.14,
+   "win_pct": 37,
+   "worst_pct": -6.75,
+   "hold_days": 30.2
+  },
+  "2021-24": {
+   "n": 20,
+   "mean_pct": -0.707,
+   "mean_pts": -148.2,
+   "excess_pct": -1.365,
+   "t": -0.77,
+   "t_excess": -1.92,
+   "win_pct": 35,
+   "worst_pct": -6.75,
+   "hold_days": 32.2
+  },
+  "2025-26": {
+   "n": 10,
+   "mean_pct": -0.704,
+   "mean_pts": -175.4,
+   "excess_pct": -0.67,
+   "t": -0.85,
+   "t_excess": -0.92,
+   "win_pct": 40,
+   "worst_pct": -3.17,
+   "hold_days": 26.0
+  },
+  "years_pct": {
+   "2015": -16.59,
+   "2016": 12.05,
+   "2017": 6.28,
+   "2018": -1.69,
+   "2019": -2.17,
+   "2020": 49.69,
+   "2021": 4.04,
+   "2022": -13.69,
+   "2023": 4.95,
+   "2024": -9.44,
+   "2025": -2.28,
+   "2026": -4.77
+  },
+  "years_positive": "5/12"
+ }
+}
