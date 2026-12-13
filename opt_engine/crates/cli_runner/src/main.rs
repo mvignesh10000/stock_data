@@ -5,11 +5,15 @@
 //!   opt_engine backtest    --cache FILE --strategy-config CFG.json [--date-from N] [--date-to N] --out OUT.json
 //!   opt_engine batch-sweep --cache FILE --batch-file GRID.jsonl [--date-from N] [--date-to N] --out OUT.json [--with-daily]
 //!   opt_engine settle-study --cache FILE --out ROWS.csv [--date-from N] [--date-to N] [--official CLOSES.csv] [--split N]
+//!   opt_engine lead-study --cache FILE [--date-from N] [--date-to N] [--split N] [--from-time 09:45] [--to-time 15:00] [--window 30] [--min-valid 20]
+//!   opt_engine calendar-study --cache FILE [--date-from N] [--date-to N] [--split N] [--holidays FILE] [--dates-out DATES.json]
 //!
 //! A strategy config is either a bare `NdConfig` object, or
 //! `{"strategy": {...}, "exec": {...}, "gates": {...}}`, or a portfolio
 //! `{"portfolio": [cfg, cfg, ...], "exec": {...}, "gates": {...}}` whose daily P&L is summed.
 
+mod calendar;
+mod lead_study;
 mod metrics;
 mod study;
 
@@ -24,6 +28,7 @@ use std::path::PathBuf;
 use std::time::Instant;
 use strategy_api::algotest::AlgoTestStrategy;
 use strategy_api::nd_seller::NdSeller;
+use strategy_api::lead::LeadStrategy;
 use strategy_api::settle::SettleStrategy;
 use strategy_api::{IntradayStrategy, MarketView};
 
@@ -79,6 +84,7 @@ fn run_single(days: &[TradingDayData], strat_cfg: &Value, exec: &ExecConfig, kee
     let mut strat: Box<dyn IntradayStrategy> = match strat_cfg.get("kind").and_then(|k| k.as_str()) {
         Some("algotest") => Box::new(AlgoTestStrategy::from_value(strat_cfg.clone())?),
         Some("settle") => Box::new(SettleStrategy::from_value(strat_cfg.clone())?),
+        Some("lead") => Box::new(LeadStrategy::from_value(strat_cfg.clone())?),
         _ => Box::new(NdSeller::from_value(strat_cfg.clone())?),
     };
     let mut out = Vec::with_capacity(days.len());
@@ -135,6 +141,7 @@ fn make_strategy(cfg: &Value) -> Result<Box<dyn IntradayStrategy>, String> {
     Ok(match cfg.get("kind").and_then(|k| k.as_str()) {
         Some("algotest") => Box::new(AlgoTestStrategy::from_value(cfg.clone())?),
         Some("settle") => Box::new(SettleStrategy::from_value(cfg.clone())?),
+        Some("lead") => Box::new(LeadStrategy::from_value(cfg.clone())?),
         _ => Box::new(NdSeller::from_value(cfg.clone())?),
     })
 }
@@ -358,6 +365,20 @@ fn main() {
             let rep = study::run(days, a.req("out"), a.get("official"), a.num("split", 20240701));
             println!("{}", rep);
         }
+        "lead-study" => {
+            let cache = data_loader::load_cache(&PathBuf::from(a.req("cache")));
+            let days = slice_days(&cache, a.num("date-from", 0), a.num("date-to", 99_999_999));
+            let rep = lead_study::run(days, a.num("split", 20250101), a.get("from-time").unwrap_or("09:45"), a.get("to-time").unwrap_or("15:00"),
+                                      a.num("window", 30) as usize, a.num("min-valid", 20) as usize);
+            println!("{}", rep);
+        }
+        "calendar-study" => {
+            let cache = data_loader::load_cache(&PathBuf::from(a.req("cache")));
+            let days = slice_days(&cache, a.num("date-from", 0), a.num("date-to", 99_999_999));
+            let hol = calendar::read_dates(a.get("holidays"));
+            let rep = calendar::run(days, a.num("split", 20250101), &hol, a.get("dates-out"));
+            println!("{}", rep);
+        }
         "batch-sweep" => {
             let t0 = Instant::now();
             let cache = data_loader::load_cache(&PathBuf::from(a.req("cache")));
@@ -397,7 +418,7 @@ fn main() {
             println!("{}", json!({"status": "SUCCESS", "runs": rep["runs"], "execution_time_ms": rep["execution_time_ms"]}));
         }
         _ => {
-            eprintln!("usage: opt_engine <build-cache|info|backtest|batch-sweep> ...");
+            eprintln!("usage: opt_engine <build-cache|info|backtest|batch-sweep|settle-study|lead-study|calendar-study> ...");
             std::process::exit(2);
         }
     }
