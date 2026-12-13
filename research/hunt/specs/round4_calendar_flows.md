@@ -6,6 +6,12 @@ money flow, not price: salaries and SIP debits early in the month, fund window-d
 traders closing positions before a holiday. If the effect is real, a directional option buy (or a debit spread) on those
 days only would have a reason to win that has nothing to do with the 12:30 trend family.
 
+## Overlap with the other round-4 calendar specs
+`round4_flow_calendar` (quant) and `round4_turn_of_month` (risk) test the same calendar idea as OVERNIGHT spreads held
+across the month turn, in Python, from daily closes. This spec is the intraday half they leave out: does the effect show
+between 09:20 and 15:15 (what the user's intraday app can hold), and do those days move more (for a straddle)? It uses
+the 1-minute cache in Rust and needs no new data. Treat all three as one family when counting cells tried.
+
 ## Sources (and counter-evidence)
 - N. Satish (2023), "Indian Stock Market Regularity: The Turn of the Month Effect" (RePEc rfb/journl v15 i2): reports a
   significant TOM effect in India. Search snippet only.
