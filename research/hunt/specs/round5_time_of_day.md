@@ -14,6 +14,11 @@ is earned unevenly through the day. Two studies say it is:
   positive in the first half hour after the open (+29 bp, 09:35-10:00) and the last half hour (+19 bp), from mid-quotes,
   before costs.
 
+## Overlap with round5_intraday_long_vol.md (risk)
+That spec, written at the same time from the same Bhat et al. paper, tests one trade: buy the straddle for the whole
+non-expiry session. This map is wider (five windows, single legs, the sell side, expiry day) and has its own snooping test
+over all 145 cells. If both find the same thing, count it as one edge, not two.
+
 ## The map (no signal, one fixed trade per cell)
 Cells: dte bucket (d0 expiry day, d1, d2, d34 = 3-4 days, all) x window (W1 09:20-10:00, W2 10:00-11:30, W3 11:30-13:00,
 W4 13:00-14:30, W5 14:30-15:15) x instrument (ATM CE, ATM PE, ATM straddle SD) x side.
