@@ -16,7 +16,7 @@ only trades after compression.
   +1,087,522. Implied win rates are only about 24-31 % and the positive/negative counts do not add up to the totals,
   so the table is shaky: https://unofficed.com/courses/backtesting-buddha/lessons/backtesting-narrow-range-inside-bar-strategy-using-python/
 - TradingView idea "NIFTY fall expected after consecutive NR7 candles" (a single chart call, no statistics):
-  https://www.tradingview.com/chart/NIFTY/ImlRzFmV-NIFTY-Fall-Expected-after-Consecutive-NR7-Candles (Thai mirror seen)
+  https://th.tradingview.com/chart/NIFTY/ImlRzFmV-NIFTY-Fall-Expected-after-Consecutive-NR7-Candles
 - LuxAlgo's NR4/NR7 explainer (definitions only): https://www.luxalgo.com/library/concept/nr4-nr7-narrow-range-bars.md
 
 ## Signals (signal day s, traded day n = next trading day)
