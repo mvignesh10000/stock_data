@@ -66,3 +66,9 @@ Round-2 caveats:
 - Lift configs were run although the robust test failed, only to document that none helps; per the spec nothing should be lifted.
 - SAR/MSTR run on weekly proxy contracts (store holds the nearest two weeklies), so they are not the sources' monthly trades.
 - Raw round-2 series are in results/hunt/raw (git-ignored). Reproduce: round2_grid.py, round2_risk_grid.py, round2_regime.py, the batch-sweeps listed in the specs, round2_sim.py, round2_why.py, round2_risk_robust.py, round2_wf.py, risk_overlay.py (two-expiry), then `python3 research/hunt/round2_score.py`.
+
+## Instagram time dilation (xaxis_9), Tier 3
+
+| Spec | IS-picked cell | IS %/mo | OOS %/mo | OOS trades | OOS worst day / week | Verdict |
+|---|---|---|---|---|---|---|
+| insta_time_dilation | TDT 5m c13 H13 all | 0.0 | -1.57 | 54 | -2.61 / -3.5 | FAIL: IS pick loses OOS; tdt beats its ctrl twin in 15/18 cells, c13 18/18, c9 18/18 (OOS %/mo). Best OOS cell TDT 60m c9 H5 all (2.09 %/mo on 30 trades) is hindsight on a tiny sample. See results/hunt/insta_time_dilation/SUMMARY.md. |
