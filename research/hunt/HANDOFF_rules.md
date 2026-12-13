@@ -1,0 +1,24 @@
+# Rules specialist: handoff (rounds 1-6)
+
+For a fresh session picking up the exchange-rules line of the strategy hunt. Results and verdicts for every round
+live in results/hunt/LEADERBOARD.md; this file lists what the rules specialist built and where it stands.
+Same brief every round: ₹1 lakh, 1 lot, risk 1-2%/trade, daily stop -3%, weekly -5%; pass = OOS >= 3%/month, t >= 2,
+worst day >= -3%, no week < -5%, neighbours positive, SPA p <= 0.10. Research only: no orders, no pushes to main.
+
+| Round | Specs (research/hunt/specs) | Engine support | Result |
+|---|---|---|---|
+| 1 | rules_* (settlement-window, expiry-day rules) | oms `settle_expiry`, STT on exercise; strategy_api/src/settle.rs; `settle-study`; algotest `hold_to_settlement` | failed |
+| 2 | round2_settle_hold, round2_two_expiry, round2_1dte_fly | same | failed |
+| 3 | round3_settle_nearmiss | risk_overlay.py `--from` | failed |
+| 4 | round4_synthetic_lead, round4_calendar_flows | strategy_api/src/lead.rs (`kind: lead`), `lead-study`, `calendar-study` | failed: options lead the index by about 1-2 bps, too small to buy |
+| 5 | round5_option_flow, round5_positioning_daily | strategy_api/src/flow.rs (`kind: flow`), `flow-study`, `pcr-study` | failed: OI flow moves the index 0.3-0.5 bps; PCR best bucket 8 bps vs 25 bps gate |
+| 6 | round6_rule_regimes, round6_cross_expiry | `regime-study`, `cross-study`, research/hunt/round6_cross_configs.py | not run yet |
+
+Round 6 in one line each:
+- rule_regimes: split NIFTY 2021-26 at 2024-11-20 and 2025-09-01 and test whether 0/1DTE seller points or trend
+  continuation changed; if yes, re-run the round-3 near-misses on post-rule data only (no new parameters).
+- cross_expiry: does the SENSEX Thursday expiry pin or calm the NIFTY on a day the NIFTY does not expire?
+
+Data: data/cache/nifty_5y.bin (NIFTY 1-min, 2021-11 to 2026-11), data/cache/sensex_upx.bin (from 2025-09).
+nsearchives.nseindia.com is blocked from the cloud sessions; the Kaggle participant-OI copy ends 2023-04.
+Every study is a subcommand of opt_engine (crates/cli_runner/src/main.rs lists the usage lines); each has a unit test.

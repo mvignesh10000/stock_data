@@ -8,6 +8,8 @@
 //!   opt_engine lead-study --cache FILE [--date-from N] [--date-to N] [--split N] [--from-time 09:45] [--to-time 15:00] [--window 30] [--min-valid 20]
 //!   opt_engine flow-study --cache FILE [--date-from N] [--date-to N] [--split N] [--from-time 10:00] [--to-time 14:30] [--every 5] [--window 30] [--k-steps 3]
 //!   opt_engine pcr-study --cache FILE [--date-from N] [--date-to N] [--split N] [--participant FII.csv] [--dates-out DATES.json]
+//!   opt_engine regime-study --cache FILE [--date-from N] [--date-to N] [--settle]
+//!   opt_engine cross-study --cache NIFTY.bin --sensex-cache SENSEX.bin [--split N] [--pin-bps 15] [--dates-out DATES.json]
 //!   opt_engine calendar-study --cache FILE [--date-from N] [--date-to N] [--split N] [--holidays FILE] [--dates-out DATES.json]
 //!
 //! A strategy config is either a bare `NdConfig` object, or
@@ -15,10 +17,12 @@
 //! `{"portfolio": [cfg, cfg, ...], "exec": {...}, "gates": {...}}` whose daily P&L is summed.
 
 mod calendar;
+mod cross_study;
 mod flow_study;
 mod lead_study;
 mod metrics;
 mod pcr_study;
+mod regime_study;
 mod study;
 
 use core_types::{ChainCache, TradingDayData, MINUTES};
@@ -386,6 +390,19 @@ fn main() {
                                       a.num("every", 5) as usize, a.num("window", 30) as usize, a.num("k-steps", 3) as i64);
             println!("{}", rep);
         }
+        "regime-study" => {
+            let cache = data_loader::load_cache(&PathBuf::from(a.req("cache")));
+            let days = slice_days(&cache, a.num("date-from", 0), a.num("date-to", 99_999_999));
+            println!("{}", regime_study::run(days, a.flags.iter().any(|f| f == "settle")));
+        }
+        "cross-study" => {
+            let cache = data_loader::load_cache(&PathBuf::from(a.req("cache")));
+            let sx = data_loader::load_cache(&PathBuf::from(a.req("sensex-cache")));
+            let days = slice_days(&cache, a.num("date-from", 0), a.num("date-to", 99_999_999));
+            let sdays = slice_days(&sx, a.num("date-from", 0), a.num("date-to", 99_999_999));
+            let pin = a.get("pin-bps").and_then(|v| v.parse::<f64>().ok()).unwrap_or(15.0);
+            println!("{}", cross_study::run(days, sdays, a.num("split", 20260501), pin, a.get("dates-out")));
+        }
         "pcr-study" => {
             let cache = data_loader::load_cache(&PathBuf::from(a.req("cache")));
             let days = slice_days(&cache, a.num("date-from", 0), a.num("date-to", 99_999_999));
@@ -439,7 +456,7 @@ fn main() {
             println!("{}", json!({"status": "SUCCESS", "runs": rep["runs"], "execution_time_ms": rep["execution_time_ms"]}));
         }
         _ => {
-            eprintln!("usage: opt_engine <build-cache|info|backtest|batch-sweep|settle-study|lead-study|flow-study|pcr-study|calendar-study> ...");
+            eprintln!("usage: opt_engine <build-cache|info|backtest|batch-sweep|settle-study|lead-study|flow-study|pcr-study|regime-study|cross-study|calendar-study> ...");
             std::process::exit(2);
         }
     }
