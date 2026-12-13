@@ -1,0 +1,13 @@
+{
+ "configs": 36,
+ "days": 1233,
+ "best": "R2B nifty d1 t1330 z0.7 itm1 sl60",
+ "best_mean_per_day": 35.0,
+ "best_t": 1.69,
+ "reality_check_p": 0.3946,
+ "spa_c_p": 0.2904,
+ "best_trades": 44,
+ "best_sharpe_per_trade": 0.261,
+ "trades_needed_for_t2": 59,
+ "extra_months_needed": 20.6
+}

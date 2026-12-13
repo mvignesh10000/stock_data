@@ -1,0 +1,68 @@
+{
+ "pick": {
+  "name": "R3D nifty z0.5 itm2 slpts40 x1525",
+  "is": {
+   "trades": 99,
+   "per_month_pct": 1.39,
+   "worst_day_pct": -2.78,
+   "worst_week_pct": -2.78,
+   "max_dd_pct": 24.36,
+   "profitable_months": "20/38",
+   "peak_margin": 0
+  },
+  "oos": {
+   "trades": 49,
+   "per_month_pct": 2.63,
+   "worst_day_pct": -2.93,
+   "worst_week_pct": -2.93,
+   "max_dd_pct": 16.86,
+   "profitable_months": "12/23",
+   "peak_margin": 0
+  },
+  "oos_tstat": 1.71,
+  "sensex_same_params": {
+   "trades": 34,
+   "per_month_pct": -0.61,
+   "worst_day_pct": -2.76,
+   "worst_week_pct": -2.76,
+   "max_dd_pct": 25.11,
+   "profitable_months": "7/15",
+   "peak_margin": 0
+  }
+ },
+ "depth_prediction_z0.7_30pts_1525": {
+  "itm0": {
+   "oos_trades": 42,
+   "mean_per_trade": 856,
+   "mean_over_rupee_stop": 0.439,
+   "oos_pct_per_month": 1.62
+  },
+  "itm1": {
+   "oos_trades": 42,
+   "mean_per_trade": 753,
+   "mean_over_rupee_stop": 0.386,
+   "oos_pct_per_month": 1.43
+  },
+  "itm2": {
+   "oos_trades": 42,
+   "mean_per_trade": 907,
+   "mean_over_rupee_stop": 0.465,
+   "oos_pct_per_month": 1.72
+  },
+  "itm4": {
+   "oos_trades": 42,
+   "mean_per_trade": 1043,
+   "mean_over_rupee_stop": 0.535,
+   "oos_pct_per_month": 1.98
+  }
+ },
+ "snoop_A": {
+  "best": "R3D nifty z0.5 itm2 slpts40 x1525",
+  "best_t": 2.04,
+  "reality_check_p": 0.102,
+  "spa_c_p": 0.1866
+ },
+ "cells_fit_and_profitable_oos": 52,
+ "cells": 64,
+ "pass": false
+}

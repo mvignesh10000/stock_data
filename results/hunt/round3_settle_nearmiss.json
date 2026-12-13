@@ -1,0 +1,220 @@
+{
+ "proxy_gate": "NOT RUN: no UPSTOX_ACCESS_TOKEN in this environment (official closes unavailable), so every settle-hold number is unverified",
+ "trend_buy": [
+  {
+   "cfg": "nifty d0 t1230 z0.7 itm1 sl35",
+   "settle": {
+    "trades": 34,
+    "per_month_pct": 1.42,
+    "worst_day_pct": -2.41,
+    "worst_week_pct": -2.41,
+    "max_dd_pct": 20.12,
+    "profitable_months": "7/19",
+    "peak_margin": 0
+   },
+   "settle_tstat": 1.05,
+   "x1515": {
+    "trades": 34,
+    "per_month_pct": 1.39,
+    "worst_day_pct": -2.41,
+    "worst_week_pct": -2.41,
+    "max_dd_pct": 19.75,
+    "profitable_months": "7/19",
+    "peak_margin": 0
+   }
+  },
+  {
+   "cfg": "nifty d0 t1130 z0.7 itm1 sl35",
+   "settle": {
+    "trades": 25,
+    "per_month_pct": 2.23,
+    "worst_day_pct": -2.43,
+    "worst_week_pct": -2.43,
+    "max_dd_pct": 7.19,
+    "profitable_months": "7/19",
+    "peak_margin": 0
+   },
+   "settle_tstat": 1.44,
+   "x1515": {
+    "trades": 25,
+    "per_month_pct": 2.2,
+    "worst_day_pct": -2.43,
+    "worst_week_pct": -2.43,
+    "max_dd_pct": 7.19,
+    "profitable_months": "7/19",
+    "peak_margin": 0
+   }
+  },
+  {
+   "cfg": "nifty d0 t1230 z0.5 itm1 sl35",
+   "settle": {
+    "trades": 40,
+    "per_month_pct": 1.58,
+    "worst_day_pct": -2.41,
+    "worst_week_pct": -2.41,
+    "max_dd_pct": 20.12,
+    "profitable_months": "8/19",
+    "peak_margin": 0
+   },
+   "settle_tstat": 1.12,
+   "x1515": {
+    "trades": 40,
+    "per_month_pct": 1.57,
+    "worst_day_pct": -2.41,
+    "worst_week_pct": -2.41,
+    "max_dd_pct": 19.75,
+    "profitable_months": "8/19",
+    "peak_margin": 0
+   }
+  },
+  {
+   "cfg": "nifty d0 t1330 z0.7 itm1 sl35",
+   "settle": {
+    "trades": 32,
+    "per_month_pct": 0.92,
+    "worst_day_pct": -2.64,
+    "worst_week_pct": -2.64,
+    "max_dd_pct": 12.78,
+    "profitable_months": "8/19",
+    "peak_margin": 0
+   },
+   "settle_tstat": 0.83,
+   "x1515": {
+    "trades": 32,
+    "per_month_pct": 0.94,
+    "worst_day_pct": -2.64,
+    "worst_week_pct": -2.64,
+    "max_dd_pct": 12.78,
+    "profitable_months": "8/19",
+    "peak_margin": 0
+   }
+  },
+  {
+   "cfg": "nifty d0 t1230 z0.7 atm sl35",
+   "settle": {
+    "trades": 34,
+    "per_month_pct": 0.69,
+    "worst_day_pct": -1.71,
+    "worst_week_pct": -1.71,
+    "max_dd_pct": 18.07,
+    "profitable_months": "5/19",
+    "peak_margin": 0
+   },
+   "settle_tstat": 0.66,
+   "x1515": {
+    "trades": 34,
+    "per_month_pct": 0.69,
+    "worst_day_pct": -1.71,
+    "worst_week_pct": -1.71,
+    "max_dd_pct": 18.07,
+    "profitable_months": "5/19",
+    "peak_margin": 0
+   }
+  },
+  {
+   "cfg": "nifty d0 t1230 z0.7 itm1 sl60",
+   "settle": {
+    "trades": 34,
+    "per_month_pct": 1.18,
+    "worst_day_pct": -4.03,
+    "worst_week_pct": -4.03,
+    "max_dd_pct": 16.6,
+    "profitable_months": "8/19",
+    "peak_margin": 0
+   },
+   "settle_tstat": 0.81,
+   "x1515": {
+    "trades": 34,
+    "per_month_pct": 1.06,
+    "worst_day_pct": -4.03,
+    "worst_week_pct": -4.03,
+    "max_dd_pct": 17.4,
+    "profitable_months": "8/19",
+    "peak_margin": 0
+   }
+  }
+ ],
+ "settle_beats_1515_configs": "4/6",
+ "pick_pass": false,
+ "sensex_pick": {
+  "R3B sensex d0 t1230 z0.7 itm1 sl35 xsettle": {
+   "trades": 19,
+   "per_month_pct": -1.05,
+   "worst_day_pct": -2.09,
+   "worst_week_pct": -2.09,
+   "max_dd_pct": 13.92,
+   "profitable_months": "2/11",
+   "peak_margin": 0
+  },
+  "R3B sensex d0 t1230 z0.7 itm1 sl35 x1515": {
+   "trades": 19,
+   "per_month_pct": -1.18,
+   "worst_day_pct": -2.09,
+   "worst_week_pct": -2.09,
+   "max_dd_pct": 13.92,
+   "profitable_months": "2/11",
+   "peak_margin": 0
+  }
+ },
+ "put_spread_two_expiry_2025-09_to_2026-07": {
+  "xsettle": {
+   "nifty": {
+    "trades": 48,
+    "per_month_pct": -0.63,
+    "worst_day_pct": -2.51,
+    "worst_week_pct": -2.51,
+    "max_dd_pct": 25.7,
+    "profitable_months": "5/11",
+    "peak_margin": 73442
+   },
+   "sensex": {
+    "trades": 45,
+    "per_month_pct": 1.13,
+    "worst_day_pct": -2.19,
+    "worst_week_pct": -2.19,
+    "max_dd_pct": 9.85,
+    "profitable_months": "7/11",
+    "peak_margin": 73437
+   },
+   "joined": {
+    "trades": 93,
+    "per_month_pct": 0.45,
+    "worst_day_pct": -2.51,
+    "worst_week_pct": -3.84,
+    "max_dd_pct": 26.57,
+    "profitable_months": "5/11",
+    "peak_margin": 73442
+   }
+  },
+  "x1515": {
+   "nifty": {
+    "trades": 48,
+    "per_month_pct": -0.64,
+    "worst_day_pct": -2.51,
+    "worst_week_pct": -2.51,
+    "max_dd_pct": 25.63,
+    "profitable_months": "5/11",
+    "peak_margin": 73442
+   },
+   "sensex": {
+    "trades": 45,
+    "per_month_pct": 0.88,
+    "worst_day_pct": -2.19,
+    "worst_week_pct": -2.19,
+    "max_dd_pct": 11.07,
+    "profitable_months": "6/11",
+    "peak_margin": 73437
+   },
+   "joined": {
+    "trades": 93,
+    "per_month_pct": 0.19,
+    "worst_day_pct": -2.51,
+    "worst_week_pct": -3.84,
+    "max_dd_pct": 25.65,
+    "profitable_months": "5/11",
+    "peak_margin": 73442
+   }
+  }
+ },
+ "gross_vs_net": "not available from the engine daily series"
+}

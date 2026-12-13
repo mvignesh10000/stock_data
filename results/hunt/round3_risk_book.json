@@ -1,0 +1,6914 @@
+{
+ "JN B3 nifty call k1 l30 s1000 x1515 @spread": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.38,
+   "worst_day_pct": -3.24,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.24,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 39.14,
+   "profitable_months": "29/61",
+   "profitable_quarters": "8/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.75,
+   "worst_day_pct": -2.03,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.03,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 12.93,
+   "profitable_months": "21/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 66157,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": -0.25,
+   "worst_day_pct": -3.24,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.24,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 28.37,
+   "profitable_months": "8/23",
+   "profitable_quarters": "2/8",
+   "peak_margin": 70094,
+   "fits": false
+  }
+ },
+ "JN B3 nifty call k1 l30 s1000 x1515 @spread kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.38,
+   "worst_day_pct": -3.24,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.24,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 39.14,
+   "profitable_months": "29/61",
+   "profitable_quarters": "8/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.75,
+   "worst_day_pct": -2.03,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.03,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 12.93,
+   "profitable_months": "21/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 66157,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": -0.25,
+   "worst_day_pct": -3.24,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.24,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 28.37,
+   "profitable_months": "8/23",
+   "profitable_quarters": "2/8",
+   "peak_margin": 70094,
+   "fits": false
+  }
+ },
+ "JN B3 nifty call k1 l30 s1000 x1515 @buy": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty call k1 l30 s1000 x1515 @buy kill4000": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty call k1 l30 s1000 xsettle @spread": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.46,
+   "worst_day_pct": -3.24,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.24,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 34.89,
+   "profitable_months": "31/61",
+   "profitable_quarters": "8/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.98,
+   "worst_day_pct": -2.03,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.03,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 12.61,
+   "profitable_months": "21/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 66157,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": -0.42,
+   "worst_day_pct": -3.24,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.24,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.11,
+   "profitable_months": "10/23",
+   "profitable_quarters": "2/8",
+   "peak_margin": 70094,
+   "fits": false
+  }
+ },
+ "JN B3 nifty call k1 l30 s1000 xsettle @spread kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.46,
+   "worst_day_pct": -3.24,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.24,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 34.89,
+   "profitable_months": "31/61",
+   "profitable_quarters": "8/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.98,
+   "worst_day_pct": -2.03,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.03,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 12.61,
+   "profitable_months": "21/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 66157,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": -0.42,
+   "worst_day_pct": -3.24,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.24,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.11,
+   "profitable_months": "10/23",
+   "profitable_quarters": "2/8",
+   "peak_margin": 70094,
+   "fits": false
+  }
+ },
+ "JN B3 nifty call k1 l30 s1000 xsettle @buy": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty call k1 l30 s1000 xsettle @buy kill4000": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty call k1 l30 s1500 x1515 @spread": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.58,
+   "worst_day_pct": -3.24,
+   "days_below_day_stop": 3,
+   "worst_week_pct": -3.24,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 32.58,
+   "profitable_months": "25/61",
+   "profitable_quarters": "10/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.61,
+   "worst_day_pct": -3.0,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.0,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.73,
+   "profitable_months": "17/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 66157,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.54,
+   "worst_day_pct": -3.24,
+   "days_below_day_stop": 2,
+   "worst_week_pct": -3.24,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 32.58,
+   "profitable_months": "8/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 70094,
+   "fits": false
+  }
+ },
+ "JN B3 nifty call k1 l30 s1500 x1515 @spread kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.58,
+   "worst_day_pct": -3.24,
+   "days_below_day_stop": 3,
+   "worst_week_pct": -3.24,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 32.58,
+   "profitable_months": "25/61",
+   "profitable_quarters": "10/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.61,
+   "worst_day_pct": -3.0,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.0,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.73,
+   "profitable_months": "17/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 66157,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.54,
+   "worst_day_pct": -3.24,
+   "days_below_day_stop": 2,
+   "worst_week_pct": -3.24,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 32.58,
+   "profitable_months": "8/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 70094,
+   "fits": false
+  }
+ },
+ "JN B3 nifty call k1 l30 s1500 x1515 @buy": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty call k1 l30 s1500 x1515 @buy kill4000": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty call k1 l30 s1500 xsettle @spread": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.7,
+   "worst_day_pct": -3.24,
+   "days_below_day_stop": 3,
+   "worst_week_pct": -3.24,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 29.63,
+   "profitable_months": "26/61",
+   "profitable_quarters": "10/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.88,
+   "worst_day_pct": -3.0,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.0,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.41,
+   "profitable_months": "17/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 66157,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.4,
+   "worst_day_pct": -3.24,
+   "days_below_day_stop": 2,
+   "worst_week_pct": -3.24,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 29.63,
+   "profitable_months": "9/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 70094,
+   "fits": false
+  }
+ },
+ "JN B3 nifty call k1 l30 s1500 xsettle @spread kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.7,
+   "worst_day_pct": -3.24,
+   "days_below_day_stop": 3,
+   "worst_week_pct": -3.24,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 29.63,
+   "profitable_months": "26/61",
+   "profitable_quarters": "10/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.88,
+   "worst_day_pct": -3.0,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.0,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.41,
+   "profitable_months": "17/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 66157,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.4,
+   "worst_day_pct": -3.24,
+   "days_below_day_stop": 2,
+   "worst_week_pct": -3.24,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 29.63,
+   "profitable_months": "9/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 70094,
+   "fits": false
+  }
+ },
+ "JN B3 nifty call k1 l30 s1500 xsettle @buy": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty call k1 l30 s1500 xsettle @buy kill4000": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty call k2 l30 s1000 x1515 @spread": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.59,
+   "worst_day_pct": -2.57,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.57,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 21.67,
+   "profitable_months": "33/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 73442,
+   "fits": true
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.29,
+   "worst_day_pct": -1.66,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.66,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 11.98,
+   "profitable_months": "23/38",
+   "profitable_quarters": "9/13",
+   "peak_margin": 69505,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": -0.6,
+   "worst_day_pct": -2.57,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.57,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 20.47,
+   "profitable_months": "10/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 73442,
+   "fits": true
+  }
+ },
+ "JN B3 nifty call k2 l30 s1000 x1515 @spread kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.59,
+   "worst_day_pct": -2.57,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.57,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 21.67,
+   "profitable_months": "33/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 73442,
+   "fits": true
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.29,
+   "worst_day_pct": -1.66,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.66,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 11.98,
+   "profitable_months": "23/38",
+   "profitable_quarters": "9/13",
+   "peak_margin": 69505,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": -0.6,
+   "worst_day_pct": -2.57,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.57,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 20.47,
+   "profitable_months": "10/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 73442,
+   "fits": true
+  }
+ },
+ "JN B3 nifty call k2 l30 s1000 x1515 @buy": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty call k2 l30 s1000 x1515 @buy kill4000": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty call k2 l30 s1000 xsettle @spread": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.71,
+   "worst_day_pct": -2.57,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.57,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 20.23,
+   "profitable_months": "34/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 73442,
+   "fits": true
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.43,
+   "worst_day_pct": -1.66,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.66,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 9.95,
+   "profitable_months": "24/38",
+   "profitable_quarters": "9/13",
+   "peak_margin": 69505,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": -0.49,
+   "worst_day_pct": -2.57,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.57,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.9,
+   "profitable_months": "10/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 73442,
+   "fits": true
+  }
+ },
+ "JN B3 nifty call k2 l30 s1000 xsettle @spread kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.71,
+   "worst_day_pct": -2.57,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.57,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 20.23,
+   "profitable_months": "34/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 73442,
+   "fits": true
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.43,
+   "worst_day_pct": -1.66,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.66,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 9.95,
+   "profitable_months": "24/38",
+   "profitable_quarters": "9/13",
+   "peak_margin": 69505,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": -0.49,
+   "worst_day_pct": -2.57,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.57,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.9,
+   "profitable_months": "10/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 73442,
+   "fits": true
+  }
+ },
+ "JN B3 nifty call k2 l30 s1000 xsettle @buy": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty call k2 l30 s1000 xsettle @buy kill4000": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty call k2 l30 s1500 x1515 @spread": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.39,
+   "worst_day_pct": -3.35,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.35,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 20.47,
+   "profitable_months": "34/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.05,
+   "worst_day_pct": -2.14,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.14,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.16,
+   "profitable_months": "22/38",
+   "profitable_quarters": "8/13",
+   "peak_margin": 69505,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 1.97,
+   "worst_day_pct": -3.35,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.35,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 20.47,
+   "profitable_months": "12/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 73442,
+   "fits": false
+  }
+ },
+ "JN B3 nifty call k2 l30 s1500 x1515 @spread kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.39,
+   "worst_day_pct": -3.35,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.35,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 20.47,
+   "profitable_months": "34/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.05,
+   "worst_day_pct": -2.14,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.14,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.16,
+   "profitable_months": "22/38",
+   "profitable_quarters": "8/13",
+   "peak_margin": 69505,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 1.97,
+   "worst_day_pct": -3.35,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.35,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 20.47,
+   "profitable_months": "12/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 73442,
+   "fits": false
+  }
+ },
+ "JN B3 nifty call k2 l30 s1500 x1515 @buy": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty call k2 l30 s1500 x1515 @buy kill4000": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty call k2 l30 s1500 xsettle @spread": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.41,
+   "worst_day_pct": -3.35,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.35,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.65,
+   "profitable_months": "35/61",
+   "profitable_quarters": "13/21",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.23,
+   "worst_day_pct": -2.14,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.14,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 13.91,
+   "profitable_months": "23/38",
+   "profitable_quarters": "9/13",
+   "peak_margin": 69505,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 1.72,
+   "worst_day_pct": -3.35,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.35,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.65,
+   "profitable_months": "12/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 73442,
+   "fits": false
+  }
+ },
+ "JN B3 nifty call k2 l30 s1500 xsettle @spread kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.41,
+   "worst_day_pct": -3.35,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.35,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.65,
+   "profitable_months": "35/61",
+   "profitable_quarters": "13/21",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.23,
+   "worst_day_pct": -2.14,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.14,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 13.91,
+   "profitable_months": "23/38",
+   "profitable_quarters": "9/13",
+   "peak_margin": 69505,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 1.72,
+   "worst_day_pct": -3.35,
+   "days_below_day_stop": 1,
+   "worst_week_pct": -3.35,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.65,
+   "profitable_months": "12/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 73442,
+   "fits": false
+  }
+ },
+ "JN B3 nifty call k2 l30 s1500 xsettle @buy": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty call k2 l30 s1500 xsettle @buy kill4000": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k1 l30 s1000 x1515 @spread": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.5,
+   "worst_day_pct": -2.76,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.76,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 21.92,
+   "profitable_months": "28/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 70094,
+   "fits": true
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.37,
+   "worst_day_pct": -2.76,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.76,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 21.92,
+   "profitable_months": "16/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 66157,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.72,
+   "worst_day_pct": -2.04,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.04,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.3,
+   "profitable_months": "12/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 70094,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k1 l30 s1000 x1515 @spread kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.5,
+   "worst_day_pct": -2.76,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.76,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 21.92,
+   "profitable_months": "28/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 70094,
+   "fits": true
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.37,
+   "worst_day_pct": -2.76,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.76,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 21.92,
+   "profitable_months": "16/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 66157,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.72,
+   "worst_day_pct": -2.04,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.04,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.3,
+   "profitable_months": "12/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 70094,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k1 l30 s1000 x1515 @buy": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k1 l30 s1000 x1515 @buy kill4000": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k1 l30 s1000 xsettle @spread": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.59,
+   "worst_day_pct": -2.76,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.76,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 21.52,
+   "profitable_months": "28/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 70094,
+   "fits": true
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.46,
+   "worst_day_pct": -2.76,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.76,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 21.52,
+   "profitable_months": "16/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 66157,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.81,
+   "worst_day_pct": -2.4,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.4,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 18.39,
+   "profitable_months": "12/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 70094,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k1 l30 s1000 xsettle @spread kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.59,
+   "worst_day_pct": -2.76,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.76,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 21.52,
+   "profitable_months": "28/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 70094,
+   "fits": true
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.46,
+   "worst_day_pct": -2.76,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.76,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 21.52,
+   "profitable_months": "16/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 66157,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.81,
+   "worst_day_pct": -2.4,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.4,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 18.39,
+   "profitable_months": "12/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 70094,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k1 l30 s1000 xsettle @buy": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k1 l30 s1000 xsettle @buy kill4000": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k1 l30 s1500 x1515 @spread": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.2,
+   "worst_day_pct": -2.76,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.76,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.26,
+   "profitable_months": "30/61",
+   "profitable_quarters": "10/21",
+   "peak_margin": 70094,
+   "fits": true
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.45,
+   "worst_day_pct": -2.76,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.76,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.26,
+   "profitable_months": "20/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 66157,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.8,
+   "worst_day_pct": -2.37,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.37,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 20.86,
+   "profitable_months": "10/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 70094,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k1 l30 s1500 x1515 @spread kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.2,
+   "worst_day_pct": -2.76,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.76,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.26,
+   "profitable_months": "30/61",
+   "profitable_quarters": "10/21",
+   "peak_margin": 70094,
+   "fits": true
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.45,
+   "worst_day_pct": -2.76,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.76,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.26,
+   "profitable_months": "20/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 66157,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.8,
+   "worst_day_pct": -2.37,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.37,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 20.86,
+   "profitable_months": "10/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 70094,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k1 l30 s1500 x1515 @buy": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k1 l30 s1500 x1515 @buy kill4000": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k1 l30 s1500 xsettle @spread": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.29,
+   "worst_day_pct": -2.76,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.76,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 24.48,
+   "profitable_months": "31/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 70094,
+   "fits": true
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.56,
+   "worst_day_pct": -2.76,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.76,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 24.48,
+   "profitable_months": "21/38",
+   "profitable_quarters": "9/13",
+   "peak_margin": 66157,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.84,
+   "worst_day_pct": -2.4,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.4,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.6,
+   "profitable_months": "10/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 70094,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k1 l30 s1500 xsettle @spread kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.29,
+   "worst_day_pct": -2.76,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.76,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 24.48,
+   "profitable_months": "31/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 70094,
+   "fits": true
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.56,
+   "worst_day_pct": -2.76,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.76,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 24.48,
+   "profitable_months": "21/38",
+   "profitable_quarters": "9/13",
+   "peak_margin": 66157,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.84,
+   "worst_day_pct": -2.4,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.4,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.6,
+   "profitable_months": "10/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 70094,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k1 l30 s1500 xsettle @buy": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k1 l30 s1500 xsettle @buy kill4000": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k2 l30 s1000 x1515 @spread": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.23,
+   "worst_day_pct": -2.5,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.5,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 21.34,
+   "profitable_months": "26/61",
+   "profitable_quarters": "8/21",
+   "peak_margin": 73442,
+   "fits": true
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.02,
+   "worst_day_pct": -2.5,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.5,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 21.34,
+   "profitable_months": "15/38",
+   "profitable_quarters": "5/13",
+   "peak_margin": 69505,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.59,
+   "worst_day_pct": -2.21,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.21,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.59,
+   "profitable_months": "11/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 73442,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k2 l30 s1000 x1515 @spread kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.23,
+   "worst_day_pct": -2.5,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.5,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 21.34,
+   "profitable_months": "26/61",
+   "profitable_quarters": "8/21",
+   "peak_margin": 73442,
+   "fits": true
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.02,
+   "worst_day_pct": -2.5,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.5,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 21.34,
+   "profitable_months": "15/38",
+   "profitable_quarters": "5/13",
+   "peak_margin": 69505,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.59,
+   "worst_day_pct": -2.21,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.21,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.59,
+   "profitable_months": "11/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 73442,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k2 l30 s1000 x1515 @buy": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k2 l30 s1000 x1515 @buy kill4000": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k2 l30 s1000 xsettle @spread": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.35,
+   "worst_day_pct": -2.5,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.5,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 20.58,
+   "profitable_months": "26/61",
+   "profitable_quarters": "9/21",
+   "peak_margin": 73442,
+   "fits": true
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.1,
+   "worst_day_pct": -2.5,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.5,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 20.58,
+   "profitable_months": "14/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 69505,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.77,
+   "worst_day_pct": -2.21,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.21,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 18.63,
+   "profitable_months": "12/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 73442,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k2 l30 s1000 xsettle @spread kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.35,
+   "worst_day_pct": -2.5,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.5,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 20.58,
+   "profitable_months": "26/61",
+   "profitable_quarters": "9/21",
+   "peak_margin": 73442,
+   "fits": true
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.1,
+   "worst_day_pct": -2.5,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.5,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 20.58,
+   "profitable_months": "14/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 69505,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.77,
+   "worst_day_pct": -2.21,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.21,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 18.63,
+   "profitable_months": "12/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 73442,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k2 l30 s1000 xsettle @buy": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k2 l30 s1000 xsettle @buy kill4000": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k2 l30 s1500 x1515 @spread": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.63,
+   "worst_day_pct": -2.77,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.77,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 33.68,
+   "profitable_months": "25/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 73442,
+   "fits": true
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.72,
+   "worst_day_pct": -2.77,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.77,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 21.11,
+   "profitable_months": "14/38",
+   "profitable_quarters": "8/13",
+   "peak_margin": 69505,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.47,
+   "worst_day_pct": -2.51,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.51,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 33.68,
+   "profitable_months": "11/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 73442,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k2 l30 s1500 x1515 @spread kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.63,
+   "worst_day_pct": -2.77,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.77,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 33.68,
+   "profitable_months": "25/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 73442,
+   "fits": true
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.72,
+   "worst_day_pct": -2.77,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.77,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 21.11,
+   "profitable_months": "14/38",
+   "profitable_quarters": "8/13",
+   "peak_margin": 69505,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.47,
+   "worst_day_pct": -2.51,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.51,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 33.68,
+   "profitable_months": "11/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 73442,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k2 l30 s1500 x1515 @buy": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k2 l30 s1500 x1515 @buy kill4000": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k2 l30 s1500 xsettle @spread": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.63,
+   "worst_day_pct": -2.77,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.77,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 33.12,
+   "profitable_months": "26/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 73442,
+   "fits": true
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.81,
+   "worst_day_pct": -2.77,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.77,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 20.05,
+   "profitable_months": "15/38",
+   "profitable_quarters": "8/13",
+   "peak_margin": 69505,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.33,
+   "worst_day_pct": -2.51,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.51,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 33.12,
+   "profitable_months": "11/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 73442,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k2 l30 s1500 xsettle @spread kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 0.63,
+   "worst_day_pct": -2.77,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.77,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 33.12,
+   "profitable_months": "26/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 73442,
+   "fits": true
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.81,
+   "worst_day_pct": -2.77,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.77,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 20.05,
+   "profitable_months": "15/38",
+   "profitable_quarters": "8/13",
+   "peak_margin": 69505,
+   "fits": true
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 0.33,
+   "worst_day_pct": -2.51,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.51,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 33.12,
+   "profitable_months": "11/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 73442,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k2 l30 s1500 xsettle @buy": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty put k2 l30 s1500 xsettle @buy kill4000": {
+  "all": {
+   "trades": 111,
+   "per_month_pct": 1.34,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {
+   "trades": 69,
+   "per_month_pct": 0.9,
+   "worst_day_pct": -2.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 14.23,
+   "profitable_months": "17/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "oos": {
+   "trades": 42,
+   "per_month_pct": 2.08,
+   "worst_day_pct": -2.41,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.41,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 19.75,
+   "profitable_months": "11/23",
+   "profitable_quarters": "6/8",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k1 l30 s1000 x1515 @spread": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -1.59,
+   "worst_day_pct": -1.78,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.78,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 36.96,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -1.59,
+   "worst_day_pct": -1.78,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.78,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 36.96,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k1 l30 s1000 x1515 @spread kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -1.59,
+   "worst_day_pct": -1.78,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.78,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 36.96,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -1.59,
+   "worst_day_pct": -1.78,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.78,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 36.96,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k1 l30 s1000 x1515 @buy": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k1 l30 s1000 x1515 @buy kill4000": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k1 l30 s1000 xsettle @spread": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -1.46,
+   "worst_day_pct": -1.78,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.78,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 36.1,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -1.46,
+   "worst_day_pct": -1.78,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.78,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 36.1,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k1 l30 s1000 xsettle @spread kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -1.46,
+   "worst_day_pct": -1.78,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.78,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 36.1,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -1.46,
+   "worst_day_pct": -1.78,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.78,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 36.1,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k1 l30 s1000 xsettle @buy": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k1 l30 s1000 xsettle @buy kill4000": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k1 l30 s1500 x1515 @spread": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -3.05,
+   "worst_day_pct": -2.44,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.44,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 55.85,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -3.05,
+   "worst_day_pct": -2.44,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.44,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 55.85,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k1 l30 s1500 x1515 @spread kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -3.05,
+   "worst_day_pct": -2.44,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.44,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 55.85,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -3.05,
+   "worst_day_pct": -2.44,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.44,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 55.85,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k1 l30 s1500 x1515 @buy": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k1 l30 s1500 x1515 @buy kill4000": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k1 l30 s1500 xsettle @spread": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -2.97,
+   "worst_day_pct": -2.44,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.44,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 55.63,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -2.97,
+   "worst_day_pct": -2.44,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.44,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 55.63,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k1 l30 s1500 xsettle @spread kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -2.97,
+   "worst_day_pct": -2.44,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.44,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 55.63,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -2.97,
+   "worst_day_pct": -2.44,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.44,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 55.63,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k1 l30 s1500 xsettle @buy": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k1 l30 s1500 xsettle @buy kill4000": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k2 l30 s1000 x1515 @spread": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -1.36,
+   "worst_day_pct": -1.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 32.36,
+   "profitable_months": "3/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -1.36,
+   "worst_day_pct": -1.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 32.36,
+   "profitable_months": "3/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k2 l30 s1000 x1515 @spread kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -1.36,
+   "worst_day_pct": -1.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 32.36,
+   "profitable_months": "3/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -1.36,
+   "worst_day_pct": -1.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 32.36,
+   "profitable_months": "3/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k2 l30 s1000 x1515 @buy": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k2 l30 s1000 x1515 @buy kill4000": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k2 l30 s1000 xsettle @spread": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -1.43,
+   "worst_day_pct": -1.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 34.24,
+   "profitable_months": "3/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -1.43,
+   "worst_day_pct": -1.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 34.24,
+   "profitable_months": "3/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k2 l30 s1000 xsettle @spread kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -1.43,
+   "worst_day_pct": -1.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 34.24,
+   "profitable_months": "3/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -1.43,
+   "worst_day_pct": -1.82,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.82,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 34.24,
+   "profitable_months": "3/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k2 l30 s1000 xsettle @buy": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k2 l30 s1000 xsettle @buy kill4000": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k2 l30 s1500 x1515 @spread": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -2.6,
+   "worst_day_pct": -2.34,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.34,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 48.14,
+   "profitable_months": "3/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -2.6,
+   "worst_day_pct": -2.34,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.34,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 48.14,
+   "profitable_months": "3/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k2 l30 s1500 x1515 @spread kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -2.6,
+   "worst_day_pct": -2.34,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.34,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 48.14,
+   "profitable_months": "3/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -2.6,
+   "worst_day_pct": -2.34,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.34,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 48.14,
+   "profitable_months": "3/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k2 l30 s1500 x1515 @buy": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k2 l30 s1500 x1515 @buy kill4000": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k2 l30 s1500 xsettle @spread": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -2.46,
+   "worst_day_pct": -2.34,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.34,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 47.02,
+   "profitable_months": "3/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -2.46,
+   "worst_day_pct": -2.34,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.34,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 47.02,
+   "profitable_months": "3/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k2 l30 s1500 xsettle @spread kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -2.46,
+   "worst_day_pct": -2.34,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.34,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 47.02,
+   "profitable_months": "3/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -2.46,
+   "worst_day_pct": -2.34,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.34,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 47.02,
+   "profitable_months": "3/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k2 l30 s1500 xsettle @buy": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex call k2 l30 s1500 xsettle @buy kill4000": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k1 l30 s1000 x1515 @spread": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 0.58,
+   "worst_day_pct": -1.43,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.43,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 17.18,
+   "profitable_months": "6/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 0.58,
+   "worst_day_pct": -1.43,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.43,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 17.18,
+   "profitable_months": "6/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k1 l30 s1000 x1515 @spread kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 0.58,
+   "worst_day_pct": -1.43,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.43,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 17.18,
+   "profitable_months": "6/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 0.58,
+   "worst_day_pct": -1.43,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.43,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 17.18,
+   "profitable_months": "6/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k1 l30 s1000 x1515 @buy": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k1 l30 s1000 x1515 @buy kill4000": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k1 l30 s1000 xsettle @spread": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 0.82,
+   "worst_day_pct": -1.43,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.43,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.45,
+   "profitable_months": "6/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 0.82,
+   "worst_day_pct": -1.43,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.43,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.45,
+   "profitable_months": "6/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k1 l30 s1000 xsettle @spread kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 0.82,
+   "worst_day_pct": -1.43,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.43,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.45,
+   "profitable_months": "6/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 0.82,
+   "worst_day_pct": -1.43,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.43,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.45,
+   "profitable_months": "6/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k1 l30 s1000 xsettle @buy": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k1 l30 s1000 xsettle @buy kill4000": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k1 l30 s1500 x1515 @spread": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 0.93,
+   "worst_day_pct": -2.13,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.13,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 18.49,
+   "profitable_months": "8/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 0.93,
+   "worst_day_pct": -2.13,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.13,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 18.49,
+   "profitable_months": "8/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k1 l30 s1500 x1515 @spread kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 0.93,
+   "worst_day_pct": -2.13,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.13,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 18.49,
+   "profitable_months": "8/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 0.93,
+   "worst_day_pct": -2.13,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.13,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 18.49,
+   "profitable_months": "8/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k1 l30 s1500 x1515 @buy": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k1 l30 s1500 x1515 @buy kill4000": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k1 l30 s1500 xsettle @spread": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 1.22,
+   "worst_day_pct": -2.13,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.13,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.69,
+   "profitable_months": "8/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 1.22,
+   "worst_day_pct": -2.13,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.13,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.69,
+   "profitable_months": "8/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k1 l30 s1500 xsettle @spread kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 1.22,
+   "worst_day_pct": -2.13,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.13,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.69,
+   "profitable_months": "8/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 1.22,
+   "worst_day_pct": -2.13,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.13,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.69,
+   "profitable_months": "8/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k1 l30 s1500 xsettle @buy": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k1 l30 s1500 xsettle @buy kill4000": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k2 l30 s1000 x1515 @spread": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -0.01,
+   "worst_day_pct": -1.43,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.43,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 16.78,
+   "profitable_months": "5/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -0.01,
+   "worst_day_pct": -1.43,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.43,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 16.78,
+   "profitable_months": "5/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k2 l30 s1000 x1515 @spread kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -0.01,
+   "worst_day_pct": -1.43,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.43,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 16.78,
+   "profitable_months": "5/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -0.01,
+   "worst_day_pct": -1.43,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.43,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 16.78,
+   "profitable_months": "5/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k2 l30 s1000 x1515 @buy": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k2 l30 s1000 x1515 @buy kill4000": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k2 l30 s1000 xsettle @spread": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 0.25,
+   "worst_day_pct": -1.43,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.43,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.58,
+   "profitable_months": "6/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 0.25,
+   "worst_day_pct": -1.43,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.43,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.58,
+   "profitable_months": "6/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k2 l30 s1000 xsettle @spread kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 0.25,
+   "worst_day_pct": -1.43,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.43,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.58,
+   "profitable_months": "6/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 0.25,
+   "worst_day_pct": -1.43,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -1.43,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.58,
+   "profitable_months": "6/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k2 l30 s1000 xsettle @buy": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k2 l30 s1000 xsettle @buy kill4000": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k2 l30 s1500 x1515 @spread": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 1.0,
+   "worst_day_pct": -2.05,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.05,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.55,
+   "profitable_months": "7/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 1.0,
+   "worst_day_pct": -2.05,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.05,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.55,
+   "profitable_months": "7/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k2 l30 s1500 x1515 @spread kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 1.0,
+   "worst_day_pct": -2.05,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.05,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.55,
+   "profitable_months": "7/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 1.0,
+   "worst_day_pct": -2.05,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.05,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.55,
+   "profitable_months": "7/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k2 l30 s1500 x1515 @buy": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k2 l30 s1500 x1515 @buy kill4000": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k2 l30 s1500 xsettle @spread": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 1.17,
+   "worst_day_pct": -2.05,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.05,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 13.61,
+   "profitable_months": "7/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 1.17,
+   "worst_day_pct": -2.05,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.05,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 13.61,
+   "profitable_months": "7/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k2 l30 s1500 xsettle @spread kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 1.17,
+   "worst_day_pct": -2.05,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.05,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 13.61,
+   "profitable_months": "7/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 1.17,
+   "worst_day_pct": -2.05,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.05,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 13.61,
+   "profitable_months": "7/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k2 l30 s1500 xsettle @buy": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 sensex put k2 l30 s1500 xsettle @buy kill4000": {
+  "all": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  },
+  "is": {},
+  "oos": {
+   "trades": 23,
+   "per_month_pct": -0.82,
+   "worst_day_pct": -2.09,
+   "days_below_day_stop": 0,
+   "worst_week_pct": -2.09,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 15.16,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 0,
+   "fits": true
+  }
+ },
+ "JN B3 nifty call k1 l30 s1000 x1515": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.71,
+   "worst_day_pct": -5.02,
+   "days_below_day_stop": 13,
+   "worst_week_pct": -5.02,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 27.04,
+   "profitable_months": "26/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.65,
+   "worst_day_pct": -4.05,
+   "days_below_day_stop": 5,
+   "worst_week_pct": -4.05,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 20.88,
+   "profitable_months": "16/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 66157,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 1.83,
+   "worst_day_pct": -5.02,
+   "days_below_day_stop": 8,
+   "worst_week_pct": -5.02,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 27.04,
+   "profitable_months": "10/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 111,
+   "parts_corr_both_days": 0.162,
+   "oos_traded_days": 98,
+   "oos_tstat": 1.05
+  }
+ },
+ "JN B3 nifty call k1 l30 s1000 x1515 kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.71,
+   "worst_day_pct": -5.02,
+   "days_below_day_stop": 13,
+   "worst_week_pct": -5.02,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 27.04,
+   "profitable_months": "26/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.65,
+   "worst_day_pct": -4.05,
+   "days_below_day_stop": 5,
+   "worst_week_pct": -4.05,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 20.88,
+   "profitable_months": "16/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 66157,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 1.83,
+   "worst_day_pct": -5.02,
+   "days_below_day_stop": 8,
+   "worst_week_pct": -5.02,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 27.04,
+   "profitable_months": "10/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 70094,
+   "fits": false
+  }
+ },
+ "JN B3 nifty call k1 l30 s1000 xsettle": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.8,
+   "worst_day_pct": -5.02,
+   "days_below_day_stop": 13,
+   "worst_week_pct": -5.02,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 26.16,
+   "profitable_months": "26/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.88,
+   "worst_day_pct": -4.05,
+   "days_below_day_stop": 5,
+   "worst_week_pct": -4.05,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 16.37,
+   "profitable_months": "16/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 66157,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 1.66,
+   "worst_day_pct": -5.02,
+   "days_below_day_stop": 8,
+   "worst_week_pct": -5.02,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 26.16,
+   "profitable_months": "10/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 111,
+   "parts_corr_both_days": 0.149,
+   "oos_traded_days": 98,
+   "oos_tstat": 1.02
+  }
+ },
+ "JN B3 nifty call k1 l30 s1000 xsettle kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.8,
+   "worst_day_pct": -5.02,
+   "days_below_day_stop": 13,
+   "worst_week_pct": -5.02,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 26.16,
+   "profitable_months": "26/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.88,
+   "worst_day_pct": -4.05,
+   "days_below_day_stop": 5,
+   "worst_week_pct": -4.05,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 16.37,
+   "profitable_months": "16/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 66157,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 1.66,
+   "worst_day_pct": -5.02,
+   "days_below_day_stop": 8,
+   "worst_week_pct": -5.02,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 26.16,
+   "profitable_months": "10/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 70094,
+   "fits": false
+  }
+ },
+ "JN B3 nifty call k1 l30 s1500 x1515": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.92,
+   "worst_day_pct": -5.02,
+   "days_below_day_stop": 25,
+   "worst_week_pct": -5.02,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 39.72,
+   "profitable_months": "25/61",
+   "profitable_quarters": "9/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.51,
+   "worst_day_pct": -4.51,
+   "days_below_day_stop": 13,
+   "worst_week_pct": -4.51,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 28.43,
+   "profitable_months": "16/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 66157,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 2.62,
+   "worst_day_pct": -5.02,
+   "days_below_day_stop": 12,
+   "worst_week_pct": -5.02,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 39.72,
+   "profitable_months": "9/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 111,
+   "parts_corr_both_days": 0.345,
+   "oos_traded_days": 98,
+   "oos_tstat": 1.03
+  }
+ },
+ "JN B3 nifty call k1 l30 s1500 x1515 kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.92,
+   "worst_day_pct": -5.02,
+   "days_below_day_stop": 25,
+   "worst_week_pct": -5.02,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 39.72,
+   "profitable_months": "25/61",
+   "profitable_quarters": "9/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.51,
+   "worst_day_pct": -4.51,
+   "days_below_day_stop": 13,
+   "worst_week_pct": -4.51,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 28.43,
+   "profitable_months": "16/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 66157,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 2.62,
+   "worst_day_pct": -5.02,
+   "days_below_day_stop": 12,
+   "worst_week_pct": -5.02,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 39.72,
+   "profitable_months": "9/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 70094,
+   "fits": false
+  }
+ },
+ "JN B3 nifty call k1 l30 s1500 xsettle": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 2.04,
+   "worst_day_pct": -5.02,
+   "days_below_day_stop": 25,
+   "worst_week_pct": -5.02,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 38.73,
+   "profitable_months": "25/61",
+   "profitable_quarters": "10/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.78,
+   "worst_day_pct": -4.51,
+   "days_below_day_stop": 13,
+   "worst_week_pct": -4.51,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 23.87,
+   "profitable_months": "16/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 66157,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 2.49,
+   "worst_day_pct": -5.02,
+   "days_below_day_stop": 12,
+   "worst_week_pct": -5.02,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 38.73,
+   "profitable_months": "9/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 111,
+   "parts_corr_both_days": 0.337,
+   "oos_traded_days": 98,
+   "oos_tstat": 1.01
+  }
+ },
+ "JN B3 nifty call k1 l30 s1500 xsettle kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 2.04,
+   "worst_day_pct": -5.02,
+   "days_below_day_stop": 25,
+   "worst_week_pct": -5.02,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 38.73,
+   "profitable_months": "25/61",
+   "profitable_quarters": "10/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.78,
+   "worst_day_pct": -4.51,
+   "days_below_day_stop": 13,
+   "worst_week_pct": -4.51,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 23.87,
+   "profitable_months": "16/38",
+   "profitable_quarters": "6/13",
+   "peak_margin": 66157,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 2.49,
+   "worst_day_pct": -5.02,
+   "days_below_day_stop": 12,
+   "worst_week_pct": -5.02,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 38.73,
+   "profitable_months": "9/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 70094,
+   "fits": false
+  }
+ },
+ "JN B3 nifty call k2 l30 s1000 x1515": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.92,
+   "worst_day_pct": -4.94,
+   "days_below_day_stop": 14,
+   "worst_week_pct": -4.94,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.13,
+   "profitable_months": "30/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 2.19,
+   "worst_day_pct": -4.01,
+   "days_below_day_stop": 6,
+   "worst_week_pct": -4.01,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 24.06,
+   "profitable_months": "18/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 69505,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 1.48,
+   "worst_day_pct": -4.94,
+   "days_below_day_stop": 8,
+   "worst_week_pct": -4.94,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.13,
+   "profitable_months": "12/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 111,
+   "parts_corr_both_days": 0.185,
+   "oos_traded_days": 98,
+   "oos_tstat": 0.95
+  }
+ },
+ "JN B3 nifty call k2 l30 s1000 x1515 kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.92,
+   "worst_day_pct": -4.94,
+   "days_below_day_stop": 14,
+   "worst_week_pct": -4.94,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.13,
+   "profitable_months": "30/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 2.19,
+   "worst_day_pct": -4.01,
+   "days_below_day_stop": 6,
+   "worst_week_pct": -4.01,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 24.06,
+   "profitable_months": "18/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 69505,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 1.48,
+   "worst_day_pct": -4.94,
+   "days_below_day_stop": 8,
+   "worst_week_pct": -4.94,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.13,
+   "profitable_months": "12/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 73442,
+   "fits": false
+  }
+ },
+ "JN B3 nifty call k2 l30 s1000 xsettle": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 2.05,
+   "worst_day_pct": -4.94,
+   "days_below_day_stop": 14,
+   "worst_week_pct": -4.94,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 24.51,
+   "profitable_months": "32/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 2.33,
+   "worst_day_pct": -4.01,
+   "days_below_day_stop": 6,
+   "worst_week_pct": -4.01,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 22.7,
+   "profitable_months": "19/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 69505,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 1.59,
+   "worst_day_pct": -4.94,
+   "days_below_day_stop": 8,
+   "worst_week_pct": -4.94,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 24.51,
+   "profitable_months": "13/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 111,
+   "parts_corr_both_days": 0.179,
+   "oos_traded_days": 98,
+   "oos_tstat": 1.02
+  }
+ },
+ "JN B3 nifty call k2 l30 s1000 xsettle kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 2.05,
+   "worst_day_pct": -4.94,
+   "days_below_day_stop": 14,
+   "worst_week_pct": -4.94,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 24.51,
+   "profitable_months": "32/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 2.33,
+   "worst_day_pct": -4.01,
+   "days_below_day_stop": 6,
+   "worst_week_pct": -4.01,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 22.7,
+   "profitable_months": "19/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 69505,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 1.59,
+   "worst_day_pct": -4.94,
+   "days_below_day_stop": 8,
+   "worst_week_pct": -4.94,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 24.51,
+   "profitable_months": "13/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 73442,
+   "fits": false
+  }
+ },
+ "JN B3 nifty call k2 l30 s1500 x1515": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 2.73,
+   "worst_day_pct": -4.94,
+   "days_below_day_stop": 23,
+   "worst_week_pct": -4.94,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 30.36,
+   "profitable_months": "28/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.95,
+   "worst_day_pct": -4.49,
+   "days_below_day_stop": 11,
+   "worst_week_pct": -4.49,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.93,
+   "profitable_months": "17/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 69505,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 4.05,
+   "worst_day_pct": -4.94,
+   "days_below_day_stop": 12,
+   "worst_week_pct": -4.94,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 30.36,
+   "profitable_months": "11/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 111,
+   "parts_corr_both_days": 0.349,
+   "oos_traded_days": 98,
+   "oos_tstat": 1.59
+  }
+ },
+ "JN B3 nifty call k2 l30 s1500 x1515 kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 2.73,
+   "worst_day_pct": -4.94,
+   "days_below_day_stop": 23,
+   "worst_week_pct": -4.94,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 30.36,
+   "profitable_months": "28/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.95,
+   "worst_day_pct": -4.49,
+   "days_below_day_stop": 11,
+   "worst_week_pct": -4.49,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.93,
+   "profitable_months": "17/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 69505,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 4.05,
+   "worst_day_pct": -4.94,
+   "days_below_day_stop": 12,
+   "worst_week_pct": -4.94,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 30.36,
+   "profitable_months": "11/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 73442,
+   "fits": false
+  }
+ },
+ "JN B3 nifty call k2 l30 s1500 xsettle": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 2.75,
+   "worst_day_pct": -4.94,
+   "days_below_day_stop": 22,
+   "worst_week_pct": -4.94,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 29.48,
+   "profitable_months": "29/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 2.13,
+   "worst_day_pct": -4.49,
+   "days_below_day_stop": 10,
+   "worst_week_pct": -4.49,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 23.75,
+   "profitable_months": "18/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 69505,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 3.8,
+   "worst_day_pct": -4.94,
+   "days_below_day_stop": 12,
+   "worst_week_pct": -4.94,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 29.48,
+   "profitable_months": "11/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 111,
+   "parts_corr_both_days": 0.343,
+   "oos_traded_days": 98,
+   "oos_tstat": 1.52
+  }
+ },
+ "JN B3 nifty call k2 l30 s1500 xsettle kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 2.75,
+   "worst_day_pct": -4.94,
+   "days_below_day_stop": 22,
+   "worst_week_pct": -4.94,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 29.48,
+   "profitable_months": "29/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 2.13,
+   "worst_day_pct": -4.49,
+   "days_below_day_stop": 10,
+   "worst_week_pct": -4.49,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 23.75,
+   "profitable_months": "18/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 69505,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 3.8,
+   "worst_day_pct": -4.94,
+   "days_below_day_stop": 12,
+   "worst_week_pct": -4.94,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 29.48,
+   "profitable_months": "11/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 73442,
+   "fits": false
+  }
+ },
+ "JN B3 nifty put k1 l30 s1000 x1515": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.83,
+   "worst_day_pct": -5.06,
+   "days_below_day_stop": 17,
+   "worst_week_pct": -5.06,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 37.34,
+   "profitable_months": "25/61",
+   "profitable_quarters": "13/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.27,
+   "worst_day_pct": -5.06,
+   "days_below_day_stop": 9,
+   "worst_week_pct": -5.06,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 22.88,
+   "profitable_months": "15/38",
+   "profitable_quarters": "8/13",
+   "peak_margin": 66157,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 2.8,
+   "worst_day_pct": -3.56,
+   "days_below_day_stop": 8,
+   "worst_week_pct": -3.56,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 37.34,
+   "profitable_months": "10/23",
+   "profitable_quarters": "5/8",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 111,
+   "parts_corr_both_days": 0.556,
+   "oos_traded_days": 98,
+   "oos_tstat": 1.13
+  }
+ },
+ "JN B3 nifty put k1 l30 s1000 x1515 kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.83,
+   "worst_day_pct": -5.06,
+   "days_below_day_stop": 17,
+   "worst_week_pct": -5.06,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 37.34,
+   "profitable_months": "25/61",
+   "profitable_quarters": "13/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.27,
+   "worst_day_pct": -5.06,
+   "days_below_day_stop": 9,
+   "worst_week_pct": -5.06,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 22.88,
+   "profitable_months": "15/38",
+   "profitable_quarters": "8/13",
+   "peak_margin": 66157,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 2.8,
+   "worst_day_pct": -3.56,
+   "days_below_day_stop": 8,
+   "worst_week_pct": -3.56,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 37.34,
+   "profitable_months": "10/23",
+   "profitable_quarters": "5/8",
+   "peak_margin": 70094,
+   "fits": false
+  }
+ },
+ "JN B3 nifty put k1 l30 s1000 xsettle": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.93,
+   "worst_day_pct": -5.06,
+   "days_below_day_stop": 18,
+   "worst_week_pct": -5.06,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 36.34,
+   "profitable_months": "26/61",
+   "profitable_quarters": "13/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.36,
+   "worst_day_pct": -5.06,
+   "days_below_day_stop": 9,
+   "worst_week_pct": -5.06,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 22.83,
+   "profitable_months": "16/38",
+   "profitable_quarters": "8/13",
+   "peak_margin": 66157,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 2.89,
+   "worst_day_pct": -4.22,
+   "days_below_day_stop": 9,
+   "worst_week_pct": -4.22,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 36.34,
+   "profitable_months": "10/23",
+   "profitable_quarters": "5/8",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 111,
+   "parts_corr_both_days": 0.553,
+   "oos_traded_days": 98,
+   "oos_tstat": 1.15
+  }
+ },
+ "JN B3 nifty put k1 l30 s1000 xsettle kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.93,
+   "worst_day_pct": -5.06,
+   "days_below_day_stop": 18,
+   "worst_week_pct": -5.06,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 36.34,
+   "profitable_months": "26/61",
+   "profitable_quarters": "13/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.36,
+   "worst_day_pct": -5.06,
+   "days_below_day_stop": 9,
+   "worst_week_pct": -5.06,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 22.83,
+   "profitable_months": "16/38",
+   "profitable_quarters": "8/13",
+   "peak_margin": 66157,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 2.89,
+   "worst_day_pct": -4.22,
+   "days_below_day_stop": 9,
+   "worst_week_pct": -4.22,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 36.34,
+   "profitable_months": "10/23",
+   "profitable_quarters": "5/8",
+   "peak_margin": 70094,
+   "fits": false
+  }
+ },
+ "JN B3 nifty put k1 l30 s1500 x1515": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 2.54,
+   "worst_day_pct": -5.06,
+   "days_below_day_stop": 29,
+   "worst_week_pct": -5.06,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 34.54,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 2.35,
+   "worst_day_pct": -5.06,
+   "days_below_day_stop": 19,
+   "worst_week_pct": -5.06,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 28.68,
+   "profitable_months": "18/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 66157,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 2.88,
+   "worst_day_pct": -4.06,
+   "days_below_day_stop": 10,
+   "worst_week_pct": -4.06,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 34.54,
+   "profitable_months": "10/23",
+   "profitable_quarters": "5/8",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 111,
+   "parts_corr_both_days": 0.668,
+   "oos_traded_days": 98,
+   "oos_tstat": 1.13
+  }
+ },
+ "JN B3 nifty put k1 l30 s1500 x1515 kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 2.54,
+   "worst_day_pct": -5.06,
+   "days_below_day_stop": 29,
+   "worst_week_pct": -5.06,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 34.54,
+   "profitable_months": "28/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 2.35,
+   "worst_day_pct": -5.06,
+   "days_below_day_stop": 19,
+   "worst_week_pct": -5.06,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 28.68,
+   "profitable_months": "18/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 66157,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 2.88,
+   "worst_day_pct": -4.06,
+   "days_below_day_stop": 10,
+   "worst_week_pct": -4.06,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 34.54,
+   "profitable_months": "10/23",
+   "profitable_quarters": "5/8",
+   "peak_margin": 70094,
+   "fits": false
+  }
+ },
+ "JN B3 nifty put k1 l30 s1500 xsettle": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 2.63,
+   "worst_day_pct": -5.06,
+   "days_below_day_stop": 29,
+   "worst_week_pct": -5.06,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 33.18,
+   "profitable_months": "29/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 2.46,
+   "worst_day_pct": -5.06,
+   "days_below_day_stop": 18,
+   "worst_week_pct": -5.06,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 27.96,
+   "profitable_months": "18/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 66157,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 2.92,
+   "worst_day_pct": -4.22,
+   "days_below_day_stop": 11,
+   "worst_week_pct": -4.22,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 33.18,
+   "profitable_months": "11/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 111,
+   "parts_corr_both_days": 0.661,
+   "oos_traded_days": 98,
+   "oos_tstat": 1.12
+  }
+ },
+ "JN B3 nifty put k1 l30 s1500 xsettle kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 2.63,
+   "worst_day_pct": -5.06,
+   "days_below_day_stop": 29,
+   "worst_week_pct": -5.06,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 33.18,
+   "profitable_months": "29/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 70094,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 2.46,
+   "worst_day_pct": -5.06,
+   "days_below_day_stop": 18,
+   "worst_week_pct": -5.06,
+   "weeks_below_week_stop": 1,
+   "max_dd_pct": 27.96,
+   "profitable_months": "18/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 66157,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 2.92,
+   "worst_day_pct": -4.22,
+   "days_below_day_stop": 11,
+   "worst_week_pct": -4.22,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 33.18,
+   "profitable_months": "11/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 70094,
+   "fits": false
+  }
+ },
+ "JN B3 nifty put k2 l30 s1000 x1515": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.57,
+   "worst_day_pct": -3.99,
+   "days_below_day_stop": 16,
+   "worst_week_pct": -3.99,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 38.19,
+   "profitable_months": "24/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.92,
+   "worst_day_pct": -3.99,
+   "days_below_day_stop": 10,
+   "worst_week_pct": -3.99,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.15,
+   "profitable_months": "14/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 69505,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 2.67,
+   "worst_day_pct": -3.54,
+   "days_below_day_stop": 6,
+   "worst_week_pct": -3.54,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 38.19,
+   "profitable_months": "10/23",
+   "profitable_quarters": "5/8",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 111,
+   "parts_corr_both_days": 0.579,
+   "oos_traded_days": 98,
+   "oos_tstat": 1.19
+  }
+ },
+ "JN B3 nifty put k2 l30 s1000 x1515 kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.57,
+   "worst_day_pct": -3.99,
+   "days_below_day_stop": 16,
+   "worst_week_pct": -3.99,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 38.19,
+   "profitable_months": "24/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 0.92,
+   "worst_day_pct": -3.99,
+   "days_below_day_stop": 10,
+   "worst_week_pct": -3.99,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.15,
+   "profitable_months": "14/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 69505,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 2.67,
+   "worst_day_pct": -3.54,
+   "days_below_day_stop": 6,
+   "worst_week_pct": -3.54,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 38.19,
+   "profitable_months": "10/23",
+   "profitable_quarters": "5/8",
+   "peak_margin": 73442,
+   "fits": false
+  }
+ },
+ "JN B3 nifty put k2 l30 s1000 xsettle": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.68,
+   "worst_day_pct": -3.99,
+   "days_below_day_stop": 16,
+   "worst_week_pct": -3.99,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 37.24,
+   "profitable_months": "24/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.0,
+   "worst_day_pct": -3.99,
+   "days_below_day_stop": 10,
+   "worst_week_pct": -3.99,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 24.6,
+   "profitable_months": "14/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 69505,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 2.85,
+   "worst_day_pct": -3.54,
+   "days_below_day_stop": 6,
+   "worst_week_pct": -3.54,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 37.24,
+   "profitable_months": "10/23",
+   "profitable_quarters": "5/8",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 111,
+   "parts_corr_both_days": 0.574,
+   "oos_traded_days": 98,
+   "oos_tstat": 1.25
+  }
+ },
+ "JN B3 nifty put k2 l30 s1000 xsettle kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.68,
+   "worst_day_pct": -3.99,
+   "days_below_day_stop": 16,
+   "worst_week_pct": -3.99,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 37.24,
+   "profitable_months": "24/61",
+   "profitable_quarters": "12/21",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.0,
+   "worst_day_pct": -3.99,
+   "days_below_day_stop": 10,
+   "worst_week_pct": -3.99,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 24.6,
+   "profitable_months": "14/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 69505,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 2.85,
+   "worst_day_pct": -3.54,
+   "days_below_day_stop": 6,
+   "worst_week_pct": -3.54,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 37.24,
+   "profitable_months": "10/23",
+   "profitable_quarters": "5/8",
+   "peak_margin": 73442,
+   "fits": false
+  }
+ },
+ "JN B3 nifty put k2 l30 s1500 x1515": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.97,
+   "worst_day_pct": -4.79,
+   "days_below_day_stop": 28,
+   "worst_week_pct": -4.79,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 47.11,
+   "profitable_months": "25/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.62,
+   "worst_day_pct": -4.79,
+   "days_below_day_stop": 18,
+   "worst_week_pct": -4.79,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 21.86,
+   "profitable_months": "15/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 69505,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 2.55,
+   "worst_day_pct": -4.16,
+   "days_below_day_stop": 10,
+   "worst_week_pct": -4.16,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 47.11,
+   "profitable_months": "10/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 111,
+   "parts_corr_both_days": 0.678,
+   "oos_traded_days": 98,
+   "oos_tstat": 1.06
+  }
+ },
+ "JN B3 nifty put k2 l30 s1500 x1515 kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.97,
+   "worst_day_pct": -4.79,
+   "days_below_day_stop": 28,
+   "worst_week_pct": -4.79,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 47.11,
+   "profitable_months": "25/61",
+   "profitable_quarters": "11/21",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.62,
+   "worst_day_pct": -4.79,
+   "days_below_day_stop": 18,
+   "worst_week_pct": -4.79,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 21.86,
+   "profitable_months": "15/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 69505,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 2.55,
+   "worst_day_pct": -4.16,
+   "days_below_day_stop": 10,
+   "worst_week_pct": -4.16,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 47.11,
+   "profitable_months": "10/23",
+   "profitable_quarters": "4/8",
+   "peak_margin": 73442,
+   "fits": false
+  }
+ },
+ "JN B3 nifty put k2 l30 s1500 xsettle": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.97,
+   "worst_day_pct": -4.79,
+   "days_below_day_stop": 31,
+   "worst_week_pct": -4.79,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 46.47,
+   "profitable_months": "26/61",
+   "profitable_quarters": "10/21",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.71,
+   "worst_day_pct": -4.79,
+   "days_below_day_stop": 19,
+   "worst_week_pct": -4.79,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 21.05,
+   "profitable_months": "16/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 69505,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 2.41,
+   "worst_day_pct": -4.16,
+   "days_below_day_stop": 12,
+   "worst_week_pct": -4.16,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 46.47,
+   "profitable_months": "10/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 111,
+   "parts_corr_both_days": 0.668,
+   "oos_traded_days": 98,
+   "oos_tstat": 0.98
+  }
+ },
+ "JN B3 nifty put k2 l30 s1500 xsettle kill4000": {
+  "all": {
+   "trades": 260,
+   "per_month_pct": 1.97,
+   "worst_day_pct": -4.79,
+   "days_below_day_stop": 31,
+   "worst_week_pct": -4.79,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 46.47,
+   "profitable_months": "26/61",
+   "profitable_quarters": "10/21",
+   "peak_margin": 73442,
+   "fits": false
+  },
+  "is": {
+   "trades": 162,
+   "per_month_pct": 1.71,
+   "worst_day_pct": -4.79,
+   "days_below_day_stop": 19,
+   "worst_week_pct": -4.79,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 21.05,
+   "profitable_months": "16/38",
+   "profitable_quarters": "7/13",
+   "peak_margin": 69505,
+   "fits": false
+  },
+  "oos": {
+   "trades": 98,
+   "per_month_pct": 2.41,
+   "worst_day_pct": -4.16,
+   "days_below_day_stop": 12,
+   "worst_week_pct": -4.16,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 46.47,
+   "profitable_months": "10/23",
+   "profitable_quarters": "3/8",
+   "peak_margin": 73442,
+   "fits": false
+  }
+ },
+ "JN B3 sensex call k1 l30 s1000 x1515": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -2.41,
+   "worst_day_pct": -3.52,
+   "days_below_day_stop": 2,
+   "worst_week_pct": -3.52,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 50.4,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -2.41,
+   "worst_day_pct": -3.52,
+   "days_below_day_stop": 2,
+   "worst_week_pct": -3.52,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 50.4,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 23,
+   "parts_corr_both_days": -0.037,
+   "oos_traded_days": 59,
+   "oos_tstat": -1.66
+  }
+ },
+ "JN B3 sensex call k1 l30 s1000 x1515 kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -2.41,
+   "worst_day_pct": -3.52,
+   "days_below_day_stop": 2,
+   "worst_week_pct": -3.52,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 50.4,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -2.41,
+   "worst_day_pct": -3.52,
+   "days_below_day_stop": 2,
+   "worst_week_pct": -3.52,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 50.4,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": false
+  }
+ },
+ "JN B3 sensex call k1 l30 s1000 xsettle": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -2.28,
+   "worst_day_pct": -3.52,
+   "days_below_day_stop": 2,
+   "worst_week_pct": -3.52,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 49.54,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -2.28,
+   "worst_day_pct": -3.52,
+   "days_below_day_stop": 2,
+   "worst_week_pct": -3.52,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 49.54,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 23,
+   "parts_corr_both_days": -0.035,
+   "oos_traded_days": 59,
+   "oos_tstat": -1.53
+  }
+ },
+ "JN B3 sensex call k1 l30 s1000 xsettle kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -2.28,
+   "worst_day_pct": -3.52,
+   "days_below_day_stop": 2,
+   "worst_week_pct": -3.52,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 49.54,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -2.28,
+   "worst_day_pct": -3.52,
+   "days_below_day_stop": 2,
+   "worst_week_pct": -3.52,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 49.54,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": false
+  }
+ },
+ "JN B3 sensex call k1 l30 s1500 x1515": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -3.87,
+   "worst_day_pct": -4.06,
+   "days_below_day_stop": 10,
+   "worst_week_pct": -4.06,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 69.28,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -3.87,
+   "worst_day_pct": -4.06,
+   "days_below_day_stop": 10,
+   "worst_week_pct": -4.06,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 69.28,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 23,
+   "parts_corr_both_days": -0.014,
+   "oos_traded_days": 59,
+   "oos_tstat": -2.51
+  }
+ },
+ "JN B3 sensex call k1 l30 s1500 x1515 kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -3.87,
+   "worst_day_pct": -4.06,
+   "days_below_day_stop": 10,
+   "worst_week_pct": -4.06,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 69.28,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -3.87,
+   "worst_day_pct": -4.06,
+   "days_below_day_stop": 10,
+   "worst_week_pct": -4.06,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 69.28,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": false
+  }
+ },
+ "JN B3 sensex call k1 l30 s1500 xsettle": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -3.79,
+   "worst_day_pct": -4.06,
+   "days_below_day_stop": 10,
+   "worst_week_pct": -4.06,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 69.07,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -3.79,
+   "worst_day_pct": -4.06,
+   "days_below_day_stop": 10,
+   "worst_week_pct": -4.06,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 69.07,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 23,
+   "parts_corr_both_days": -0.012,
+   "oos_traded_days": 59,
+   "oos_tstat": -2.4
+  }
+ },
+ "JN B3 sensex call k1 l30 s1500 xsettle kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -3.79,
+   "worst_day_pct": -4.06,
+   "days_below_day_stop": 10,
+   "worst_week_pct": -4.06,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 69.07,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -3.79,
+   "worst_day_pct": -4.06,
+   "days_below_day_stop": 10,
+   "worst_week_pct": -4.06,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 69.07,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 69317,
+   "fits": false
+  }
+ },
+ "JN B3 sensex call k2 l30 s1000 x1515": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -2.18,
+   "worst_day_pct": -3.5,
+   "days_below_day_stop": 3,
+   "worst_week_pct": -3.5,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 45.8,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -2.18,
+   "worst_day_pct": -3.5,
+   "days_below_day_stop": 3,
+   "worst_week_pct": -3.5,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 45.8,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 23,
+   "parts_corr_both_days": 0.031,
+   "oos_traded_days": 59,
+   "oos_tstat": -1.49
+  }
+ },
+ "JN B3 sensex call k2 l30 s1000 x1515 kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -2.18,
+   "worst_day_pct": -3.5,
+   "days_below_day_stop": 3,
+   "worst_week_pct": -3.5,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 45.8,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -2.18,
+   "worst_day_pct": -3.5,
+   "days_below_day_stop": 3,
+   "worst_week_pct": -3.5,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 45.8,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": false
+  }
+ },
+ "JN B3 sensex call k2 l30 s1000 xsettle": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -2.25,
+   "worst_day_pct": -3.5,
+   "days_below_day_stop": 3,
+   "worst_week_pct": -3.5,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 47.68,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -2.25,
+   "worst_day_pct": -3.5,
+   "days_below_day_stop": 3,
+   "worst_week_pct": -3.5,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 47.68,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 23,
+   "parts_corr_both_days": 0.031,
+   "oos_traded_days": 59,
+   "oos_tstat": -1.5
+  }
+ },
+ "JN B3 sensex call k2 l30 s1000 xsettle kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -2.25,
+   "worst_day_pct": -3.5,
+   "days_below_day_stop": 3,
+   "worst_week_pct": -3.5,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 47.68,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -2.25,
+   "worst_day_pct": -3.5,
+   "days_below_day_stop": 3,
+   "worst_week_pct": -3.5,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 47.68,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": false
+  }
+ },
+ "JN B3 sensex call k2 l30 s1500 x1515": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -3.42,
+   "worst_day_pct": -3.98,
+   "days_below_day_stop": 9,
+   "worst_week_pct": -3.98,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 61.58,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -3.42,
+   "worst_day_pct": -3.98,
+   "days_below_day_stop": 9,
+   "worst_week_pct": -3.98,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 61.58,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 23,
+   "parts_corr_both_days": 0.05,
+   "oos_traded_days": 59,
+   "oos_tstat": -2.21
+  }
+ },
+ "JN B3 sensex call k2 l30 s1500 x1515 kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -3.42,
+   "worst_day_pct": -3.98,
+   "days_below_day_stop": 9,
+   "worst_week_pct": -3.98,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 61.58,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -3.42,
+   "worst_day_pct": -3.98,
+   "days_below_day_stop": 9,
+   "worst_week_pct": -3.98,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 61.58,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": false
+  }
+ },
+ "JN B3 sensex call k2 l30 s1500 xsettle": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -3.28,
+   "worst_day_pct": -3.98,
+   "days_below_day_stop": 9,
+   "worst_week_pct": -3.98,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 60.46,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -3.28,
+   "worst_day_pct": -3.98,
+   "days_below_day_stop": 9,
+   "worst_week_pct": -3.98,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 60.46,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 23,
+   "parts_corr_both_days": 0.049,
+   "oos_traded_days": 59,
+   "oos_tstat": -2.06
+  }
+ },
+ "JN B3 sensex call k2 l30 s1500 xsettle kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -3.28,
+   "worst_day_pct": -3.98,
+   "days_below_day_stop": 9,
+   "worst_week_pct": -3.98,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 60.46,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -3.28,
+   "worst_day_pct": -3.98,
+   "days_below_day_stop": 9,
+   "worst_week_pct": -3.98,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 60.46,
+   "profitable_months": "2/15",
+   "profitable_quarters": "1/6",
+   "peak_margin": 71377,
+   "fits": false
+  }
+ },
+ "JN B3 sensex put k1 l30 s1000 x1515": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -0.24,
+   "worst_day_pct": -3.35,
+   "days_below_day_stop": 2,
+   "worst_week_pct": -3.35,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.38,
+   "profitable_months": "6/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -0.24,
+   "worst_day_pct": -3.35,
+   "days_below_day_stop": 2,
+   "worst_week_pct": -3.35,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.38,
+   "profitable_months": "6/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 23,
+   "parts_corr_both_days": 0.571,
+   "oos_traded_days": 59,
+   "oos_tstat": -0.1
+  }
+ },
+ "JN B3 sensex put k1 l30 s1000 x1515 kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -0.24,
+   "worst_day_pct": -3.35,
+   "days_below_day_stop": 2,
+   "worst_week_pct": -3.35,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.38,
+   "profitable_months": "6/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -0.24,
+   "worst_day_pct": -3.35,
+   "days_below_day_stop": 2,
+   "worst_week_pct": -3.35,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.38,
+   "profitable_months": "6/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": false
+  }
+ },
+ "JN B3 sensex put k1 l30 s1000 xsettle": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 0.0,
+   "worst_day_pct": -3.35,
+   "days_below_day_stop": 2,
+   "worst_week_pct": -3.35,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 23.28,
+   "profitable_months": "6/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 0.0,
+   "worst_day_pct": -3.35,
+   "days_below_day_stop": 2,
+   "worst_week_pct": -3.35,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 23.28,
+   "profitable_months": "6/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 23,
+   "parts_corr_both_days": 0.587,
+   "oos_traded_days": 59,
+   "oos_tstat": 0.0
+  }
+ },
+ "JN B3 sensex put k1 l30 s1000 xsettle kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 0.0,
+   "worst_day_pct": -3.35,
+   "days_below_day_stop": 2,
+   "worst_week_pct": -3.35,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 23.28,
+   "profitable_months": "6/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 0.0,
+   "worst_day_pct": -3.35,
+   "days_below_day_stop": 2,
+   "worst_week_pct": -3.35,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 23.28,
+   "profitable_months": "6/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": false
+  }
+ },
+ "JN B3 sensex put k1 l30 s1500 x1515": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 0.11,
+   "worst_day_pct": -3.72,
+   "days_below_day_stop": 7,
+   "worst_week_pct": -3.72,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 31.49,
+   "profitable_months": "6/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 0.11,
+   "worst_day_pct": -3.72,
+   "days_below_day_stop": 7,
+   "worst_week_pct": -3.72,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 31.49,
+   "profitable_months": "6/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 23,
+   "parts_corr_both_days": 0.764,
+   "oos_traded_days": 59,
+   "oos_tstat": 0.04
+  }
+ },
+ "JN B3 sensex put k1 l30 s1500 x1515 kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 0.11,
+   "worst_day_pct": -3.72,
+   "days_below_day_stop": 7,
+   "worst_week_pct": -3.72,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 31.49,
+   "profitable_months": "6/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 0.11,
+   "worst_day_pct": -3.72,
+   "days_below_day_stop": 7,
+   "worst_week_pct": -3.72,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 31.49,
+   "profitable_months": "6/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": false
+  }
+ },
+ "JN B3 sensex put k1 l30 s1500 xsettle": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 0.4,
+   "worst_day_pct": -3.72,
+   "days_below_day_stop": 7,
+   "worst_week_pct": -3.72,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 28.36,
+   "profitable_months": "7/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 0.4,
+   "worst_day_pct": -3.72,
+   "days_below_day_stop": 7,
+   "worst_week_pct": -3.72,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 28.36,
+   "profitable_months": "7/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 23,
+   "parts_corr_both_days": 0.776,
+   "oos_traded_days": 59,
+   "oos_tstat": 0.13
+  }
+ },
+ "JN B3 sensex put k1 l30 s1500 xsettle kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 0.4,
+   "worst_day_pct": -3.72,
+   "days_below_day_stop": 7,
+   "worst_week_pct": -3.72,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 28.36,
+   "profitable_months": "7/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 0.4,
+   "worst_day_pct": -3.72,
+   "days_below_day_stop": 7,
+   "worst_week_pct": -3.72,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 28.36,
+   "profitable_months": "7/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 69317,
+   "fits": false
+  }
+ },
+ "JN B3 sensex put k2 l30 s1000 x1515": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -0.83,
+   "worst_day_pct": -3.16,
+   "days_below_day_stop": 3,
+   "worst_week_pct": -3.16,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 27.7,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -0.83,
+   "worst_day_pct": -3.16,
+   "days_below_day_stop": 3,
+   "worst_week_pct": -3.16,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 27.7,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 23,
+   "parts_corr_both_days": 0.631,
+   "oos_traded_days": 59,
+   "oos_tstat": -0.34
+  }
+ },
+ "JN B3 sensex put k2 l30 s1000 x1515 kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -0.83,
+   "worst_day_pct": -3.16,
+   "days_below_day_stop": 3,
+   "worst_week_pct": -3.16,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 27.7,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -0.83,
+   "worst_day_pct": -3.16,
+   "days_below_day_stop": 3,
+   "worst_week_pct": -3.16,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 27.7,
+   "profitable_months": "3/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": false
+  }
+ },
+ "JN B3 sensex put k2 l30 s1000 xsettle": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -0.57,
+   "worst_day_pct": -3.16,
+   "days_below_day_stop": 3,
+   "worst_week_pct": -3.16,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 26.28,
+   "profitable_months": "5/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -0.57,
+   "worst_day_pct": -3.16,
+   "days_below_day_stop": 3,
+   "worst_week_pct": -3.16,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 26.28,
+   "profitable_months": "5/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 23,
+   "parts_corr_both_days": 0.64,
+   "oos_traded_days": 59,
+   "oos_tstat": -0.23
+  }
+ },
+ "JN B3 sensex put k2 l30 s1000 xsettle kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": -0.57,
+   "worst_day_pct": -3.16,
+   "days_below_day_stop": 3,
+   "worst_week_pct": -3.16,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 26.28,
+   "profitable_months": "5/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": -0.57,
+   "worst_day_pct": -3.16,
+   "days_below_day_stop": 3,
+   "worst_week_pct": -3.16,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 26.28,
+   "profitable_months": "5/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": false
+  }
+ },
+ "JN B3 sensex put k2 l30 s1500 x1515": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 0.18,
+   "worst_day_pct": -3.58,
+   "days_below_day_stop": 6,
+   "worst_week_pct": -3.58,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 27.45,
+   "profitable_months": "4/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 0.18,
+   "worst_day_pct": -3.58,
+   "days_below_day_stop": 6,
+   "worst_week_pct": -3.58,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 27.45,
+   "profitable_months": "4/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 23,
+   "parts_corr_both_days": 0.777,
+   "oos_traded_days": 59,
+   "oos_tstat": 0.07
+  }
+ },
+ "JN B3 sensex put k2 l30 s1500 x1515 kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 0.18,
+   "worst_day_pct": -3.58,
+   "days_below_day_stop": 6,
+   "worst_week_pct": -3.58,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 27.45,
+   "profitable_months": "4/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 0.18,
+   "worst_day_pct": -3.58,
+   "days_below_day_stop": 6,
+   "worst_week_pct": -3.58,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 27.45,
+   "profitable_months": "4/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": false
+  }
+ },
+ "JN B3 sensex put k2 l30 s1500 xsettle": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 0.35,
+   "worst_day_pct": -3.58,
+   "days_below_day_stop": 6,
+   "worst_week_pct": -3.58,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.36,
+   "profitable_months": "5/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 0.35,
+   "worst_day_pct": -3.58,
+   "days_below_day_stop": 6,
+   "worst_week_pct": -3.58,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.36,
+   "profitable_months": "5/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "book": {
+   "days_both_traded": 23,
+   "parts_corr_both_days": 0.789,
+   "oos_traded_days": 59,
+   "oos_tstat": 0.12
+  }
+ },
+ "JN B3 sensex put k2 l30 s1500 xsettle kill4000": {
+  "all": {
+   "trades": 59,
+   "per_month_pct": 0.35,
+   "worst_day_pct": -3.58,
+   "days_below_day_stop": 6,
+   "worst_week_pct": -3.58,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.36,
+   "profitable_months": "5/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": false
+  },
+  "is": {},
+  "oos": {
+   "trades": 59,
+   "per_month_pct": 0.35,
+   "worst_day_pct": -3.58,
+   "days_below_day_stop": 6,
+   "worst_week_pct": -3.58,
+   "weeks_below_week_stop": 0,
+   "max_dd_pct": 25.36,
+   "profitable_months": "5/15",
+   "profitable_quarters": "2/6",
+   "peak_margin": 71377,
+   "fits": false
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "configs": 100,
+ "days": 1233,
+ "best": "R3D nifty z0.5 itm2 slpts40 x1525",
+ "best_mean_per_day": 89.6,
+ "best_t": 2.04,
+ "reality_check_p": 0.102,
+ "spa_c_p": 0.1866,
+ "best_trades": 148,
+ "best_sharpe_per_trade": 0.17,
+ "trades_needed_for_t2": 139,
+ "extra_months_needed": 0.0
+}
