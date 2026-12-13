@@ -18,8 +18,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 from score import score  # noqa: E402
 
 CAP = 100_000
-AXES = {"wing": [["w100", "w150", "w200", "w250"], ["sw0.75", "sw1.0", "sw1.5"]], "lsl": [["20", "30", "40", "50"]],
-        "sl": [["1000", "1500", "2000", "2500"]], "x": [["1430", "1445", "1500", "1515"]],
+AXES = {"wing": [["w100", "w150", "w200", "w250"], ["sw0.75", "sw1.0", "sw1.5"], ["k1", "k2", "k3"]], "lsl": [["20", "30", "40", "50"]],
+        "sl": [["1000", "1500", "2000", "2500"]], "x": [["1430", "1445", "1500", "1515", "settle"]],
         "e": [["0920", "0930", "0945", "1000", "1100", "1200", "1300"]]}
 REF = "R2|ix=nifty|side=call|wing=w150|lsl=30|sl=1500|x=1515|e=0920|short=atm|gate=none|tgt=0|dte=0|slip=1"
 PASS = dict(wf_pct=1.0, boot_p=0.10, nb_share=0.60)

@@ -18,6 +18,8 @@ OPT = {"call": "CE", "put": "PE"}
 
 
 def wing_strike(ix, side, wing):
+    if wing.startswith("k"):  # k<n>: wing n strikes beyond ATM (Nifty 50 points, Sensex 100 points per strike)
+        return {"mode": "otm", "n": int(wing[1:])}
     if wing.startswith("sw"):  # straddle_width: wing at ATM +/- k x the 09:xx ATM straddle
         k = float(wing[2:])
         return {"mode": "straddle_width", "value": k if side == "call" else -k}
@@ -26,10 +28,10 @@ def wing_strike(ix, side, wing):
 
 
 def cell(ix="nifty", side="call", wing="w150", lsl=30, sl=1500, x="15:15", e="09:20", short="atm", gate="none", tgt=0,
-         dte=(0,), slip=1, **_):
+         dte=(0,), slip=1, name=None):
     p = dict(ix=ix, side=side, wing=wing, lsl=lsl, sl=sl, x=x.replace(":", ""), e=e.replace(":", ""), short=short, gate=gate,
              tgt=tgt, dte="".join(map(str, dte)), slip=slip)
-    name = "R2|" + "|".join(f"{k}={v}" for k, v in p.items())
+    name = name or "R2|" + "|".join(f"{k}={v}" for k, v in p.items())
     opt = OPT[side]
     if gate == "down":  # call side only after a falling morning: engine trend `only down`, opt T = CE after a down move
         opt = "T"
@@ -40,7 +42,8 @@ def cell(ix="nifty", side="call", wing="w150", lsl=30, sl=1500, x="15:15", e="09
     w = wing_strike(ix, side, wing)
     if short == "otm1" and w["mode"] == "otm":
         w = dict(w, n=w["n"] + 1)  # keep the same width when the short moves one strike out
-    s = {"kind": "algotest", "name": name, "entry_time": e, "exit_time": x, "no_reentry_after": "14:30", "dte": list(dte),
+    settle = x == "settle"  # hold to the 15:00-15:30 settlement proxy (engine hold_to_settlement)
+    s = {"kind": "algotest", "name": name, "entry_time": e, "exit_time": "15:15" if settle else x, "no_reentry_after": "14:30", "dte": list(dte),
          "underlying": "cash", "legs": [sell, {"side": "buy", "opt": opt, "strike": w}], "square_off": "partial",
          "trail_to_breakeven": "sl_legs", "overall": {"sl_mtm": sl}, "sizing": {"mode": "fixed", "multiplier": 1}}
     if tgt:
@@ -49,7 +52,9 @@ def cell(ix="nifty", side="call", wing="w150", lsl=30, sl=1500, x="15:15", e="09
         s["trend"] = {"from": "09:20", "min_pct": 0.0, "only": "down"}
     elif gate == "flat":
         s["trend"] = {"from": "09:20", "min_pct": 0.0, "max_pct": 0.2, "only": "both"}
-    ex = {"lot_size": LOT[ix]}
+    if settle:
+        s["hold_to_settlement"] = True
+    ex = {"lot_size": LOT[ix], **({"eod_minute": 375} if settle else {})}
     if slip == 2:
         ex.update(entry_slippage_pct=1.0, sl_slippage_pct=2.0, min_slippage_pts=0.2)
     return {"id": name, "config": {"strategy": s, "exec": ex}}
