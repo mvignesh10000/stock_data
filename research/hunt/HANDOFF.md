@@ -55,7 +55,7 @@ Nothing has passed. No Tier 1 spec. Details and exact numbers: LEADERBOARD.md.
 - Open: (a) extend SENSEX history before 2025-09 (no source yet); (b) UPSTOX_ACCESS_TOKEN for official closes; (c) NSE archive host or newer participant data to extend FII/client tests beyond 2023-04; (d) paper/forward test of the 12:30 trend buy; (e) the intraday intraday selling story is dead (Bhat et al. day/night asymmetry matches our data: intraday buyers are not paid either, after costs).
 
 ## 6. Round-6 specs
-Pushed to `research/hunt/specs` and **not yet tested**: `round6_round_levels`, `round6_smirk_signal` (more may follow; `ls research/hunt/specs | grep round6`). Run each spec's own pre-check first, option cells only if it passes.
+Pushed to `research/hunt/specs` and **not yet tested**: `round6_round_levels`, `round6_smirk_signal`, `round6_vix_runs` (more may follow; `ls research/hunt/specs | grep round6`). Run each spec's own pre-check first, option cells only if it passes.
 
 ## 7. Session routine
 1. `git fetch && git checkout claude/strategy-hunt && git pull`; restore data (section 2); build the engine.
