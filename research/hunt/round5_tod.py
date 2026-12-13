@@ -89,6 +89,8 @@ def spa_is(series, nboot=3000, block=4.0):
             if int(r[0]) < SPLIT:
                 X[di[int(r[0])], j] += r[1]
     n = len(dates)
+    if n < 30:
+        return {"cells": len(names), "is_days": n, "best": None, "note": "no in-sample days (SENSEX cache starts 2025-09)"}
     mu, sd = X.mean(0), X.std(0, ddof=1) + 1e-9
     T = max((math.sqrt(n) * mu / sd).max(), 0.0)
     keep = math.sqrt(n) * mu / sd > -math.sqrt(2 * math.log(math.log(n)))
@@ -143,8 +145,9 @@ def score_all():
         spa = spa_is(ser)
         best = spa["best"]
         top = sorted(cellsd, key=lambda k: -cellsd[k]["is"]["t"])[:15]
-        out["part_a"][ix] = {"spa_is": spa, "best_cell": {best: cellsd[best]}, "top15_by_is_t": {k: cellsd[k] for k in top},
-                             "all_cells": cellsd}
+        out["part_a"][ix] = {"spa_is": spa, "all_cells": cellsd}
+        if best:
+            out["part_a"][ix].update(best_cell={best: cellsd[best]}, top15_by_is_t={k: cellsd[k] for k in top})
         pb = {}
         for w in WIN:
             for inst in ("CE", "PE", "SD"):
@@ -155,7 +158,7 @@ def score_all():
                 pb[f"{w} {inst}"] = {"lag1_t_is": lag1_t(buy), "ungated": line(buy), "mom": line(gated(buy, sell, "mom")),
                                      "rev": line(gated(buy, sell, "rev")), "long_short": line(gated(buy, sell, "ls"))}
         out["part_b"][ix] = pb
-        print(ix, json.dumps(spa), json.dumps(cellsd[best]))
+        print(ix, json.dumps(spa), json.dumps(cellsd[best]) if best else "")
         for k in ("W1 SD", "W5 SD"):
             if k in pb:
                 print(ix, k, "lag1 t", pb[k]["lag1_t_is"], "mom oos", pb[k]["mom"]["oos"], "ls oos", pb[k]["long_short"]["oos"])

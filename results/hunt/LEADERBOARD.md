@@ -122,3 +122,26 @@ Round-4 caveats:
 - NIFTY daily index starts 2015 only; the turn-of-month 2000-2012 half and 2013-onward label in `round4_risk_sim.py` output cannot be satisfied as specified. SENSEX data starts 2025-09; there is no BANKNIFTY data.
 - Part B of the gate and daily specs was deliberately not run because their pre-checks failed, as the specs require.
 - Reproduce: `round4_gates.py`, `round4_calendar.py`, `round4_daily.py A`, `round4_risk_sim.py --index <nifty daily csv>`, engine `lead-study` and `calendar-study`, `round3_snoop.py` on the EV cells. Outputs are `results/hunt/round4_*.json`.
+
+# Round 5
+
+Walk-forward: fit 2021-11..2024-12, OOS 2025-01 on. Limits: Rs 1 lakh, margin <= Rs 1 lakh, day >= -3%, week >= -5%. Each spec's own pre-check was run first; option cells only if it passed.
+
+**Nothing in round 5 passes. No Tier 1, no Tier 2.**
+
+| Spec | Pre-check result | Verdict |
+|---|---|---|
+| round5_time_of_day (quant) | 145 cells (NIFTY). Best IS cell "d0 W2 PE buy": IS t 1.48, **SPA_c p 0.937** (needs < 0.10). It then loses OOS (-0.73 %/mo, t -0.84). Buy-straddle in every window loses OOS (-6 to -9 %/mo ungated). | FAIL at step 2; map shows nothing beyond luck |
+| round5_straddle_momentum (quant) | Primary cells: lag-1 IS t is **-1.91** (W1 SD) and **-0.72** (W5 SD), needs > 2, so no carry-over. mom OOS -2.09 / -1.81 %/mo; long_short OOS -7.5 / -7.3 %/mo, and its peak margin Rs 75k, week -6.5 %. The only lag-1 t > 2 are exploratory (W2 SD 5.2, W2 PE 2.08) and every W2 gate is negative OOS. | FAIL |
+| round5_intraday_drift (risk) | Step 1 FAIL. Non-expiry session drift 09:20-15:15 is -0.003 % (t -0.13; IS +0.0035 %, OOS -0.0135 %): no negative drift. ATM put gross -Rs 58/trade (t -0.36), not > Rs 220; call -Rs 47, so put does not beat call in both halves. | FAIL, Step 2 not run |
+| round5_intraday_long_vol (risk) | Step 1 FAIL. Straddle gross -Rs 105/trade (t -0.97; IS -33, OOS -227), needs > Rs 440 in both halves. Strangle -110. | FAIL, Step 2 not run |
+| round5_option_flow (rules) | Step 1 FAIL. Intraday OI exists in the cache (oi arm has ~45 signals/day at |f| >= 0.4) but moves the index only 0.3-0.5 bps (t ~4 on 55k overlapping signals, far below 8 bps). `vol` arm, |f| >= 0.4: best IS cell +8.7 bps but t_days 0.82; OOS best +6.8 bps t 1.58. No cell meets |spot_bps| >= 8 with |t_days| >= 3. | FAIL, Step 2 not run |
+| round5_positioning_daily (rules) | PCR arms, `next_intraday`: IS largest bucket mean is 8.1 bps (pcr_vol) and 7.7 bps (pcr_oi), gate needs >= 25 bps with t >= 2.5. The OOS bucket pcr_oi z <= -1.5 (+29 bps, t 3.3, 36 days) has IS support of only +9.6 bps over all days (t 1.14) and is not an IS signal. FII arms: not run (no data). | FAIL, Step 2 not run |
+| round5_fii_positioning, round5_client_crowding (trader) | **Not run: NSE archive blocked.** The proxy refused `nsearchives.nseindia.com` (HTTP 403, "this session's network settings don't allow this host"). Per the instruction, no mirror was used (not even the free Kaggle copy named in positioning_daily). | NOT RUN: needs the host allowed, or the user's word on a mirror |
+
+Notes:
+- Context check from the time-of-day map (spec item 4): buying the ATM straddle loses in every window OOS on NIFTY, so the Bhat et al. claim "intraday buyers are paid" is not visible in this data after costs. Selling cells also fail the IS test (SPA).
+- time_of_day and intraday_long_vol are the same idea (spec notes them as one edge): counted as one, and it fails.
+- SENSEX has no in-sample days (cache from 2025-09); its cells are context only (the SENSEX W1/W5 straddle momentum is also negative OOS: -1.3 / -1.8 %/mo).
+- Fix in `research/hunt/round5_tod.py`: score no longer crashes when an index has no IS days.
+- Reproduce: `round5_risk_precheck.py`, `opt_engine flow-study` / `pcr-study` (no `--participant`), `round5_tod.py grid`, batch-sweep, `round5_tod.py score`. Outputs: `results/hunt/round5_*.json`.
