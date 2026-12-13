@@ -7,6 +7,12 @@ No round has used how participants are positioned at the end of the day. Two rea
   (published after the close every day; FII "long-short ratio" is quoted daily by Indian market media).
 The signal is known by the evening, so the trade is the next day: an intraday option buy that the user's app can run.
 
+## Overlap with the trader's round-5 specs
+`round5_fii_positioning` and `round5_client_crowding` (trader, `research/hunt/round5_participant.py`) already test the FII
+and client futures positions in depth, with their own fetch. So this spec's main arms are the two put-call ratios, which
+no other spec uses. The `fii_ratio` / `fii_chg` arms are a cross-check only: run them if `data/participant/fii.csv` exists
+after the trader's fetch, and count them in the same family as the trader's cells when judging luck.
+
 ## Sources and counter-evidence
 - Jena (2019), Economies 7(1):24, Nifty 2001-2013, daily: OI PCR predicts Nifty returns at about 12 days, volume PCR at
   about 2.5 days, neither in the short run; no trading test and the sign isn't reported (read via fetch). It cites
