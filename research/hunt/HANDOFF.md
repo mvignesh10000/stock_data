@@ -80,6 +80,13 @@ Files: all `results/hunt/round6_*.json` and `round7_*.json` are committed; raw d
 
 **Near misses overall (unchanged):** the 12:30 expiry-day trend buy (round 2/3, now with the round-7 vol filter: OOS +2.6-2.8 %/mo, t 1.7-2.1, 49 trades, SENSEX twin negative) is the only candidate; it needs more months or the paper trade. Half-fly call spread and SENSEX put spread as in section 5. Smirk rr arms: re-check with a fresh pre-check after 6+ more months, no hindsight pick.
 
+## 6b. Round 8 quant specs (pushed 2026-12-14, not yet tested)
+- `round8_us_vol_spill` (FRED VIXCLS, new): does India VIX / the Nifty day move keep reacting after 09:20 to last night's
+  US VIX change? Index pre-check first (`round8_quant.py fetch-vix`, `spill --deb <debashis dir>`), options stage only if it passes.
+- `round8_sector_dispersion` (Upstox v3 sector-index 1-min, new): morning cross-sector dispersion -> afternoon Nifty
+  realised vol (straddle buy / fly sell at 12:30), and breadth as a filter on the 12:30 trend buy (`fetch-sectors`, `disp`).
+- Configs `configs/hunt/round8_spill_nifty.jsonl`, `round8_disp_nifty.jsonl`; steps and gates are in each spec.
+
 ## 7. Session routine
 1. `git fetch && git checkout claude/strategy-hunt && git pull`; restore data (section 2); build the engine.
 2. Do the cross-session round; add a Round N section to LEADERBOARD.md; update section 4/6 of this file; push; reply with a short summary to the sending session.
