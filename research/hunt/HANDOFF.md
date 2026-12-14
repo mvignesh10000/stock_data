@@ -159,6 +159,15 @@ Specs (committed before running): `specs/round12_youtube_{orb,levels,hero}.md`; 
 - Hero zero (round 11: ticket overpriced): h1 trade only when the morning range vs the 14:00 straddle is above its expanding median (-3.84 points IS, worse), h2 start 14:30 (-1.51 IS, -2.37 OOS), h3 50 % trail instead of the 2E target (-2.13 IS, -6.69 OOS). Base e1 stop50 -2.31 / -5.57.
 - Lesson: entry, side rule, level estimate, exit and timing changes each move the results by a few bps or one point and never above friction; the family stays closed. Only o3 (compressed opening range) is worth a pre-check with more months, not a Part B. The round 11 OOS numbers had been seen when the variants were chosen, so OOS sign is a weaker check here.
 
+## 6f. Round 12 quant specs (pushed 2026-12-14, not yet tested)
+New families, checked against TESTED_FAMILIES.md; code `research/hunt/round12_quant.py vwap|hwgap|lunar|opt` (tested on made-up data only).
+- `specs/round12_straddle_vwap.md`: sell (or buy) the 09:20-ATM straddle when its own 5-minute close crosses its intraday average
+  line (AlgoTest "straddle chart" setup); Part A against a matched-minute control so theta alone cannot pass; Part B iron fly in the sim.
+- `specs/round12_heavyweight_gap.md`: one top-11 stock's residual gap at 09:20 (results or news) -> Nifty realised over VIX-implied
+  for the rest of the day; needs the Kaggle stock 1-min CSVs.
+- `specs/round12_lunar_calendar.md`: Amavasya (new-moon tithi) and Ramadan sessions -> direction and realised/implied; needs
+  `pip install hijridate`.
+
 ## 7. Session routine
 1. `git fetch && git checkout claude/strategy-hunt && git pull`; restore data (section 2); build the engine.
 2. Do the cross-session round; add a Round N section to LEADERBOARD.md; update section 4/6 of this file; push; reply with a short summary to the sending session.
