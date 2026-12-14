@@ -1,0 +1,405 @@
+{
+ "spa_is": {
+  "cells": 8,
+  "is_days": 774,
+  "best": "CAL day tdte2",
+  "best_is_t": -4.61,
+  "spa_c_p": 1.0
+ },
+ "cells": {
+  "CAL night tdte2": {
+   "is": {
+    "trades": 323,
+    "per_month_pct": -2.87,
+    "worst_day_pct": -5.27,
+    "worst_week_pct": -6.0,
+    "max_dd_pct": 107.68,
+    "peak_margin": 67450,
+    "t": -7.94
+   },
+   "oos": {
+    "trades": 191,
+    "per_month_pct": -1.75,
+    "worst_day_pct": -4.65,
+    "worst_week_pct": -4.77,
+    "max_dd_pct": 41.4,
+    "peak_margin": 68453,
+    "t": -3.53
+   }
+  },
+  "CAL night tdte3": {
+   "is": {
+    "trades": 322,
+    "per_month_pct": -2.92,
+    "worst_day_pct": -14.57,
+    "worst_week_pct": -15.41,
+    "max_dd_pct": 109.61,
+    "peak_margin": 68087,
+    "t": -5.85
+   },
+   "oos": {
+    "trades": 186,
+    "per_month_pct": -2.9,
+    "worst_day_pct": -3.31,
+    "worst_week_pct": -4.19,
+    "max_dd_pct": 64.54,
+    "peak_margin": 68151,
+    "t": -7.91
+   }
+  },
+  "CAL night tdte4": {
+   "is": {
+    "trades": 240,
+    "per_month_pct": -2.67,
+    "worst_day_pct": -9.33,
+    "worst_week_pct": -10.73,
+    "max_dd_pct": 100.27,
+    "peak_margin": 67299,
+    "t": -5.78
+   },
+   "oos": {
+    "trades": 138,
+    "per_month_pct": -2.31,
+    "worst_day_pct": -5.93,
+    "worst_week_pct": -6.37,
+    "max_dd_pct": 51.24,
+    "peak_margin": 68214,
+    "t": -5.78
+   }
+  },
+  "CAL day tdte2": {
+   "is": {
+    "trades": 323,
+    "per_month_pct": -3.12,
+    "worst_day_pct": -5.77,
+    "worst_week_pct": -6.07,
+    "max_dd_pct": 117.54,
+    "peak_margin": 67492,
+    "t": -4.7
+   },
+   "oos": {
+    "trades": 191,
+    "per_month_pct": -1.65,
+    "worst_day_pct": -4.65,
+    "worst_week_pct": -4.77,
+    "max_dd_pct": 44.86,
+    "peak_margin": 68518,
+    "t": -2.0
+   }
+  },
+  "CAL day tdte3": {
+   "is": {
+    "trades": 322,
+    "per_month_pct": -3.08,
+    "worst_day_pct": -14.57,
+    "worst_week_pct": -15.41,
+    "max_dd_pct": 116.04,
+    "peak_margin": 68087,
+    "t": -4.87
+   },
+   "oos": {
+    "trades": 186,
+    "per_month_pct": -3.7,
+    "worst_day_pct": -3.46,
+    "worst_week_pct": -4.19,
+    "max_dd_pct": 85.52,
+    "peak_margin": 68403,
+    "t": -5.82
+   }
+  },
+  "CAL session tdte1": {
+   "is": {
+    "trades": 162,
+    "per_month_pct": -3.33,
+    "worst_day_pct": -4.56,
+    "worst_week_pct": -4.56,
+    "max_dd_pct": 129.11,
+    "peak_margin": 67492,
+    "t": -7.01
+   },
+   "oos": {
+    "trades": 96,
+    "per_month_pct": -3.05,
+    "worst_day_pct": -3.44,
+    "worst_week_pct": -3.44,
+    "max_dd_pct": 67.47,
+    "peak_margin": 68518,
+    "t": -4.41
+   }
+  },
+  "CAL session tdte2": {
+   "is": {
+    "trades": 163,
+    "per_month_pct": -3.9,
+    "worst_day_pct": -7.0,
+    "worst_week_pct": -7.0,
+    "max_dd_pct": 146.29,
+    "peak_margin": 67702,
+    "t": -8.54
+   },
+   "oos": {
+    "trades": 94,
+    "per_month_pct": -3.51,
+    "worst_day_pct": -3.38,
+    "worst_week_pct": -3.38,
+    "max_dd_pct": 78.63,
+    "peak_margin": 68403,
+    "t": -6.77
+   }
+  },
+  "CAL session tdte3": {
+   "is": {
+    "trades": 161,
+    "per_month_pct": -3.91,
+    "worst_day_pct": -3.72,
+    "worst_week_pct": -4.37,
+    "max_dd_pct": 146.74,
+    "peak_margin": 68311,
+    "t": -10.05
+   },
+   "oos": {
+    "trades": 93,
+    "per_month_pct": -3.68,
+    "worst_day_pct": -3.11,
+    "worst_week_pct": -3.11,
+    "max_dd_pct": 81.56,
+    "peak_margin": 68376,
+    "t": -9.33
+   }
+  }
+ },
+ "per_trade": {
+  "CAL night tdte2": {
+   "all": {
+    "n": 257,
+    "mean": -569,
+    "t": -8.76,
+    "worst": -5995,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "is": {
+    "n": 162,
+    "mean": -661,
+    "t": -8.05,
+    "worst": -5995,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "oos": {
+    "n": 95,
+    "mean": -414,
+    "t": -3.94,
+    "worst": -4517,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   }
+  },
+  "CAL night tdte3": {
+   "all": {
+    "n": 254,
+    "mean": -683,
+    "t": -8.6,
+    "worst": -15414,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "is": {
+    "n": 161,
+    "mean": -679,
+    "t": -5.87,
+    "worst": -15414,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "oos": {
+    "n": 93,
+    "mean": -690,
+    "t": -8.24,
+    "worst": -3466,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   }
+  },
+  "CAL night tdte4": {
+   "all": {
+    "n": 189,
+    "mean": -801,
+    "t": -8.63,
+    "worst": -9830,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "is": {
+    "n": 120,
+    "mean": -835,
+    "t": -6.34,
+    "worst": -9830,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "oos": {
+    "n": 69,
+    "mean": -743,
+    "t": -6.65,
+    "worst": -5383,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   }
+  },
+  "CAL day tdte2": {
+   "all": {
+    "n": 257,
+    "mean": -598,
+    "t": -5.07,
+    "worst": -6066,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "is": {
+    "n": 162,
+    "mean": -723,
+    "t": -4.79,
+    "worst": -6066,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "oos": {
+    "n": 95,
+    "mean": -385,
+    "t": -2.06,
+    "worst": -4517,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   }
+  },
+  "CAL day tdte3": {
+   "all": {
+    "n": 254,
+    "mean": -777,
+    "t": -7.13,
+    "worst": -15414,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "is": {
+    "n": 161,
+    "mean": -717,
+    "t": -4.83,
+    "worst": -15414,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "oos": {
+    "n": 93,
+    "mean": -881,
+    "t": -5.84,
+    "worst": -3466,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   }
+  },
+  "CAL session tdte1": {
+   "all": {
+    "n": 258,
+    "mean": -745,
+    "t": -8.21,
+    "worst": -4559,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "is": {
+    "n": 162,
+    "mean": -770,
+    "t": -7.01,
+    "worst": -4559,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "oos": {
+    "n": 96,
+    "mean": -703,
+    "t": -4.41,
+    "worst": -3435,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   }
+  },
+  "CAL session tdte2": {
+   "all": {
+    "n": 257,
+    "mean": -872,
+    "t": -10.88,
+    "worst": -6995,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "is": {
+    "n": 163,
+    "mean": -897,
+    "t": -8.54,
+    "worst": -6995,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "oos": {
+    "n": 94,
+    "mean": -828,
+    "t": -6.77,
+    "worst": -3376,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   }
+  },
+  "CAL session tdte3": {
+   "all": {
+    "n": 254,
+    "mean": -899,
+    "t": -13.44,
+    "worst": -3719,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "is": {
+    "n": 161,
+    "mean": -911,
+    "t": -10.05,
+    "worst": -3719,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   },
+   "oos": {
+    "n": 93,
+    "mean": -877,
+    "t": -9.33,
+    "worst": -3113,
+    "ctl_n": 0,
+    "ctl_mean": null,
+    "diff": null
+   }
+  }
+ }
+}

@@ -1,7 +1,7 @@
-# Strategy hunt handoff (rounds 1-6 + xaxis_9), updated 2026-12-14
+# Strategy hunt handoff (rounds 1-7 + xaxis_9), updated 2026-12-14
 
 Read this first in a fresh session. Branch: `claude/strategy-hunt` (repo mvignesh10000/stock_data). Full per-spec tables are in
-`results/hunt/LEADERBOARD.md` (Round 1 table, Round 2, Instagram, Round 3, 4, 5, 6 sections); this file is the index and the how-to.
+`results/hunt/LEADERBOARD.md` (Round 1 table, Round 2, Instagram, Round 3, 4, 5, 6, 7 sections); this file is the index and the how-to.
 Also read the repo `CLAUDE.md`. The user wants a **new cloud session after every 2 rounds**, with this file kept up to date before switching.
 
 ## 1. Goal and constraints (repeat in every task)
@@ -54,14 +54,31 @@ Nothing has passed. No Tier 1 spec. Details and exact numbers: LEADERBOARD.md.
 - Half-fly call spread (risk_halffly, w150, leg SL 30, overall SL 1500) is +1.6-1.8 %/mo OOS in hindsight on 98 trades but breaches day limits at larger stops; the walk-forward version (round2_halffly_robust) is +1.08 %/mo with day -3.49 %.
 - Open: (a) extend SENSEX history before 2025-09 (no source yet); (b) UPSTOX_ACCESS_TOKEN for official closes; (c) NSE archive host or newer participant data to extend FII/client tests beyond 2023-04; (d) paper/forward test of the 12:30 trend buy; (e) the intraday intraday selling story is dead (Bhat et al. day/night asymmetry matches our data: intraday buyers are not paid either, after costs).
 
-## 6. Round 6 (run 2026-12-14; results in LEADERBOARD.md "Round 6")
-All 7 specs failed their pre-checks; no option cells were run: round_levels (touch excess -0.2..-2.2 bps, break +0.8..+2.0 vs gate 8 bps t 3), smirk_signal (best IS t 2.26 vs 2.5; rr family same-signed but OOS-only strong), vix_runs (IS up3 -0.06 vs -0.3), nr_expansion (NR range is smaller, break edge only 2015-20), turtle_soup (t_excess -0.2..-0.5), rule_regimes (no post-rule difference |t| >= 2), cross_expiry (pin +4 bps t 0.4; calm -1.6 bps).
-Scripts: `round6_risk_study.py`, `round6_quant.py`, `round6_trader.py`, engine `regime-study` / `cross-study`. Small results `results/hunt/round6_*.json` are committed.
-Restore recipe used (about 15 min, all from Kaggle with `KAGGLE_API_TOKEN=dummy`; `pip install kaggle polars numpy pandas scipy pyarrow` first): lake -> `data/upstox/{index,options/NIFTY,options/SENSEX}` (file names `__`->`/`, `_eq_`->`=`), Dhan 2021-24 -> `data/parquet/NIFTY_DHAN/year=YYYY/data.parquet`, Breeze 2024 (`senthilkumarvaithi/historical-nifty-options-2024-all-expiries`) -> `etl/etl_senthil2024.py <dir> data/parquet/NIFTY_OHLC` then move `NIFTY_OHLC/NIFTY_OHLC/year=2024` up; `etl/etl_upstox.py NIFTY` and `SENSEX`; `research/sim/store.py` + `features.py`; engine `build-cache` for `nifty_5y.bin` and `sensex_upx.bin`; `research/r13/idx.py <dir with debashis CSVs>` for `idx_min/idx_daily.parquet`.
-Next ideas (none promising): re-test the smirk rr arms when 6+ more months exist (needs a fresh pre-check, not a hindsight pick); everything else in rounds 1-6 points to "no edge after costs" for NIFTY intraday/overnight option strategies at Rs 1 lakh.
+## 6. Rounds 6 and 7 (both run 2026-12-14 in one session; full tables in LEADERBOARD.md "Round 6" and "Round 7")
+**Nothing passed. No Tier 1, no Tier 2.** All specs failed their own pre-check, so none reached SPA.
 
-## 6b. Round 7 (specs pushed 2026-12-14, not yet tested)
-`ls research/hunt/specs | grep round7`. Quant: `round7_calendar` (short near weekly / long next weekly ATM straddle, primary night tdte 2) and `round7_vol_managed` (Moreira-Muir rv20 filter on the round-3 trend buy); both run from `research/hunt/round7_quant.py calendar|volman`. Other specialists add their own lines here.
+Round 6 (7 specs):
+- round_levels (`round6_risk_study.py`): touch (bounce) excess vs off-round control -0.17 / -0.93 / -2.24 bps at h15/30/60 (t to -2.33), break +0.79 / +0.92 / +2.04 bps (t <= 1.56); gate 8 bps, t 3. 500-levels report-only, t <= 1.6.
+- smirk_signal (same script): 10 pairs, none passes. Closest z_rr -> r_c2c IS +26.4 bps (t 2.26 < 2.5, OOS +25.2 t 1.5); i_rr -> r_am_pm IS +17.1 (t 2.19), OOS +17.6 (t 1.8); d_rr IS +5.8 / -3.9 bps but OOS +34 / +25 (t 2.1-2.2); sk arms t <= 1.5. 973 usable days.
+- vix_runs (`round6_quant.py precheck`; VIX data from 2022): IS up3 next-day dVIX -0.062 (t -0.46, gate -0.3), down3 +0.009 (gate +0.2); OOS up3 -0.244 (t -1.52), down3 +0.193 (t 2.23).
+- nr_expansion (`round6_trader.py A`): NR7 range ratio 0.95 vs 1.04 (t -2.5), move ratio diff t -1.26; NR4 break +0.093 % in 2015-20 (diff t 2.62) but +0.012 % in 2021-26 (t 0.39).
+- turtle_soup: TS20 h3 / h5, TS10 h3 / h5 excess -0.095 / -0.047 / -0.048 / -0.052 % (t_excess -0.52..-0.21), negative in 2015-20.
+- rule_regimes (`opt_engine regime-study [--settle]`): no post-vs-pre or r2-vs-pre |t| >= 2; largest trend_cont/tdte0 post +9.8 bps (t 1.73); only |t| > 2 is r1_vs_pre e0920/tdte1 +8.9 bps (t 2.32, 39 days), gone in r2.
+- cross_expiry (`opt_engine cross-study`; 59 SENSEX expiry days): pin IS +3.99 bps (t 0.39, gate 10 bps t 2), calm IS -1.61 bps (gate +5). Engine quirk: `nifty_rv` "other" mean is null in all/IS output (not a gate cell, unfixed).
+
+Round 7 (4 specs; no round-7 risk spec existed when it started):
+- us_cue_gap (`round7_trader.py A --spx data/_dl/spx_merged.csv`): Kaggle `andrewmvd/sp-500-stocks` ends **2024-12-20** so FRED SP500 (2016-12-12..2026-12-11, `https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500`, reachable) was merged after 2016-12-12; the merged file covers 2014-12-22..2026-12-11. Beta 0.258 (t 18.3, R^2 0.186). Residual-gap fade IS +1.9 / +3.3 / +6.5 bps at |e| 0.3/0.5/0.8 % (t <= 0.56), 2021-24 negative, OOS -4.8 / -1.9 / -8.1; raw gap fade is no worse. Gate 10 bps, t 2.5. FAIL.
+- calendar (`round7_quant.py calendar`): all 8 cells lose; primary night tdte2 IS -2.87 %/mo (t -7.9), OOS -1.75 %/mo (t -3.5), worst day -4.65 %, margin Rs 68k; best cell day tdte2 OOS -1.65 %/mo; SPA_c p 1.0. FAIL.
+- vol_managed (`batch-sweep configs/hunt/round7_trend_base.jsonl` then `round7_quant.py volman`): base = round-3 pick (IS +1.39 %/mo t 1.27, 99 trades; OOS +2.63 %/mo t 1.69, 49 trades). Managed (rv20 <= 15.77): IS +1.08 %/mo t 1.25 (fails "higher than base in both"), OOS 38 trades +2.81 %/mo t 2.08, day -2.93 %. Inverse control IS +0.31, OOS -0.18. Not a pass; a harmless filter to keep for the paper trade.
+- static_arb (`opt_engine arb-study`; 19 cells): all lose (flies and `vert_*_hi` -45 to -91 %/mo OOS, guts -0.16 %/mo); persistence 0.0-0.36 per next minute (gate 0.5); 2x slippage and min-edge 3 no better; SENSEX OOS <= 0. FAIL. The `settle_value` STT basis stayed unconfirmed but is moot.
+
+Files: all `results/hunt/round6_*.json` and `round7_*.json` are committed; raw daily outputs live in git-ignored `results/hunt/raw/`. Round-6/7 code: `round6_risk_study.py`, `round6_quant.py`, `round6_trader.py`, `round6_cross_configs.py`, `round7_quant.py`, `round7_trader.py`, engine `regime-study`, `cross-study`, `arb-study`. The rules specialist's own index is `HANDOFF_rules.md`.
+
+**Restore recipe (about 15 min, Kaggle CLI with `KAGGLE_API_TOKEN=dummy`; first `pip install kaggle polars numpy pandas scipy pyarrow`; the CLI is not preinstalled):** lake -> `data/upstox/{index,options/NIFTY,options/SENSEX}` (flat names: `__` -> `/`, `_eq_` -> `=`); Dhan 2021-24 -> `data/parquet/NIFTY_DHAN/year=YYYY/data.parquet`; Breeze 2024 (`senthilkumarvaithi/historical-nifty-options-2024-all-expiries`, 2.6 GB unzipped) -> `etl/etl_senthil2024.py <dir> data/parquet/NIFTY_OHLC`, then move `NIFTY_OHLC/NIFTY_OHLC/year=2024` up one level; `etl/etl_upstox.py NIFTY` and `SENSEX`; `research/sim/store.py` and `features.py` (1,232 days); `opt_engine build-cache` for `data/cache/nifty_5y.bin` and `sensex_upx.bin` (the SENSEX cache has 279 days from 2025-09-19); index tables via `research/r13/idx.py <folder with debashis CSVs>` (`debashis74017/nifty-50-minute-data`, files `NIFTY 50_minute.csv`, `INDIA VIX_minute.csv`); S&P 500 merge as above.
+
+**Still blocked:** `nsearchives.nseindia.com` (403); participant OI after 2023-04; UPSTOX_ACCESS_TOKEN (official closes, so every hold-to-settlement result is unverified); no SENSEX before 2025-09, no BANKNIFTY; no bid/ask in the 1-minute data (so any static-arb "pass" would have been provisional); no NSE holiday file.
+
+**Near misses overall (unchanged):** the 12:30 expiry-day trend buy (round 2/3, now with the round-7 vol filter: OOS +2.6-2.8 %/mo, t 1.7-2.1, 49 trades, SENSEX twin negative) is the only candidate; it needs more months or the paper trade. Half-fly call spread and SENSEX put spread as in section 5. Smirk rr arms: re-check with a fresh pre-check after 6+ more months, no hindsight pick.
 
 ## 7. Session routine
 1. `git fetch && git checkout claude/strategy-hunt && git pull`; restore data (section 2); build the engine.
