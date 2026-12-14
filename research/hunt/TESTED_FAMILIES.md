@@ -1,6 +1,6 @@
 # Tested factor families (closed list), as of round 9 + pre-hunt rounds
 
-Written 2026-12-14 for round 10. Before writing a new spec, check its signal against this list. If the signal is a
+Written 2026-12-14 for round 10 (updated after round 10 ran). Before writing a new spec, check its signal against this list. If the signal is a
 re-parameterisation of a family below (new threshold, new time, new instrument for the same signal), it is **not new**.
 Sources: `research/hunt/HANDOFF.md`, `results/hunt/LEADERBOARD.md`, `EXPERIMENT_LOG.md` (pre-hunt rounds 5-14),
 and the user's other channel (ai_trader repo, `claude/strategy-discovery-v2`). "IS"/"OOS" as in HANDOFF section 1.
@@ -77,23 +77,26 @@ A new idea is only worth testing if it plausibly moves **more than ~15 bps a tra
 | Heavyweight stocks lead / divergence | round 8 heavyweight_lead | fail |
 | Sector breadth as trend filter | round 8 sector_dispersion | fail |
 
-## Round 10 specs (pushed 2026-12-14, not yet run): check new ideas against these too
-| Spec | Family | Closest closed idea |
+## Round 10 (run 2026-12-14; all 8 run specs failed their index gate, see HANDOFF 6c) and specs still to run
+| Spec | Family | Result |
 |---|---|---|
-| round10_cpr_width (trader) | Central Pivot Range width = where yesterday closed inside its range | nr_expansion |
-| round10_value_area (trader) | Market Profile 80 % rule, yesterday's value area | gap fade, round_levels |
-| round10_open_volume (trader) | first-hour Nifty 50 stock volume -> rest-of-day move size | sector_dispersion |
-| round10_volume_reversal (risk) | index moves on heavy stock turnover reverse | rsi2_dip, turtle_soup |
-| round10_vix_surprise (risk) | India VIX change not explained by the Nifty move -> direction | vix_runs, smirk_signal |
-| round10_realized_skew (risk) | realised skewness / signed semivariance -> direction | trend family |
-| round10_scout_jump_iv_drift (scout) | IV path in the minutes after a price jump, and after an IV-only shock | vix_runs, time_of_day |
-| round10_scout_realized_shape (scout) | down vs up semivariance, jump share -> next-day realised over implied (size only) | priced_vs_realised, IV/RV5 |
-| round10_scout_path_efficiency (scout) | straightness of the morning path (efficiency ratio, variance ratio) -> afternoon whipsaw | morning trend, dealer_gamma |
-| round10_scout_indicator_zoo (scout) | 80 textbook rules (MACD, Bollinger, Stochastic, CCI, Ichimoku, candlesticks ...) under FDR/SPA | EMA, SuperTrend, RSI2 |
+| round10_cpr_width (trader) | Central Pivot Range width = where yesterday closed inside its range | FAIL, 0/6 |
+| round10_value_area (trader) | Market Profile 80 % rule, yesterday's value area | FAIL (F +2.2 bps IS) |
+| round10_open_volume (trader) | first-hour Nifty 50 stock volume -> rest-of-day move size | FAIL, 0/3 |
+| round10_volume_reversal (risk) | index moves on heavy stock turnover reverse | FAIL, 0/4 |
+| round10_vix_surprise (risk) | India VIX change not explained by the Nifty move -> direction | FAIL, 0/3 |
+| round10_realized_skew (risk) | realised skewness / signed semivariance -> direction | FAIL, 0/4 x_ tests |
+| round10_cricket_mood (quant) | India cricket losses -> next session | FAIL |
+| round10_us_holiday_gap (quant) | sessions after a US holiday (no US cue) -> option pricing | FAIL |
+| round10_cas_auction_drift, cas_expiry_freeze, rebalance_close (rules) | closing auction (from Aug 2026), expiry 15:15 freeze, passive rebalance days | specs pushed; see HANDOFF / LEADERBOARD |
+| round10_scout_jump_iv_drift (scout) | IV path in the minutes after a price jump, and after an IV-only shock | not yet run |
+| round10_scout_realized_shape (scout) | down vs up semivariance, jump share -> next-day realised over implied (size only) | not yet run |
+| round10_scout_path_efficiency (scout) | straightness of the morning path (efficiency ratio, variance ratio) -> afternoon whipsaw | not yet run |
+| round10_scout_indicator_zoo (scout) | 80 textbook rules (MACD, Bollinger, Stochastic, CCI, Ichimoku, candlesticks ...) under FDR/SPA | not yet run |
 
 ## Looked at in round 10 and not specced (with the reason)
-- MSCI / FTSE / Nifty rebalance days: about 4-8 events a year, so about 40-80 since 2015 (too few for t 2.5), and NSE's
-  closing auction session started in August 2026, which changes the last-30-minute mechanics the idea relies on.
+- MSCI / FTSE / Nifty rebalance days: the scout judged about 4-8 events a year too few for t 2.5; the rules specialist
+  specced it anyway as round10_rebalance_close (with the closing-auction specs), so it is covered.
 - FII/DII provisional cash flows: free history found only for 2018-2024 (Mendeley "Institutional and Daily Returns (NSE)",
   CC BY 4.0); published after the close, and positioning in futures (a near relative) already failed in round 5.
 - Google search "fear" index (Da, Engelberg & Gao 2015 FEARS): daily Google Trends history for India has to be stitched
