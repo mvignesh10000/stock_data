@@ -1,0 +1,583 @@
+{
+ "cells": {
+  "B_iv_up event tdte0 w4 h30 sl1000": {
+   "is": {
+    "trades": 23,
+    "mean_rs": -101.4695652173913,
+    "t": -0.9187831349440634,
+    "pct_per_month": -0.061415789473684215,
+    "worst_day_pct": -1.4898,
+    "peak_margin": 146094.0
+   },
+   "oos": {
+    "trades": 13,
+    "mean_rs": -628.2615384615385,
+    "t": -3.1532598561826837,
+    "pct_per_month": -0.355104347826087,
+    "worst_day_pct": -1.7163,
+    "peak_margin": 149965.0
+   }
+  },
+  "B_iv_up twin tdte0 w4 h30 sl1000": {
+   "is": {
+    "trades": 22,
+    "mean_rs": -338.90000000000003,
+    "t": -2.6166080972696215,
+    "pct_per_month": -0.19620526315789474,
+    "worst_day_pct": -1.5185,
+    "peak_margin": 141028.0
+   },
+   "oos": {
+    "trades": 14,
+    "mean_rs": -129.39285714285717,
+    "t": -0.9371173504296483,
+    "pct_per_month": -0.07876086956521738,
+    "worst_day_pct": -1.3825999999999998,
+    "peak_margin": 150811.0
+   }
+  },
+  "B_iv_up event tdte0 w4 h30 sl1500": {
+   "is": {
+    "trades": 23,
+    "mean_rs": -112.64347826086956,
+    "t": -0.8576337844027854,
+    "pct_per_month": -0.06817894736842106,
+    "worst_day_pct": -2.5037,
+    "peak_margin": 146094.0
+   },
+   "oos": {
+    "trades": 13,
+    "mean_rs": -649.9615384615385,
+    "t": -3.131210923853081,
+    "pct_per_month": -0.36736956521739134,
+    "worst_day_pct": -1.7367000000000001,
+    "peak_margin": 149965.0
+   }
+  },
+  "B_iv_up twin tdte0 w4 h30 sl1500": {
+   "is": {
+    "trades": 22,
+    "mean_rs": -306.0227272727273,
+    "t": -2.236461593777908,
+    "pct_per_month": -0.17717105263157895,
+    "worst_day_pct": -1.9439000000000002,
+    "peak_margin": 141028.0
+   },
+   "oos": {
+    "trades": 14,
+    "mean_rs": -58.557142857142885,
+    "t": -0.5735025381723888,
+    "pct_per_month": -0.03564347826086957,
+    "worst_day_pct": -0.8207000000000001,
+    "peak_margin": 150811.0
+   }
+  },
+  "B_iv_up event tdte0 w4 h60 sl1000": {
+   "is": {
+    "trades": 23,
+    "mean_rs": -297.58260869565214,
+    "t": -1.6929471197067887,
+    "pct_per_month": -0.1801157894736842,
+    "worst_day_pct": -1.4898,
+    "peak_margin": 146094.0
+   },
+   "oos": {
+    "trades": 13,
+    "mean_rs": -578.6692307692308,
+    "t": -2.391617172983546,
+    "pct_per_month": -0.32707391304347827,
+    "worst_day_pct": -1.7163,
+    "peak_margin": 149965.0
+   }
+  },
+  "B_iv_up twin tdte0 w4 h60 sl1000": {
+   "is": {
+    "trades": 22,
+    "mean_rs": -239.78181818181818,
+    "t": -1.3058604779407204,
+    "pct_per_month": -0.13882105263157893,
+    "worst_day_pct": -1.5185,
+    "peak_margin": 143662.0
+   },
+   "oos": {
+    "trades": 14,
+    "mean_rs": -98.60714285714285,
+    "t": -0.5701156185767529,
+    "pct_per_month": -0.06002173913043478,
+    "worst_day_pct": -1.3825999999999998,
+    "peak_margin": 150811.0
+   }
+  },
+  "B_iv_up event tdte0 w4 h60 sl1500": {
+   "is": {
+    "trades": 23,
+    "mean_rs": -263.1391304347826,
+    "t": -1.347763511492778,
+    "pct_per_month": -0.15926842105263153,
+    "worst_day_pct": -2.5037,
+    "peak_margin": 146094.0
+   },
+   "oos": {
+    "trades": 13,
+    "mean_rs": -446.86153846153843,
+    "t": -1.8366177909410117,
+    "pct_per_month": -0.25257391304347826,
+    "worst_day_pct": -1.855,
+    "peak_margin": 149965.0
+   }
+  },
+  "B_iv_up twin tdte0 w4 h60 sl1500": {
+   "is": {
+    "trades": 22,
+    "mean_rs": -237.25000000000003,
+    "t": -1.126911971385507,
+    "pct_per_month": -0.13735526315789473,
+    "worst_day_pct": -2.1221,
+    "peak_margin": 143662.0
+   },
+   "oos": {
+    "trades": 14,
+    "mean_rs": -79.05,
+    "t": -0.4862029686094125,
+    "pct_per_month": -0.04811739130434782,
+    "worst_day_pct": -1.1088,
+    "peak_margin": 150811.0
+   }
+  },
+  "B_iv_up event tdte0 w6 h30 sl1000": {
+   "is": {
+    "trades": 23,
+    "mean_rs": -59.69565217391305,
+    "t": -0.4684430285493869,
+    "pct_per_month": -0.03613157894736841,
+    "worst_day_pct": -1.7354,
+    "peak_margin": 152916.0
+   },
+   "oos": {
+    "trades": 13,
+    "mean_rs": -666.4769230769232,
+    "t": -2.884037979394687,
+    "pct_per_month": -0.3767043478260869,
+    "worst_day_pct": -2.0432,
+    "peak_margin": 156950.0
+   }
+  },
+  "B_iv_up twin tdte0 w6 h30 sl1000": {
+   "is": {
+    "trades": 22,
+    "mean_rs": -323.25909090909084,
+    "t": -2.3210631170807643,
+    "pct_per_month": -0.18715,
+    "worst_day_pct": -1.6593,
+    "peak_margin": 147699.0
+   },
+   "oos": {
+    "trades": 14,
+    "mean_rs": -50.66428571428575,
+    "t": -0.31146689049440635,
+    "pct_per_month": -0.03083913043478262,
+    "worst_day_pct": -1.4764000000000002,
+    "peak_margin": 157534.0
+   }
+  },
+  "B_iv_up event tdte0 w6 h30 sl1500": {
+   "is": {
+    "trades": 23,
+    "mean_rs": -21.669565217391302,
+    "t": -0.18389185614823725,
+    "pct_per_month": -0.0131157894736842,
+    "worst_day_pct": -1.8073,
+    "peak_margin": 152916.0
+   },
+   "oos": {
+    "trades": 13,
+    "mean_rs": -747.1538461538462,
+    "t": -2.8909423522327535,
+    "pct_per_month": -0.42230434782608695,
+    "worst_day_pct": -2.0432,
+    "peak_margin": 156950.0
+   }
+  },
+  "B_iv_up twin tdte0 w6 h30 sl1500": {
+   "is": {
+    "trades": 22,
+    "mean_rs": -288.05909090909086,
+    "t": -1.989409820417205,
+    "pct_per_month": -0.16677105263157893,
+    "worst_day_pct": -1.8543,
+    "peak_margin": 147699.0
+   },
+   "oos": {
+    "trades": 14,
+    "mean_rs": -77.07142857142856,
+    "t": -0.42459254033951493,
+    "pct_per_month": -0.04691304347826087,
+    "worst_day_pct": -1.8460999999999999,
+    "peak_margin": 157534.0
+   }
+  },
+  "B_iv_up event tdte0 w6 h60 sl1000": {
+   "is": {
+    "trades": 23,
+    "mean_rs": -308.88695652173914,
+    "t": -1.4987682326789526,
+    "pct_per_month": -0.1869578947368421,
+    "worst_day_pct": -1.8789,
+    "peak_margin": 152916.0
+   },
+   "oos": {
+    "trades": 13,
+    "mean_rs": -658.8,
+    "t": -2.4130799690374363,
+    "pct_per_month": -0.37236521739130435,
+    "worst_day_pct": -2.0432,
+    "peak_margin": 156950.0
+   }
+  },
+  "B_iv_up twin tdte0 w6 h60 sl1000": {
+   "is": {
+    "trades": 22,
+    "mean_rs": -269.59999999999997,
+    "t": -1.3342694928323255,
+    "pct_per_month": -0.15608421052631583,
+    "worst_day_pct": -1.6593,
+    "peak_margin": 150258.0
+   },
+   "oos": {
+    "trades": 14,
+    "mean_rs": 17.049999999999986,
+    "t": 0.08059573270879972,
+    "pct_per_month": 0.01037826086956521,
+    "worst_day_pct": -1.4764000000000002,
+    "peak_margin": 157534.0
+   }
+  },
+  "B_iv_up event tdte0 w6 h60 sl1500": {
+   "is": {
+    "trades": 23,
+    "mean_rs": -206.56086956521742,
+    "t": -0.9942706148938516,
+    "pct_per_month": -0.12502368421052631,
+    "worst_day_pct": -1.8882,
+    "peak_margin": 152916.0
+   },
+   "oos": {
+    "trades": 13,
+    "mean_rs": -573.9923076923076,
+    "t": -1.8958812874388407,
+    "pct_per_month": -0.3244304347826087,
+    "worst_day_pct": -2.0696,
+    "peak_margin": 156950.0
+   }
+  },
+  "B_iv_up twin tdte0 w6 h60 sl1500": {
+   "is": {
+    "trades": 22,
+    "mean_rs": -180.4,
+    "t": -0.7814408844686591,
+    "pct_per_month": -0.1044421052631579,
+    "worst_day_pct": -2.5721,
+    "peak_margin": 150258.0
+   },
+   "oos": {
+    "trades": 14,
+    "mean_rs": -9.357142857142874,
+    "t": -0.041225317153810344,
+    "pct_per_month": -0.0056956521739130435,
+    "worst_day_pct": -1.8460999999999999,
+    "peak_margin": 157534.0
+   }
+  },
+  "B_iv_up event tdte1-4 w4 h30 sl1000": {
+   "is": {
+    "trades": 50,
+    "mean_rs": -441.24,
+    "t": -10.227138971125981,
+    "pct_per_month": -0.5805789473684211,
+    "worst_day_pct": -1.5371,
+    "peak_margin": 85953.0
+   },
+   "oos": {
+    "trades": 40,
+    "mean_rs": -546.8125,
+    "t": -10.847088604790931,
+    "pct_per_month": -0.9509782608695653,
+    "worst_day_pct": -1.5422,
+    "peak_margin": 84204.0
+   }
+  },
+  "B_iv_up twin tdte1-4 w4 h30 sl1000": {
+   "is": {
+    "trades": 49,
+    "mean_rs": -436.53265306122455,
+    "t": -14.66233716235504,
+    "pct_per_month": -0.5628973684210526,
+    "worst_day_pct": -1.2275,
+    "peak_margin": 83237.0
+   },
+   "oos": {
+    "trades": 40,
+    "mean_rs": -440.2825000000001,
+    "t": -12.786257764221434,
+    "pct_per_month": -0.765708695652174,
+    "worst_day_pct": -0.9384,
+    "peak_margin": 85474.0
+   }
+  },
+  "B_iv_up event tdte1-4 w4 h30 sl1500": {
+   "is": {
+    "trades": 50,
+    "mean_rs": -441.24,
+    "t": -10.227138971125981,
+    "pct_per_month": -0.5805789473684211,
+    "worst_day_pct": -1.5371,
+    "peak_margin": 85953.0
+   },
+   "oos": {
+    "trades": 40,
+    "mean_rs": -560.655,
+    "t": -9.710782470975188,
+    "pct_per_month": -0.9750521739130433,
+    "worst_day_pct": -1.9527,
+    "peak_margin": 84204.0
+   }
+  },
+  "B_iv_up twin tdte1-4 w4 h30 sl1500": {
+   "is": {
+    "trades": 49,
+    "mean_rs": -436.53265306122455,
+    "t": -14.66233716235504,
+    "pct_per_month": -0.5628973684210526,
+    "worst_day_pct": -1.2275,
+    "peak_margin": 83237.0
+   },
+   "oos": {
+    "trades": 40,
+    "mean_rs": -440.2825000000001,
+    "t": -12.786257764221434,
+    "pct_per_month": -0.765708695652174,
+    "worst_day_pct": -0.9384,
+    "peak_margin": 85474.0
+   }
+  },
+  "B_iv_up event tdte1-4 w4 h60 sl1000": {
+   "is": {
+    "trades": 50,
+    "mean_rs": -469.01200000000006,
+    "t": -8.672601671347238,
+    "pct_per_month": -0.617121052631579,
+    "worst_day_pct": -1.5050999999999999,
+    "peak_margin": 85953.0
+   },
+   "oos": {
+    "trades": 40,
+    "mean_rs": -547.5725,
+    "t": -9.476204986919798,
+    "pct_per_month": -0.9523,
+    "worst_day_pct": -1.5422,
+    "peak_margin": 84204.0
+   }
+  },
+  "B_iv_up twin tdte1-4 w4 h60 sl1000": {
+   "is": {
+    "trades": 49,
+    "mean_rs": -434.24897959183676,
+    "t": -11.925084563468072,
+    "pct_per_month": -0.5599526315789474,
+    "worst_day_pct": -1.249,
+    "peak_margin": 83468.0
+   },
+   "oos": {
+    "trades": 40,
+    "mean_rs": -488.0825000000001,
+    "t": -10.551997510844036,
+    "pct_per_month": -0.8488391304347828,
+    "worst_day_pct": -1.1673,
+    "peak_margin": 85740.0
+   }
+  },
+  "B_iv_up event tdte1-4 w4 h60 sl1500": {
+   "is": {
+    "trades": 50,
+    "mean_rs": -476.28600000000006,
+    "t": -8.309804259441282,
+    "pct_per_month": -0.6266921052631578,
+    "worst_day_pct": -1.8688,
+    "peak_margin": 85953.0
+   },
+   "oos": {
+    "trades": 40,
+    "mean_rs": -557.2075,
+    "t": -8.539435234881106,
+    "pct_per_month": -0.9690565217391305,
+    "worst_day_pct": -1.9527,
+    "peak_margin": 84204.0
+   }
+  },
+  "B_iv_up twin tdte1-4 w4 h60 sl1500": {
+   "is": {
+    "trades": 49,
+    "mean_rs": -434.24897959183676,
+    "t": -11.925084563468072,
+    "pct_per_month": -0.5599526315789474,
+    "worst_day_pct": -1.249,
+    "peak_margin": 83468.0
+   },
+   "oos": {
+    "trades": 40,
+    "mean_rs": -488.0825000000001,
+    "t": -10.551997510844036,
+    "pct_per_month": -0.8488391304347828,
+    "worst_day_pct": -1.1673,
+    "peak_margin": 85740.0
+   }
+  },
+  "B_iv_up event tdte1-4 w6 h30 sl1000": {
+   "is": {
+    "trades": 50,
+    "mean_rs": -406.236,
+    "t": -7.542259001316579,
+    "pct_per_month": -0.534521052631579,
+    "worst_day_pct": -1.3878,
+    "peak_margin": 93892.0
+   },
+   "oos": {
+    "trades": 40,
+    "mean_rs": -523.165,
+    "t": -8.448115791512251,
+    "pct_per_month": -0.9098521739130434,
+    "worst_day_pct": -1.4889000000000001,
+    "peak_margin": 91636.0
+   }
+  },
+  "B_iv_up twin tdte1-4 w6 h30 sl1000": {
+   "is": {
+    "trades": 49,
+    "mean_rs": -398.06938775510207,
+    "t": -10.299753634065956,
+    "pct_per_month": -0.5133000000000001,
+    "worst_day_pct": -1.3687,
+    "peak_margin": 91111.0
+   },
+   "oos": {
+    "trades": 40,
+    "mean_rs": -407.58000000000004,
+    "t": -8.054254257252689,
+    "pct_per_month": -0.7088347826086957,
+    "worst_day_pct": -1.4128,
+    "peak_margin": 93055.0
+   }
+  },
+  "B_iv_up event tdte1-4 w6 h30 sl1500": {
+   "is": {
+    "trades": 50,
+    "mean_rs": -413.53,
+    "t": -7.2577392082827,
+    "pct_per_month": -0.5441184210526315,
+    "worst_day_pct": -1.7525,
+    "peak_margin": 93892.0
+   },
+   "oos": {
+    "trades": 40,
+    "mean_rs": -565.0775,
+    "t": -7.017409592602142,
+    "pct_per_month": -0.9827434782608695,
+    "worst_day_pct": -2.2935,
+    "peak_margin": 91636.0
+   }
+  },
+  "B_iv_up twin tdte1-4 w6 h30 sl1500": {
+   "is": {
+    "trades": 49,
+    "mean_rs": -398.06938775510207,
+    "t": -10.299753634065956,
+    "pct_per_month": -0.5133000000000001,
+    "worst_day_pct": -1.3687,
+    "peak_margin": 91111.0
+   },
+   "oos": {
+    "trades": 40,
+    "mean_rs": -404.925,
+    "t": -8.21265949481392,
+    "pct_per_month": -0.7042173913043479,
+    "worst_day_pct": -1.3066,
+    "peak_margin": 93055.0
+   }
+  },
+  "B_iv_up event tdte1-4 w6 h60 sl1000": {
+   "is": {
+    "trades": 50,
+    "mean_rs": -447.08200000000005,
+    "t": -6.380546431845698,
+    "pct_per_month": -0.5882657894736842,
+    "worst_day_pct": -1.4830999999999999,
+    "peak_margin": 93892.0
+   },
+   "oos": {
+    "trades": 40,
+    "mean_rs": -499.4,
+    "t": -6.473767529893393,
+    "pct_per_month": -0.8685217391304347,
+    "worst_day_pct": -1.4889000000000001,
+    "peak_margin": 91807.0
+   }
+  },
+  "B_iv_up twin tdte1-4 w6 h60 sl1000": {
+   "is": {
+    "trades": 49,
+    "mean_rs": -410.42857142857144,
+    "t": -7.844808475681713,
+    "pct_per_month": -0.5292368421052631,
+    "worst_day_pct": -1.4547,
+    "peak_margin": 91338.0
+   },
+   "oos": {
+    "trades": 40,
+    "mean_rs": -491.45,
+    "t": -6.3444444947933185,
+    "pct_per_month": -0.854695652173913,
+    "worst_day_pct": -1.7995999999999999,
+    "peak_margin": 93517.0
+   }
+  },
+  "B_iv_up event tdte1-4 w6 h60 sl1500": {
+   "is": {
+    "trades": 50,
+    "mean_rs": -434.50800000000004,
+    "t": -6.044336668830887,
+    "pct_per_month": -0.5717210526315789,
+    "worst_day_pct": -1.9205999999999999,
+    "peak_margin": 93892.0
+   },
+   "oos": {
+    "trades": 40,
+    "mean_rs": -530.0350000000001,
+    "t": -5.840924498316766,
+    "pct_per_month": -0.9218000000000001,
+    "worst_day_pct": -2.2935,
+    "peak_margin": 91807.0
+   }
+  },
+  "B_iv_up twin tdte1-4 w6 h60 sl1500": {
+   "is": {
+    "trades": 49,
+    "mean_rs": -402.96734693877545,
+    "t": -8.111021199288706,
+    "pct_per_month": -0.5196157894736843,
+    "worst_day_pct": -1.3351,
+    "peak_margin": 91338.0
+   },
+   "oos": {
+    "trades": 40,
+    "mean_rs": -491.3275,
+    "t": -6.334364936712777,
+    "pct_per_month": -0.8544826086956523,
+    "worst_day_pct": -1.7995999999999999,
+    "peak_margin": 93517.0
+   }
+  }
+ },
+ "spa_c_p_is": 1.0,
+ "spa_c_p_all": 1.0,
+ "events_up": 126
+}
