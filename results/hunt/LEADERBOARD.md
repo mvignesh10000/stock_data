@@ -187,3 +187,19 @@ Notes:
 - Vipul (2009) said box violations in India did not persist 2 minutes; here, from 1-minute closes, only 10-28 % persist one minute for flies and verticals.
 - The vol-managed result is the only near-pass of the round, and it is a filter on the paper-traded 12:30 trend buy, not a new edge.
 - Reproduce: `opt_engine arb-study` (commands in the spec), `round7_trader.py A --spx data/_dl/spx_merged.csv`, `round7_quant.py calendar`, `batch-sweep` of `configs/hunt/round7_trend_base.jsonl` then `round7_quant.py volman`. Outputs: `results/hunt/round7_*.json`.
+
+# Round 8
+
+Walk-forward: fit 2021-11..2024-12, OOS 2025-01 on. Both specs are risk-specialist gate studies (`round8_risk_study.py`, no trades, no costs); a test passes only with IS spread >= gate bps and |t| >= 2.5, and OOS same sign and at least half the size.
+
+**Nothing in round 8 passes. No Tier 1, no Tier 2. Step 2 (option trade) was not run for either spec because no gate passed.**
+
+| Spec | Result | Verdict |
+|---|---|---|
+| round8_carry_sentiment (risk) | 7 tests on the quintile spread (top minus bottom) of the option-implied carry (1,229 days with a 15:15 reading). IS / OOS spread in bps (t): z_c -> r_gap +2.3 (0.35) / +4.2 (0.41); z_c -> r_c2c -1.4 (-0.13) / -12.5 (-0.90); z_c -> r_next_sess -3.7 (-0.45) / -16.6 (-1.69); d_c -> r_gap -0.6 (-0.08) / +21.6 (1.94); d_c -> r_c2c +2.3 (0.19) / +3.4 (0.24); d_c -> r_next_sess +2.7 (0.30) / -18.2 (-1.91); i_c -> r_pm (gate 8 bps) +1.9 (0.37) / -13.4 (-2.11). Gate 25 bps and t 2.5 in IS: the best IS spread is +2.7 bps. The only OOS spreads that look big (d_c -> r_gap +21.6, i_c -> r_pm -13.4) have an IS spread of the opposite or near-zero sign, so they are not a fit-then-hold result. | FAIL: "carry level is not a signal" |
+| round8_heavyweight_lead (risk) | 4 tests, 15 heavyweights vs the index at 10 checkpoints 10:00..14:30, per-day top-minus-bottom quintile spread (1,087 days). IS / OOS in bps (t): div -> t30 -0.62 (-0.62) / +3.07 (2.23); div -> t_eod -2.93 (-0.71) / +0.32 (0.07); lead15 -> t15 -0.32 (-0.64) / -0.46 (-0.62); lead15 -> t30 +0.14 (0.20) / -0.16 (-0.16). Gate 8 bps and t 2.5 in IS: best IS |spread| is 2.9 bps; the one OOS t of 2.23 has the wrong IS sign and is 3 bps. | FAIL: "heavyweights do not lead Nifty intraday" |
+
+Notes:
+- **Stock data source differs from the spec.** `--fetch` could not run: Upstox's candle host answers Python's default User-Agent with a Cloudflare 403 (error 1010) although the same GET works with curl. I did not work around that block. The spec's own fallback was used instead: Kaggle `shreyashautomation/nifty50-1min-data` (public; all Nifty 50 names, 1-minute, symbol-EQ CSVs) converted to `data/hunt/stocks1m/<SYM>.csv` (ts, close; not committed). That copy **ends 2026-06-19** (last HDFCBANK bar), so the lead OOS is 2025-01..2026-06 (not to 2026-11). 14 of the 15 names have ~444.7k bars; BAJFINANCE has 437.6k (some gaps). Not cross-checked against Upstox.
+- The spec lists seven carry tests (3 + 3 + 1); the multiple-testing step (`round3_snoop.py`) was not needed since none passed.
+- Reproduce: restore as in HANDOFF section 6, convert the Kaggle CSVs as above, then `python3 research/hunt/round8_risk_study.py` (writes `results/hunt/round8_risk_study.json`). The `ts` format is `YYYY-MM-DDTHH:MM:SS+05:30`.
