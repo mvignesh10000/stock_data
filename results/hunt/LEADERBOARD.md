@@ -147,3 +147,25 @@ Notes:
 - Reproduce: `round5_risk_precheck.py`, `opt_engine flow-study` / `pcr-study` (no `--participant`), `round5_tod.py grid`, batch-sweep, `round5_tod.py score`. Outputs: `results/hunt/round5_*.json`.
 
 - Participant data (round 5 addendum): the Kaggle copy ends 2023-04-27, so all FII/client results are 2016-23 only and the 2025-26 pass condition could not be checked; a later NSE-archive pull would be needed to extend it. Raw data stays in `data/` (git-ignored).
+
+# Round 6
+
+Walk-forward: fit 2021-11..2024-12, OOS 2025-01 on (rules specs: their own splits). Limits: Rs 1 lakh, margin <= Rs 1 lakh, day >= -3 %, week >= -5 %. Each spec's own pre-check was run first, as its spec requires; option cells only if it passed.
+
+**Nothing in round 6 passes. No Tier 1, no Tier 2. All 7 specs fail at their pre-check, so no option cell was run and no SPA test was needed.**
+
+| Spec | Pre-check result | Verdict |
+|---|---|---|
+| round6_round_levels (risk) | 6 kind x horizon cells, round minus off-round control (973 days). Touch (bounce) excess is **negative**: h15 -0.17 bps (t -0.31), h30 -0.93 (t -1.26), h60 -2.24 (t -2.33); break (continuation) excess +0.79 / +0.92 / +2.04 bps (t 1.07 / 0.91 / 1.56). Gate needs >= 8 bps with t >= 3 IS. Multiples of 500 are report-only: means -2.7..+1.6 bps, t <= 1.6. | FAIL, Step 2 not run |
+| round6_smirk_signal (risk) | 10 signal/target pairs (rr, sk from 1.5 % OTM IVs, nearest non-0DTE weekly, 973 sessions). None passes. Closest: z_rr -> r_c2c IS spread +26.4 bps (gate 25) but t 2.26 < 2.5 (OOS +25.2 bps, t 1.5); i_rr -> r_am_pm IS +17.1 bps (gate 8) t 2.19, OOS +17.6 bps t 1.8; d_rr arms are IS +5.8 / -3.9 bps (t <= 0.5) with OOS +34 / +25 bps (t 2.1-2.2): sign flips between halves, not an IS signal. All z_sk/d_sk/i_sk arms have t <= 1.5. | FAIL, Step 2 not run. The rr family is the one to re-check once there is more data (3 of 5 rr arms point the same way) |
+| round6_vix_runs (quant) | VIX 1-min starts 2022, so IS is 2022-24 only. Sell arm: next-day VIX change after 3 rises, IS mean **-0.062** pts (t -0.46, n 64); gate <= -0.3, t <= -2. Buy arm: after 3 falls IS +0.009 (t 0.13, n 89); gate >= +0.2, t >= 2. OOS (context): up3 -0.244 (t -1.52), down3 +0.193 (t 2.23). | FAIL both arms, simulations not run |
+| round6_nr_expansion (trader) | Part A, 2015-26 index. Range after NR7 is *smaller* than other days (ratio 0.95 vs 1.04, diff t -2.5 in both halves). Move ratio diff t -1.26 / -1.25 (NR7), -0.7 / +0.13 (NR4); the `sd` gate needs t >= 2 both halves. Break follow-through: NR4 +0.093 % in 2015-20 (diff t 2.62) but +0.012 % in 2021-26 (diff t 0.39); NR7 1.92 / 0.90; IDNR4 0.79 / -0.48. Gate needs t >= 2 in both halves. | FAIL, Part B not run |
+| round6_turtle_soup (trader) | Part A, 4 cells, excess over random-hold drift: TS20 h3 -0.095 % (t_excess -0.52), TS20 h5 -0.047 % (-0.21), TS10 h3 -0.048 % (-0.30), TS10 h5 -0.052 % (-0.24); all negative in 2015-20, 36-46 trades per half. Gate needs t_excess >= 2.5 and > 0 in both halves. Win rate 32-36 %. | FAIL, Part B not run |
+| round6_rule_regimes (rules) | `opt_engine regime-study` (NIFTY, pre / r1 / r2 at 2024-11-20, 2025-09-01; also `--settle`). Gate: post_vs_pre or r2_vs_pre |t| >= 2 for tdte0/tdte1 straddle or trend_cont. Largest: trend_cont/tdte0 post_vs_pre +9.8 bps (t 1.73); r2_vs_pre +10.3 (t 1.61); trend_cont/tdte1 r2_vs_pre +9.1 (t 1.61); straddle cells |t| <= 1.4 (settle view <= 1.0). The only |t| > 2 is r1_vs_pre of e0920/tdte1 (+8.9 bps, t 2.32, 39 days), which is not a gate comparison and disappears in r2 (+0.09, t 0.03). | FAIL, Step 2 not run. The rule changes did not move the edges; pooling 2021-26 hid nothing |
+| round6_cross_expiry (rules) | `opt_engine cross-study` (59 SENSEX expiry days, 2025-09..2026-11; IS 32 / OOS 27). Pin arm: IS sensex_expiry pin_pull +3.99 bps (t 0.39, 17 days), gate >= 10 bps and t >= 2. Calm arm: IS expiry-minus-other short straddle -1.61 bps (t -0.84), gate >= +5 bps and t >= 2. OOS: +1.37 bps (t 0.67) and pin -0.2 bps. | FAIL both arms, Step 2 not run |
+
+Notes:
+- Seven specs, seven pre-check fails; 6 of them are not close. Smirk (rr) is the only family whose point estimates are same-signed and sizeable in both halves, but at 10 pairs tested it does not clear t 2.5 and is not tradeable: the best option gate would need Step 2 and SPA, which the spec forbids until the pre-check passes.
+- The `nifty_rv` "other" cell of `cross-study` returns mean None for all/IS (a NaN in the engine output); it is not a gate cell, so it does not change the verdict. Not fixed (out of scope).
+- Data restore this session: Kaggle CLI needed `pip install kaggle` (not preinstalled); Breeze 2024 ETL output moved from `NIFTY_OHLC/NIFTY_OHLC/year=2024` as the old handoff says; `data/r13/idx_min.parquet` rebuilt from the debashis CSVs. Store 973 usable smirk days of 1,232 (expiry days and missing quotes skipped).
+- Reproduce: `round6_risk_study.py` (smirk + levels), `round6_quant.py precheck`, `round6_trader.py A`, `opt_engine regime-study [--settle]`, `opt_engine cross-study ...` (commands in each spec). Outputs: `results/hunt/round6_*.json`.
