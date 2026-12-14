@@ -1,0 +1,406 @@
+{
+ "break_days": 1223,
+ "plain_orb_all_break_days_bps": {
+  "is": {
+   "n": 771,
+   "mean": 0.248,
+   "t": 0.1
+  },
+  "oos": {
+   "n": 451,
+   "mean": 0.126,
+   "t": 0.05
+  }
+ },
+ "cells": {
+  "ATM r1 all": {
+   "is": {
+    "signals": 205,
+    "confirmed_move_bps": {
+     "n": 205,
+     "mean": 1.625,
+     "t": 0.43
+    },
+    "plain_same_days_bps": {
+     "n": 205,
+     "mean": 8.71,
+     "t": 2.18
+    },
+    "diff_bps": {
+     "n": 205,
+     "mean": -7.086,
+     "t": -6.59
+    },
+    "premium_pts_2R": {
+     "n": 205,
+     "mean": 0.342,
+     "t": 0.12
+    }
+   },
+   "oos": {
+    "signals": 121,
+    "confirmed_move_bps": {
+     "n": 121,
+     "mean": 2.161,
+     "t": 0.55
+    },
+    "plain_same_days_bps": {
+     "n": 121,
+     "mean": 7.301,
+     "t": 1.71
+    },
+    "diff_bps": {
+     "n": 121,
+     "mean": -5.14,
+     "t": -3.82
+    },
+    "premium_pts_2R": {
+     "n": 121,
+     "mean": -2.8,
+     "t": -0.67
+    }
+   }
+  },
+  "ATM r1 tdte0-1": {
+   "is": {
+    "signals": 93,
+    "confirmed_move_bps": {
+     "n": 93,
+     "mean": 1.607,
+     "t": 0.28
+    },
+    "plain_same_days_bps": {
+     "n": 93,
+     "mean": 8.223,
+     "t": 1.4
+    },
+    "diff_bps": {
+     "n": 93,
+     "mean": -6.615,
+     "t": -4.07
+    },
+    "premium_pts_2R": {
+     "n": 93,
+     "mean": 0.8,
+     "t": 0.23
+    }
+   },
+   "oos": {
+    "signals": 51,
+    "confirmed_move_bps": {
+     "n": 51,
+     "mean": 4.364,
+     "t": 0.71
+    },
+    "plain_same_days_bps": {
+     "n": 51,
+     "mean": 6.237,
+     "t": 0.95
+    },
+    "diff_bps": {
+     "n": 51,
+     "mean": -1.873,
+     "t": -1.0
+    },
+    "premium_pts_2R": {
+     "n": 51,
+     "mean": -4.289,
+     "t": -0.81
+    }
+   }
+  },
+  "ATM r2 all": {
+   "is": {
+    "signals": 285,
+    "confirmed_move_bps": {
+     "n": 285,
+     "mean": 5.927,
+     "t": 1.71
+    },
+    "plain_same_days_bps": {
+     "n": 285,
+     "mean": 9.489,
+     "t": 2.65
+    },
+    "diff_bps": {
+     "n": 285,
+     "mean": -3.562,
+     "t": -5.1
+    },
+    "premium_pts_2R": {
+     "n": 285,
+     "mean": 3.359,
+     "t": 1.34
+    }
+   },
+   "oos": {
+    "signals": 165,
+    "confirmed_move_bps": {
+     "n": 165,
+     "mean": 0.207,
+     "t": 0.05
+    },
+    "plain_same_days_bps": {
+     "n": 165,
+     "mean": 2.15,
+     "t": 0.53
+    },
+    "diff_bps": {
+     "n": 165,
+     "mean": -1.943,
+     "t": -2.01
+    },
+    "premium_pts_2R": {
+     "n": 165,
+     "mean": -0.126,
+     "t": -0.04
+    }
+   }
+  },
+  "ATM r2 tdte0-1": {
+   "is": {
+    "signals": 121,
+    "confirmed_move_bps": {
+     "n": 121,
+     "mean": 5.182,
+     "t": 1.0
+    },
+    "plain_same_days_bps": {
+     "n": 121,
+     "mean": 7.638,
+     "t": 1.48
+    },
+    "diff_bps": {
+     "n": 121,
+     "mean": -2.456,
+     "t": -2.41
+    },
+    "premium_pts_2R": {
+     "n": 121,
+     "mean": 2.231,
+     "t": 0.83
+    }
+   },
+   "oos": {
+    "signals": 62,
+    "confirmed_move_bps": {
+     "n": 62,
+     "mean": -2.24,
+     "t": -0.35
+    },
+    "plain_same_days_bps": {
+     "n": 62,
+     "mean": -4.801,
+     "t": -0.72
+    },
+    "diff_bps": {
+     "n": 62,
+     "mean": 2.561,
+     "t": 1.43
+    },
+    "premium_pts_2R": {
+     "n": 62,
+     "mean": 0.171,
+     "t": 0.04
+    }
+   }
+  },
+  "ITM150 r1 all": {
+   "is": {
+    "signals": 213,
+    "confirmed_move_bps": {
+     "n": 213,
+     "mean": 1.748,
+     "t": 0.46
+    },
+    "plain_same_days_bps": {
+     "n": 213,
+     "mean": 12.942,
+     "t": 3.24
+    },
+    "diff_bps": {
+     "n": 213,
+     "mean": -11.194,
+     "t": -10.59
+    },
+    "premium_pts_2R": {
+     "n": 213,
+     "mean": 1.836,
+     "t": 0.43
+    }
+   },
+   "oos": {
+    "signals": 120,
+    "confirmed_move_bps": {
+     "n": 120,
+     "mean": -0.738,
+     "t": -0.19
+    },
+    "plain_same_days_bps": {
+     "n": 120,
+     "mean": 7.226,
+     "t": 1.74
+    },
+    "diff_bps": {
+     "n": 120,
+     "mean": -7.964,
+     "t": -6.66
+    },
+    "premium_pts_2R": {
+     "n": 120,
+     "mean": -4.868,
+     "t": -0.79
+    }
+   }
+  },
+  "ITM150 r1 tdte0-1": {
+   "is": {
+    "signals": 100,
+    "confirmed_move_bps": {
+     "n": 100,
+     "mean": -2.579,
+     "t": -0.44
+    },
+    "plain_same_days_bps": {
+     "n": 100,
+     "mean": 8.333,
+     "t": 1.38
+    },
+    "diff_bps": {
+     "n": 100,
+     "mean": -10.912,
+     "t": -7.17
+    },
+    "premium_pts_2R": {
+     "n": 100,
+     "mean": -2.748,
+     "t": -0.43
+    }
+   },
+   "oos": {
+    "signals": 52,
+    "confirmed_move_bps": {
+     "n": 52,
+     "mean": 0.505,
+     "t": 0.09
+    },
+    "plain_same_days_bps": {
+     "n": 52,
+     "mean": 7.985,
+     "t": 1.37
+    },
+    "diff_bps": {
+     "n": 52,
+     "mean": -7.481,
+     "t": -4.91
+    },
+    "premium_pts_2R": {
+     "n": 52,
+     "mean": 0.096,
+     "t": 0.01
+    }
+   }
+  },
+  "ITM150 r2 all": {
+   "is": {
+    "signals": 257,
+    "confirmed_move_bps": {
+     "n": 257,
+     "mean": 4.063,
+     "t": 1.08
+    },
+    "plain_same_days_bps": {
+     "n": 257,
+     "mean": 11.01,
+     "t": 2.85
+    },
+    "diff_bps": {
+     "n": 257,
+     "mean": -6.947,
+     "t": -10.26
+    },
+    "premium_pts_2R": {
+     "n": 257,
+     "mean": 3.341,
+     "t": 0.8
+    }
+   },
+   "oos": {
+    "signals": 155,
+    "confirmed_move_bps": {
+     "n": 155,
+     "mean": 0.926,
+     "t": 0.23
+    },
+    "plain_same_days_bps": {
+     "n": 155,
+     "mean": 6.518,
+     "t": 1.56
+    },
+    "diff_bps": {
+     "n": 155,
+     "mean": -5.592,
+     "t": -7.4
+    },
+    "premium_pts_2R": {
+     "n": 155,
+     "mean": 3.424,
+     "t": 0.64
+    }
+   }
+  },
+  "ITM150 r2 tdte0-1": {
+   "is": {
+    "signals": 109,
+    "confirmed_move_bps": {
+     "n": 109,
+     "mean": 4.093,
+     "t": 0.69
+    },
+    "plain_same_days_bps": {
+     "n": 109,
+     "mean": 11.857,
+     "t": 2.01
+    },
+    "diff_bps": {
+     "n": 109,
+     "mean": -7.763,
+     "t": -7.53
+    },
+    "premium_pts_2R": {
+     "n": 109,
+     "mean": 2.833,
+     "t": 0.48
+    }
+   },
+   "oos": {
+    "signals": 59,
+    "confirmed_move_bps": {
+     "n": 59,
+     "mean": -5.045,
+     "t": -0.8
+    },
+    "plain_same_days_bps": {
+     "n": 59,
+     "mean": 0.04,
+     "t": 0.01
+    },
+    "diff_bps": {
+     "n": 59,
+     "mean": -5.085,
+     "t": -4.27
+    },
+    "premium_pts_2R": {
+     "n": 59,
+     "mean": -0.893,
+     "t": -0.11
+    }
+   }
+  }
+ },
+ "gate": {
+  "ITM150 r1 all": false,
+  "ITM150 r1 tdte0-1": false,
+  "pass": false
+ }
+}

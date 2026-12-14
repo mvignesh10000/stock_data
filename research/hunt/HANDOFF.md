@@ -1,11 +1,11 @@
-# Strategy hunt handoff (rounds 1-10 + xaxis_9), updated 2026-12-14
+# Strategy hunt handoff (rounds 1-11 + xaxis_9), updated 2026-12-14
 
 Read this first in a fresh session. Branch: `claude/strategy-hunt` (repo mvignesh10000/stock_data). Full per-spec tables are in
-`results/hunt/LEADERBOARD.md` (Round 1 table, Round 2, Instagram, Round 3, 4, 5, 6, 7, 8, 9, 10 sections); this file is the index and the how-to.
+`results/hunt/LEADERBOARD.md` (Round 1 table, Round 2, Instagram, Round 3, 4, 5, 6, 7, 8, 9, 10, 11 sections); this file is the index and the how-to.
 Also read the repo `CLAUDE.md`. The user wants a **new cloud session after every 2 rounds**, with this file kept up to date before switching.
 
 ## 0. Status of the session that wrote rounds 10-11 (2026-12-14)
-Round 10 is complete (15 specs, section 6c). Round 11 specs had not been pushed when this was written; if a Round 11 section is missing from LEADERBOARD.md the round was not run: re-list `research/hunt/specs` for `round11_*` and run them (steps in section 7).
+Rounds 10 (15 specs, section 6c) and 11 (3 specs, section 6d) are complete; all 18 specs failed, no Tier 1 or Tier 2. Both rounds were sent by session_015MtWAgKWLcom1MExDBUPMy. If more specs appear (`git fetch`, re-list `research/hunt/specs`), run them as a new round in a fresh session (steps in section 7).
 
 ## 1. Goal and constraints (repeat in every task)
 - Find a NIFTY (SENSEX as a check) option strategy for a **Rs 1 lakh** account earning **3-5 %/month** honestly, out of sample, with no settings picked in hindsight.
@@ -143,6 +143,14 @@ Scout (`research/hunt/round10_scout.py shape|path|zoo|jump|jump-opt --deb <clean
 - round10_scout_indicator_zoo: 80 textbook rules (MACD, Bollinger, stochastic, Williams, CCI, Keltner, Ichimoku, Aroon, 9 candlestick families, 15-minute and daily): 5 BH-significant (4 positive long 15-minute rules, stochastic long negative), best SPA_c p 0.009, but the best IS mean is 11.4 bps (aroon long, OOS -0.1) against a 15 bps bar. FAIL; the family is closed.
 
 Lessons from round 10: (1) all index gates are data-only and ran in seconds once the restore was done; (2) specs arrive in batches from several specialists (risk, then trader, quant, rules, scout; the last four-spec batch needed a script written from the spec), so `git fetch` and re-list `research/hunt/specs` before declaring a round finished; (2b) an index-level or IV-series pass is not an option pass: the jump arm-B gate passed on an IV reversion that the fly could not collect, and 40 % of its events were strike-switching artifacts; (3) the pattern from round 9 holds: any signal built on morning direction or day shape carries 2-9 bps in-sample and fades OOS (rsj_am, value-area F, own momentum).
+
+## 6d. Round 11 (run 2026-12-14, 3 specs from a YouTube trader, specs commit 7269e44; full table in LEADERBOARD.md "Round 11")
+**Nothing passed; all three failed Part A, so no options stage.** Script `research/hunt/round11_youtube.py levels|orb|hero` (about a minute each, needs `data/sim`), JSONs `results/hunt/round11_youtube_{levels,orb,hero}.json`.
+- round11_youtube_math_levels: option-premium level grid (K = average ATM premium at 09:20, step 0.30K / 0.45K): hit rate real 0.518 vs placebo grid 0.525 IS (OOS 0.518 vs 0.510); gross -0.65 points a trade IS (t -1.06), -0.43 OOS, against 3.4 points friction. No information in the levels.
+- round11_youtube_orb_confirm: ORB with premium-retest confirmation. Plain ORB has no drift (IS +0.25 bps, t 0.10); the confirmed trade is +1.75 bps (t 0.46) IS against +12.9 for the plain break on the same days, OOS -0.74. The filter removes the move.
+- round11_youtube_hero_zero: expiry-day 14:00 premium-breakout lottery. All six cells (e1/e2/e3, with and without the 50 % stop) negative IS and OOS: e1 no stop -5.5 points IS (t -1.91), -9.3 OOS (t -2.30); e1 with the stop -2.3 / -5.6. The 14:00 straddle overprices the remaining move every year.
+- Assumptions where the specs were silent (K formula, placebo offset s/4, 09:30 side rule, 4-point buffer, next-bar-open entry, 22-point minimum stop, literal ORB reference, exits at target - 4 or 15:10) are listed in the LEADERBOARD notes; the VIX-sigma step cell, SENSEX twin and 2x slippage were not run because the first gates failed.
+- Lesson: retail-video setups reduce to families already rejected (ORB, levels, expiry-day long options); the first gate is cheap, so run it before building any option simulator.
 
 ## 7. Session routine
 1. `git fetch && git checkout claude/strategy-hunt && git pull`; restore data (section 2); build the engine.
