@@ -1,0 +1,170 @@
+{
+ "days": 2911,
+ "is": {
+  "days": 2453,
+  "nocue_days": 71,
+  "us_shut_today_days": 52,
+  "nocue_minus_other q": {
+   "diff": -0.04785,
+   "t": -1.6,
+   "n": [
+    71,
+    2382
+   ]
+  },
+  "nocue_minus_other agap": {
+   "diff": -3.46955,
+   "t": -0.78,
+   "n": [
+    71,
+    2382
+   ]
+  },
+  "nocue_minus_other lrv": {
+   "diff": -0.03473,
+   "t": -0.79,
+   "n": [
+    71,
+    2382
+   ]
+  },
+  "us_shut_today_minus_other q": {
+   "diff": -0.1128,
+   "t": -3.2,
+   "n": [
+    52,
+    2330
+   ]
+  },
+  "q_on_nocue_nw": {
+   "beta": -0.03464,
+   "t_nw": -1.17
+  }
+ },
+ "is_2015_2020": {
+  "days": 1469,
+  "nocue_days": 52,
+  "us_shut_today_days": 39,
+  "nocue_minus_other q": {
+   "diff": -0.07393,
+   "t": -2.05,
+   "n": [
+    52,
+    1417
+   ]
+  },
+  "nocue_minus_other agap": {
+   "diff": -10.77809,
+   "t": -2.47,
+   "n": [
+    52,
+    1417
+   ]
+  },
+  "nocue_minus_other lrv": {
+   "diff": -0.0901,
+   "t": -1.7,
+   "n": [
+    52,
+    1417
+   ]
+  },
+  "us_shut_today_minus_other q": {
+   "diff": -0.09952,
+   "t": -2.66,
+   "n": [
+    39,
+    1378
+   ]
+  },
+  "q_on_nocue_nw": {
+   "beta": -0.06325,
+   "t_nw": -1.78
+  }
+ },
+ "is_2021_2024": {
+  "days": 984,
+  "nocue_days": 19,
+  "us_shut_today_days": 13,
+  "nocue_minus_other q": {
+   "diff": 0.02578,
+   "t": 0.52,
+   "n": [
+    19,
+    965
+   ]
+  },
+  "nocue_minus_other agap": {
+   "diff": 14.25521,
+   "t": 1.25,
+   "n": [
+    19,
+    965
+   ]
+  },
+  "nocue_minus_other lrv": {
+   "diff": 0.09076,
+   "t": 1.18,
+   "n": [
+    19,
+    965
+   ]
+  },
+  "us_shut_today_minus_other q": {
+   "diff": -0.15029,
+   "t": -1.72,
+   "n": [
+    13,
+    952
+   ]
+  },
+  "q_on_nocue_nw": {
+   "beta": 0.04694,
+   "t_nw": 1.02
+  }
+ },
+ "oos": {
+  "days": 458,
+  "nocue_days": 5,
+  "us_shut_today_days": 2,
+  "nocue_minus_other q": {
+   "diff": -0.08763,
+   "t": -0.76,
+   "n": [
+    5,
+    453
+   ]
+  },
+  "nocue_minus_other agap": {
+   "diff": -17.18385,
+   "t": -1.65,
+   "n": [
+    5,
+    453
+   ]
+  },
+  "nocue_minus_other lrv": {
+   "diff": -0.08191,
+   "t": -0.27,
+   "n": [
+    5,
+    453
+   ]
+  },
+  "us_shut_today_minus_other q": {
+   "diff": null,
+   "t": null,
+   "n": [
+    2,
+    451
+   ]
+  },
+  "q_on_nocue_nw": {
+   "beta": -0.08949,
+   "t_nw": -0.82
+  }
+ },
+ "gate": {
+  "pass": false
+ }
+}
