@@ -14,7 +14,17 @@ worst day >= -3%, no week < -5%, neighbours positive, SPA p <= 0.10. Research on
 | 5 | round5_option_flow, round5_positioning_daily | strategy_api/src/flow.rs (`kind: flow`), `flow-study`, `pcr-study` | failed: OI flow moves the index 0.3-0.5 bps; PCR best bucket 8 bps vs 25 bps gate |
 | 6 | round6_rule_regimes, round6_cross_expiry | `regime-study`, `cross-study`, research/hunt/round6_cross_configs.py | failed pre-checks: largest post-rule change +9.8 bps (t 1.73); SENSEX pin on NIFTY +4 bps (t 0.4) |
 | 7 | round7_static_arb | `arb-study` | failed: all 19 cells lose; mispricings persist one minute only 0-36 % of the time (gate 50 %) |
-| 8 | round8_europe_open, round8_expiry_cycle | `europe-study`, round8_europe_configs.py, round8_expiry_cycle.py | not run yet |
+| 8 | round8_europe_open, round8_expiry_cycle | `europe-study`, round8_europe_configs.py, round8_expiry_cycle.py | failed: vol shift t 1.87; monthly T+1 +13.1 bps (t 1.36) |
+| 10 | round10_cas_auction_drift, round10_cas_expiry_freeze, round10_rebalance_close | `cas-study`, `rebal-study` | not run yet |
+
+Round 10: NSE and BSE moved F&O stocks to a closing auction on 3 Aug 2026 (continuous trading stops 15:15, auction
+close about 15:28-15:30, F&O trades to 15:40, settlement on the auction price). cas_auction_drift asks whether the
+auction leans up and a 15:14 call spread sold at 15:29 collects it; cas_expiry_freeze asks whether the expiry-day
+premium for the blind 15:15-15:29 window is too rich or too cheap (iron fly sold or bought at 15:16). Both read the
+index from option prices (median K + C - P), so no official close is needed. rebalance_close asks whether the last
+hour is wider on MSCI / FTSE / Sensex / Nifty rebalance days than on ordinary month-ends, and whether a 14:30 straddle
+pays. **Side finding:** `strategy_api::settle` (15:00-15:30 VWAP of the printed index) is wrong for expiries from
+3 Aug 2026, because the printed index freezes at 15:15; hold-to-settlement results on those days are off.
 
 Round 8: europe_open tests whether the European cash open (12:30 IST in European summer, 13:30 in winter) moves the
 NIFTY afternoon, using daylight saving as a natural experiment, and if so moves the round-3 trend buy's entry with it.
