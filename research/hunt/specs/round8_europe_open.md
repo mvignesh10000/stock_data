@@ -43,11 +43,12 @@ not a European effect. If gate 1 passes and gate 2 fails, log it and stop.
 ```
 python3 research/hunt/round8_europe_configs.py results/hunt/round8_europe_dates.json
 opt_engine batch-sweep --cache data/cache/nifty_5y.bin --batch-file configs/hunt/round8_europe_open_nifty.jsonl --out results/hunt/raw/round8_europe.json --with-daily
-python3 research/hunt/round3_snoop.py results/hunt/raw/round8_europe.json results/hunt/raw/round3_trend_delta_nifty.json --match 'R8E|R3D' --out results/hunt/round8_europe_spa.json
+python3 research/hunt/round3_snoop.py results/hunt/raw/round8_europe.json results/hunt/raw/round3_trend_delta_nifty.json --match 'R8E|R3D nifty' --out results/hunt/round8_europe_spa.json
 ```
 The generator copies all 64 round-3 trend-delta configs and changes only the entry (12:30 on summer dates, 13:30 on
 winter dates), so each `R8E` config has an `R3D` twin. Summer days are identical in both, so the test is really about
-winter days. Report the paired difference per config (winter days only) and the share of the 64 pairs where R8E wins.
+winter days. If the round-3 raw file is gone, rerun its batch-sweep first (command in round3_trend_delta.md).
+Report the paired difference per config (winter days only) and the share of the 64 pairs where R8E wins.
 Walk-forward as round 3: IS pick on 2021-11..2024-12, OOS from 2025-01.
 
 ## Pass bar (unchanged)

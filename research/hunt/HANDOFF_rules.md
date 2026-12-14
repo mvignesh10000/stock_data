@@ -1,4 +1,4 @@
-# Rules specialist: handoff (rounds 1-7)
+# Rules specialist: handoff (rounds 1-8)
 
 For a fresh session picking up the exchange-rules line of the strategy hunt. Results and verdicts for every round
 live in results/hunt/LEADERBOARD.md; this file lists what the rules specialist built and where it stands.
@@ -13,7 +13,12 @@ worst day >= -3%, no week < -5%, neighbours positive, SPA p <= 0.10. Research on
 | 4 | round4_synthetic_lead, round4_calendar_flows | strategy_api/src/lead.rs (`kind: lead`), `lead-study`, `calendar-study` | failed: options lead the index by about 1-2 bps, too small to buy |
 | 5 | round5_option_flow, round5_positioning_daily | strategy_api/src/flow.rs (`kind: flow`), `flow-study`, `pcr-study` | failed: OI flow moves the index 0.3-0.5 bps; PCR best bucket 8 bps vs 25 bps gate |
 | 6 | round6_rule_regimes, round6_cross_expiry | `regime-study`, `cross-study`, research/hunt/round6_cross_configs.py | failed pre-checks: largest post-rule change +9.8 bps (t 1.73); SENSEX pin on NIFTY +4 bps (t 0.4) |
-| 7 | round7_static_arb | `arb-study` | not run yet |
+| 7 | round7_static_arb | `arb-study` | failed: all 19 cells lose; mispricings persist one minute only 0-36 % of the time (gate 50 %) |
+| 8 | round8_europe_open, round8_expiry_cycle | `europe-study`, round8_europe_configs.py, round8_expiry_cycle.py | not run yet |
+
+Round 8: europe_open tests whether the European cash open (12:30 IST in European summer, 13:30 in winter) moves the
+NIFTY afternoon, using daylight saving as a natural experiment, and if so moves the round-3 trend buy's entry with it.
+expiry_cycle tests Vipul (2005)'s dip the day before an expiry and bounce the day after, monthly and weekly.
 
 Round 7: buy structures whose price is below their no-arbitrage floor (long guts below width, flies at a credit,
 vertical spreads outside 0..width), fill at the next minute, costs and STT on exercise both ways. Fixed in round 7:
