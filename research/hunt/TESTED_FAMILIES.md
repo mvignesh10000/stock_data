@@ -114,3 +114,22 @@ A new idea is only worth testing if it plausibly moves **more than ~15 bps a tra
 - 5-minute ORB variants (instant opposite-option confirm, gap-aligned break, narrow first range, 12:30 exit): best IS +4.5 bps (narrow range, t 1.4, +4.8 OOS), friction needs +15. Only the narrow-range sign is consistent; not an edge today.
 - Premium and index "level grids" (side by spot, expected-move step 0.25 x straddle, hold to close, morning only): real hit rate equals the shifted placebo in every variant.
 - Expiry-day 14:00 / 14:30 premium-breakout lottery (realised-vs-implied filter, later start, trail exit): negative IS and OOS in every variant.
+
+## Added in round 12 part 2 and round 13 (all fail; see LEADERBOARD "Round 12 part 2" and "Round 13")
+| Family | Where tested | Verdict |
+|---|---|---|
+| Expiry-day 15:16 condor held to official settlement (CAS) | round12_cas_condor_confirm | NIFTY post_x1w t 1.91 (n 14), edge only in frozen-index sessions; near miss, not a pass |
+| Closing-auction price push reverses over 1-3 sessions | round12_auction_impact_reversal | fail (beta ~0) |
+| Straddle premium crossing its own average line (sell or buy) | round12_straddle_vwap | fail (no excess over matched-minute control that survives OOS or friction) |
+| One heavyweight's residual gap as a vol signal | round12_heavyweight_gap | index gate pass (q +0.13 IS), long straddle loses (OOS -1.1 to -1.4 %/mo) |
+| Lunar calendar (Amavasya, Ramadan) | round12_lunar_calendar | fail, signs flip OOS |
+| Far-OTM volume share (retail lottery demand) -> sell wings | round12_lottery_wings | fail |
+| Tail richness vs flat smile -> condor vs fly | round12_tail_ratio | gate pass 1/12, Part B fail (margin > Rs 1 lakh, OOS negative) |
+| Vol of vol net of VIX level | round12_vol_of_vol | gate 1 IS +0.093 but OOS sign flips; gate 2 fail |
+| Re-centred long straddle on US-VIX spill days | round12_recentred_straddle | fail, all cells negative; spill family closed |
+| Realised pairwise correlation of the 50 constituents -> index realised/implied | round13_realised_correlation | fail (controls remove it) |
+| Equal-weight vs cap-weight spread (narrow leadership) | round13_narrow_leadership | fail |
+| Wikipedia attention (NIFTY_50, BSE_SENSEX page views) -> realised/implied | round13_wiki_attention | **index gate passes (q +0.088 IS, NW t 3.85, OOS +0.042), long straddle loses**; not an option edge |
+| Monthly vs weekly expiry day for a seller | round13_monthly_expiry | fail, signs flip |
+
+Pattern after rounds 8, 12 and 13: three different signals (US VIX, heavyweight gap, Wikipedia attention) all lift next-session realised/implied by 0.04-0.13, and none turns a long straddle positive. A volatility-timing signal now has to beat the straddle's own bleed (about -4 to -8 %/mo unconditional), not just move q.

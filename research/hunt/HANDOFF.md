@@ -1,11 +1,11 @@
-# Strategy hunt handoff (rounds 1-12 + xaxis_9), updated 2026-12-14
+# Strategy hunt handoff (rounds 1-13 + xaxis_9), updated 2026-12-14
 
 Read this first in a fresh session. Branch: `claude/strategy-hunt` (repo mvignesh10000/stock_data). Full per-spec tables are in
-`results/hunt/LEADERBOARD.md` (Round 1 table, Round 2, Instagram, Round 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 sections); this file is the index and the how-to.
+`results/hunt/LEADERBOARD.md` (Round 1 table, Round 2, Instagram, Round 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 12 part 2, 13 sections); this file is the index and the how-to.
 Also read the repo `CLAUDE.md`. The user wants a **new cloud session after every 2 rounds**, with this file kept up to date before switching.
 
-## 0. Status (session of 2026-12-14 that ran round 12)
-Round 12 (improved YouTube setups, section 6e) is complete: 12 variant cells, all failed, no Tier 1 or Tier 2. Round 13 had **not** arrived: no `round12_*` specialist spec and no `round13_*` spec existed on any remote branch when checked twice (`git fetch`; `git ls-tree -r origin/<branch>`). Rounds 10-11 (18 specs, 6c and 6d) also all failed. If new specs appear, run them as a new round in a fresh session (section 7); the user asked for rounds 12-13 to be written into this file in full once round 13 is done, so add 6f for round 13 and the specialists' round 12 specs there.
+## 0. Status (session of 2026-12-14 that ran rounds 12 and 13)
+Rounds 12 (youtube improvements + nine specialist specs, sections 6e-6f) and 13 (four session-designed specs, section 6g) are complete; **all 25 specs/variant groups failed, no Tier 1 or Tier 2**. Sent by session_015MtWAgKWLcom1MExDBUPMy; reply sent there. The user wants a fresh cloud session after every 2 rounds: start a new one for round 14. No `round14_*` spec existed when this was written; if none appears, design from `TESTED_FAMILIES.md` (the end of that file lists rounds 12-13).
 
 ## 1. Goal and constraints (repeat in every task)
 - Find a NIFTY (SENSEX as a check) option strategy for a **Rs 1 lakh** account earning **3-5 %/month** honestly, out of sample, with no settings picked in hindsight.
@@ -167,6 +167,19 @@ New families, checked against TESTED_FAMILIES.md; code `research/hunt/round12_qu
   for the rest of the day; needs the Kaggle stock 1-min CSVs.
 - `specs/round12_lunar_calendar.md`: Amavasya (new-moon tithi) and Ramadan sessions -> direction and realised/implied; needs
   `pip install hijridate`.
+
+## 6f. Round 12 part 2 (nine specialist specs; full table in LEADERBOARD.md "Round 12 part 2")
+Scripts: rules `opt_engine cas-study` (commands in `specs/round12_cas_condor_confirm.md`; official closes via Upstox v3 daily candles with curl into `data/official_{nifty,sensex}.csv`, not NSE-verified because nseindia.com is blocked), quant `round12_quant.py vwap|hwgap|lunar|opt`, trader `round12_trader.py lottery|tail|grid|score`, risk `round12_risk_study.py [--vix-csv] [--recent]` (needs `data/sim/features.parquet` from `research/sim/features.py`). Extra data restored: Kaggle `shreyashautomation/nifty50-1min-data` into `data/stocks`, `python3 research/hunt/round8_quant.py fetch-vix`, `pip install hijridate`; `--deb data/idxsrc` (the two debashis CSVs).
+- cas_condor_confirm: NIFTY `post_x1w` +Rs 756 a trade, t 1.91, n 14 (bar t >= 2.0); `post_fz` +982 (t 2.02, n 10), `post_lv` -106; SENSEX `post` +8 (t 0.02); proxy error -1.46 bps. **Closest to a pass of all rounds-10-13 cells but fails the pre-registered bar; sample too small.**
+- auction_impact_reversal: no reversal (NIFTY h1 beta -0.07, h3 -1.13, NW t < 1). straddle_vwap: no excess over control after OOS/friction. lunar: 0/12. lottery_wings: 0/3. vol_of_vol: gate 1 IS +0.093 but OOS sign flips. recentred_straddle: all 12 cells negative (hold -2.3 %/mo IS). tail_ratio: one of 12 Part A tests passes (`h_tdte0_rich_wings`), Part B fails (OOS negative, margin Rs 1.4 lakh).
+- heavyweight_gap: index gate passes (ev25 q +0.128 IS, OOS +0.041), long straddle on event days loses OOS (-1.1 to -1.4 %/mo).
+
+## 6g. Round 13 (session-designed; LEADERBOARD.md "Round 13"; specs `round13_*.md`, script `research/hunt/round13_ideas.py`)
+`corr|narrow --stocks data/stocks --deb data/idxsrc`, `wiki --deb data/idxsrc` (Wikimedia pageviews API works from the container with a plain user agent and pauses between calls; cached in `data/hunt/wiki_*.json`), `monthly --deb data/idxsrc`, `opt wiki_attention` (needs `results/hunt/raw/round8_spill.json` from `opt_engine batch-sweep` of `configs/hunt/round8_spill_nifty.jsonl`).
+- realised_correlation: q tercile +0.179 IS but NW t 2.12 and gone in the second half: FAIL. narrow_leadership: NW t -0.77: FAIL. monthly_expiry: signs flip: FAIL.
+- **wiki_attention: index gate passes** (q top-minus-bottom +0.088 IS, t 5.9, NW 3.85, both halves, OOS +0.042 / NW 2.26) but the long straddle on top-tercile days loses (IS -0.4 to -1.8 %/mo, OOS -0.3 to -3.6, SPA p 1.0). FAIL.
+- Lesson: US VIX, heavyweight gap and Wikipedia attention each tilt realised/implied up by 0.04-0.13 and none pays a long straddle (its unconditional bleed is -4 to -8 %/mo). The seller side of a q signal needs a signal that lowers q on more than a small share of days; none found.
+- Pending near-miss ideas for a later session: the 15:16 expiry condor (collect the next 10+ expiries; paper trade), narrow-opening-range ORB (round 12 o3, +4.5 bps both halves).
 
 ## 7. Session routine
 1. `git fetch && git checkout claude/strategy-hunt && git pull`; restore data (section 2); build the engine.

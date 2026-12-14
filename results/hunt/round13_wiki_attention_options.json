@@ -1,0 +1,171 @@
+{
+ "spa_is": {
+  "cells": 6,
+  "is_days": 774,
+  "best": "R8S straddle sl1000 top-tercile tdte0",
+  "best_is_t": -0.84,
+  "spa_c_p": 1.0
+ },
+ "cells": {
+  "R8S straddle sl1000 top-tercile all": {
+   "is": {
+    "trades": 254,
+    "per_month_pct": -1.83,
+    "worst_day_pct": -1.84,
+    "worst_week_pct": -6.4,
+    "max_dd_pct": 82.67,
+    "peak_margin": 0,
+    "t": -1.55
+   },
+   "oos": {
+    "trades": 130,
+    "per_month_pct": -3.6,
+    "worst_day_pct": -2.04,
+    "worst_week_pct": -6.63,
+    "max_dd_pct": 79.62,
+    "peak_margin": 0,
+    "t": -3.68
+   }
+  },
+  "R8S straddle sl1000 top-tercile tdte0": {
+   "is": {
+    "trades": 51,
+    "per_month_pct": -0.38,
+    "worst_day_pct": -1.58,
+    "worst_week_pct": -1.58,
+    "max_dd_pct": 21.48,
+    "peak_margin": 0,
+    "t": -0.84
+   },
+   "oos": {
+    "trades": 23,
+    "per_month_pct": -1.05,
+    "worst_day_pct": -1.96,
+    "worst_week_pct": -2.48,
+    "max_dd_pct": 23.25,
+    "peak_margin": 0,
+    "t": -4.45
+   }
+  },
+  "R8S straddle sl1000 top-tercile tdte1-4": {
+   "is": {
+    "trades": 203,
+    "per_month_pct": -1.45,
+    "worst_day_pct": -1.84,
+    "worst_week_pct": -5.68,
+    "max_dd_pct": 73.31,
+    "peak_margin": 0,
+    "t": -1.33
+   },
+   "oos": {
+    "trades": 107,
+    "per_month_pct": -2.55,
+    "worst_day_pct": -2.04,
+    "worst_week_pct": -5.28,
+    "max_dd_pct": 56.37,
+    "peak_margin": 0,
+    "t": -2.69
+   }
+  },
+  "R8S straddle sl1000 unconditional": {
+   "is": {
+    "trades": 769,
+    "per_month_pct": -3.66,
+    "worst_day_pct": -2.14,
+    "worst_week_pct": -7.57,
+    "max_dd_pct": 170.91,
+    "peak_margin": 0,
+    "t": -1.71
+   },
+   "oos": {
+    "trades": 456,
+    "per_month_pct": -8.32,
+    "worst_day_pct": -2.04,
+    "worst_week_pct": -7.09,
+    "max_dd_pct": 221.71,
+    "peak_margin": 0,
+    "t": -3.59
+   }
+  },
+  "R8S straddle sl1500 top-tercile all": {
+   "is": {
+    "trades": 254,
+    "per_month_pct": -1.62,
+    "worst_day_pct": -3.17,
+    "worst_week_pct": -9.34,
+    "max_dd_pct": 79.86,
+    "peak_margin": 0,
+    "t": -1.17
+   },
+   "oos": {
+    "trades": 130,
+    "per_month_pct": -3.6,
+    "worst_day_pct": -2.15,
+    "worst_week_pct": -9.41,
+    "max_dd_pct": 92.31,
+    "peak_margin": 0,
+    "t": -2.83
+   }
+  },
+  "R8S straddle sl1500 top-tercile tdte0": {
+   "is": {
+    "trades": 51,
+    "per_month_pct": -0.53,
+    "worst_day_pct": -3.17,
+    "worst_week_pct": -3.17,
+    "max_dd_pct": 25.63,
+    "peak_margin": 0,
+    "t": -1.03
+   },
+   "oos": {
+    "trades": 23,
+    "per_month_pct": -0.31,
+    "worst_day_pct": -2.15,
+    "worst_week_pct": -2.15,
+    "max_dd_pct": 19.43,
+    "peak_margin": 0,
+    "t": -0.42
+   }
+  },
+  "R8S straddle sl1500 top-tercile tdte1-4": {
+   "is": {
+    "trades": 203,
+    "per_month_pct": -1.09,
+    "worst_day_pct": -2.02,
+    "worst_week_pct": -7.33,
+    "max_dd_pct": 73.04,
+    "peak_margin": 0,
+    "t": -0.84
+   },
+   "oos": {
+    "trades": 107,
+    "per_month_pct": -3.29,
+    "worst_day_pct": -2.04,
+    "worst_week_pct": -7.25,
+    "max_dd_pct": 72.88,
+    "peak_margin": 0,
+    "t": -3.16
+   }
+  },
+  "R8S straddle sl1500 unconditional": {
+   "is": {
+    "trades": 769,
+    "per_month_pct": -4.1,
+    "worst_day_pct": -3.17,
+    "worst_week_pct": -11.56,
+    "max_dd_pct": 176.67,
+    "peak_margin": 0,
+    "t": -1.71
+   },
+   "oos": {
+    "trades": 456,
+    "per_month_pct": -6.84,
+    "worst_day_pct": -2.39,
+    "worst_week_pct": -9.41,
+    "max_dd_pct": 191.81,
+    "peak_margin": 0,
+    "t": -2.26
+   }
+  }
+ }
+}

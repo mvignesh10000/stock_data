@@ -1,0 +1,94 @@
+{
+ "days": 259,
+ "periods": {
+  "is": {
+   "days": 162,
+   "monthly_days": 38,
+   "q": {
+    "diff": -0.00691,
+    "t": -0.14,
+    "n": [
+     38,
+     124
+    ]
+   },
+   "sell_straddle_bps": {
+    "diff": -11.80757,
+    "t": -1.5,
+    "n": [
+     38,
+     124
+    ]
+   },
+   "monthly_sell_bps_mean": -7.92
+  },
+  "is_first_half": {
+   "days": 85,
+   "monthly_days": 20,
+   "q": {
+    "diff": -0.05829,
+    "t": -1.05,
+    "n": [
+     20,
+     65
+    ]
+   },
+   "sell_straddle_bps": {
+    "diff": -9.19183,
+    "t": -0.86,
+    "n": [
+     20,
+     65
+    ]
+   },
+   "monthly_sell_bps_mean": -4.86
+  },
+  "is_second_half": {
+   "days": 77,
+   "monthly_days": 18,
+   "q": {
+    "diff": 0.05066,
+    "t": 0.65,
+    "n": [
+     18,
+     59
+    ]
+   },
+   "sell_straddle_bps": {
+    "diff": -14.71809,
+    "t": -1.25,
+    "n": [
+     18,
+     59
+    ]
+   },
+   "monthly_sell_bps_mean": -11.31
+  },
+  "oos": {
+   "days": 97,
+   "monthly_days": 22,
+   "q": {
+    "diff": 0.00929,
+    "t": 0.15,
+    "n": [
+     22,
+     75
+    ]
+   },
+   "sell_straddle_bps": {
+    "diff": 15.40322,
+    "t": 2.1,
+    "n": [
+     22,
+     75
+    ]
+   },
+   "monthly_sell_bps_mean": 15.22
+  }
+ },
+ "gate": {
+  "q": false,
+  "straddle": false,
+  "pass": false
+ }
+}
