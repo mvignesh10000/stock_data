@@ -133,3 +133,16 @@ A new idea is only worth testing if it plausibly moves **more than ~15 bps a tra
 | Monthly vs weekly expiry day for a seller | round13_monthly_expiry | fail, signs flip |
 
 Pattern after rounds 8, 12 and 13: three different signals (US VIX, heavyweight gap, Wikipedia attention) all lift next-session realised/implied by 0.04-0.13, and none turns a long straddle positive. A volatility-timing signal now has to beat the straddle's own bleed (about -4 to -8 %/mo unconditional), not just move q.
+
+## Added in rounds 14 and 15 (all fail; see LEADERBOARD "Round 14" and "Round 15")
+| Family | Where tested | Verdict |
+|---|---|---|
+| Sell defined-risk premium only when US-VIX spill, heavyweight gap and Wikipedia attention all say calm; stand aside on flagged days | round14_calm_sell | fail: flagged days do no worse than unflagged OOS; the strict conjunction leaves 46 IS / 8 OOS trades (about -0.1 %/mo), the unflagged set -3 %/mo with margin > Rs 1 lakh |
+| NIFTY expiry condor after 15:15 held to the official close, with four more expiries (to 2026-12-08) | round14_cas_recheck | fail: post_x1w t 1.91 -> 1.18, worst trade -Rs 3,143; edge only in frozen-index sessions (live sessions -Rs 493 a trade); not a strategy |
+| Nikkei 225 same-day return (known 11:30 IST) -> Nifty afternoon direction or realised/implied | round15_nikkei_lead | fail (direction +5.9 bps t 1.6, OOS +1.1; vol NW t 0.65) |
+| Cross-asset macro shock (WTI, US 10y yield, USD/INR absolute change) -> realised/implied | round15_macro_shock | index gate fail: q +0.075 IS (NW t 2.82), second half +0.036, OOS -0.002 |
+| Session before / after a market holiday -> realised/implied | round15_holiday_calm | fail (pre -0.032, OOS flips to +0.055) |
+| Results season (second half of Jan, Apr, Jul, Oct) -> realised/implied | round15_results_season | fail (halves -0.044 / +0.084) |
+| Same-day morning realised/implied -> afternoon realised/implied; sell a fly/condor after a calm morning (10:30, 11:15, 12:30) | round15_calm_morning | index gate **pass by a wide margin** (q gap +0.33 to +0.38, NW t > 20, OOS the same); options fail: calm-morning flies -0.8 to -1.9 %/mo IS, best OOS -0.13 %/mo (12:30 fly n6, t -0.3), margin > Rs 1 lakh; the bleed falls from -6 to -1 %/mo, costs still win |
+
+Pattern after round 15: a q signal now exists that is ten times the earlier ones (intraday persistence, 0.33-0.38 vs 0.04-0.13) and a seller that waits for a calm morning still ends at about break-even after costs. Filtering the days for a four-leg defined-risk structure cannot rescue it; a cheaper structure (two legs, no wings, so more margin) or a better execution (no 0.5 % slippage on the wings) is the only direction left, and both leave the Rs 1 lakh risk limits.
