@@ -6,6 +6,9 @@ those are option-market positioning). Closest past ideas: round8_sector_dispersi
 vol), round7_vol_managed and round8_us_vol_spill (price-based vol). This spec's signal is **participation**: how many
 shares changed hands in the first hour against each stock's own 20-day norm, with the first hour's price range held
 fixed in the regression, so it cannot pass on plain volatility clustering.
+Overlap: the risk specialist's round10_volume_reversal (pushed the same day) also uses Nifty 50 turnover, for the
+direction of the next move. This spec's core is the size of the move (straddle / iron fly), not its direction; its
+reversal arm is a report arm and should be read together with round10_volume_reversal, not counted as a second test.
 
 ## Sources
 - StoicTrader, "Initial Balance Studies - I" (Medium), Nifty futures, ~4,000 days from 2010: when initial-balance volume
