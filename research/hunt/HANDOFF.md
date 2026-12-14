@@ -60,6 +60,9 @@ Scripts: `round6_risk_study.py`, `round6_quant.py`, `round6_trader.py`, engine `
 Restore recipe used (about 15 min, all from Kaggle with `KAGGLE_API_TOKEN=dummy`; `pip install kaggle polars numpy pandas scipy pyarrow` first): lake -> `data/upstox/{index,options/NIFTY,options/SENSEX}` (file names `__`->`/`, `_eq_`->`=`), Dhan 2021-24 -> `data/parquet/NIFTY_DHAN/year=YYYY/data.parquet`, Breeze 2024 (`senthilkumarvaithi/historical-nifty-options-2024-all-expiries`) -> `etl/etl_senthil2024.py <dir> data/parquet/NIFTY_OHLC` then move `NIFTY_OHLC/NIFTY_OHLC/year=2024` up; `etl/etl_upstox.py NIFTY` and `SENSEX`; `research/sim/store.py` + `features.py`; engine `build-cache` for `nifty_5y.bin` and `sensex_upx.bin`; `research/r13/idx.py <dir with debashis CSVs>` for `idx_min/idx_daily.parquet`.
 Next ideas (none promising): re-test the smirk rr arms when 6+ more months exist (needs a fresh pre-check, not a hindsight pick); everything else in rounds 1-6 points to "no edge after costs" for NIFTY intraday/overnight option strategies at Rs 1 lakh.
 
+## 6b. Round 7 (specs pushed 2026-12-14, not yet tested)
+`ls research/hunt/specs | grep round7`. Quant: `round7_calendar` (short near weekly / long next weekly ATM straddle, primary night tdte 2) and `round7_vol_managed` (Moreira-Muir rv20 filter on the round-3 trend buy); both run from `research/hunt/round7_quant.py calendar|volman`. Other specialists add their own lines here.
+
 ## 7. Session routine
 1. `git fetch && git checkout claude/strategy-hunt && git pull`; restore data (section 2); build the engine.
 2. Do the cross-session round; add a Round N section to LEADERBOARD.md; update section 4/6 of this file; push; reply with a short summary to the sending session.
