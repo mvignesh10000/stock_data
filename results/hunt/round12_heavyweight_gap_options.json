@@ -1,0 +1,171 @@
+{
+ "spa_is": {
+  "cells": 6,
+  "is_days": 774,
+  "best": "R8S straddle sl1500 ev25 tdte1-4",
+  "best_is_t": 1.03,
+  "spa_c_p": 0.327
+ },
+ "cells": {
+  "R8S straddle sl1000 ev25 all": {
+   "is": {
+    "trades": 65,
+    "per_month_pct": 0.55,
+    "worst_day_pct": -1.84,
+    "worst_week_pct": -2.68,
+    "max_dd_pct": 22.47,
+    "peak_margin": 0,
+    "t": 0.62
+   },
+   "oos": {
+    "trades": 49,
+    "per_month_pct": -1.12,
+    "worst_day_pct": -1.97,
+    "worst_week_pct": -3.74,
+    "max_dd_pct": 34.29,
+    "peak_margin": 0,
+    "t": -1.28
+   }
+  },
+  "R8S straddle sl1000 ev25 tdte0": {
+   "is": {
+    "trades": 13,
+    "per_month_pct": -0.04,
+    "worst_day_pct": -1.65,
+    "worst_week_pct": -1.65,
+    "max_dd_pct": 5.44,
+    "peak_margin": 0,
+    "t": -0.13
+   },
+   "oos": {
+    "trades": 9,
+    "per_month_pct": 0.27,
+    "worst_day_pct": -1.4,
+    "worst_week_pct": -1.4,
+    "max_dd_pct": 7.52,
+    "peak_margin": 0,
+    "t": 0.35
+   }
+  },
+  "R8S straddle sl1000 ev25 tdte1-4": {
+   "is": {
+    "trades": 52,
+    "per_month_pct": 0.59,
+    "worst_day_pct": -1.84,
+    "worst_week_pct": -2.68,
+    "max_dd_pct": 19.16,
+    "peak_margin": 0,
+    "t": 0.69
+   },
+   "oos": {
+    "trades": 40,
+    "per_month_pct": -1.39,
+    "worst_day_pct": -1.97,
+    "worst_week_pct": -3.65,
+    "max_dd_pct": 30.79,
+    "peak_margin": 0,
+    "t": -3.21
+   }
+  },
+  "R8S straddle sl1000 unconditional": {
+   "is": {
+    "trades": 769,
+    "per_month_pct": -3.66,
+    "worst_day_pct": -2.14,
+    "worst_week_pct": -7.57,
+    "max_dd_pct": 170.91,
+    "peak_margin": 0,
+    "t": -1.71
+   },
+   "oos": {
+    "trades": 456,
+    "per_month_pct": -8.32,
+    "worst_day_pct": -2.04,
+    "worst_week_pct": -7.09,
+    "max_dd_pct": 221.71,
+    "peak_margin": 0,
+    "t": -3.59
+   }
+  },
+  "R8S straddle sl1500 ev25 all": {
+   "is": {
+    "trades": 65,
+    "per_month_pct": 0.72,
+    "worst_day_pct": -2.17,
+    "worst_week_pct": -3.65,
+    "max_dd_pct": 21.59,
+    "peak_margin": 0,
+    "t": 0.77
+   },
+   "oos": {
+    "trades": 49,
+    "per_month_pct": -1.22,
+    "worst_day_pct": -2.03,
+    "worst_week_pct": -5.14,
+    "max_dd_pct": 46.07,
+    "peak_margin": 0,
+    "t": -1.29
+   }
+  },
+  "R8S straddle sl1500 ev25 tdte0": {
+   "is": {
+    "trades": 13,
+    "per_month_pct": -0.18,
+    "worst_day_pct": -2.17,
+    "worst_week_pct": -2.17,
+    "max_dd_pct": 8.34,
+    "peak_margin": 0,
+    "t": -0.59
+   },
+   "oos": {
+    "trades": 9,
+    "per_month_pct": 0.08,
+    "worst_day_pct": -2.03,
+    "worst_week_pct": -2.03,
+    "max_dd_pct": 10.75,
+    "peak_margin": 0,
+    "t": 0.1
+   }
+  },
+  "R8S straddle sl1500 ev25 tdte1-4": {
+   "is": {
+    "trades": 52,
+    "per_month_pct": 0.91,
+    "worst_day_pct": -1.91,
+    "worst_week_pct": -3.65,
+    "max_dd_pct": 14.73,
+    "peak_margin": 0,
+    "t": 1.03
+   },
+   "oos": {
+    "trades": 40,
+    "per_month_pct": -1.3,
+    "worst_day_pct": -1.97,
+    "worst_week_pct": -5.14,
+    "max_dd_pct": 35.32,
+    "peak_margin": 0,
+    "t": -2.31
+   }
+  },
+  "R8S straddle sl1500 unconditional": {
+   "is": {
+    "trades": 769,
+    "per_month_pct": -4.1,
+    "worst_day_pct": -3.17,
+    "worst_week_pct": -11.56,
+    "max_dd_pct": 176.67,
+    "peak_margin": 0,
+    "t": -1.71
+   },
+   "oos": {
+    "trades": 456,
+    "per_month_pct": -6.84,
+    "worst_day_pct": -2.39,
+    "worst_week_pct": -9.41,
+    "max_dd_pct": 191.81,
+    "peak_margin": 0,
+    "t": -2.26
+   }
+  }
+ }
+}

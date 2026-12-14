@@ -1,0 +1,282 @@
+{
+ "recent": {
+  "recent hold sl1000 q5": {
+   "is": {
+    "pct_mo": -2.32,
+    "trades": 140,
+    "t": -4.39,
+    "worst_day_pct": -1.83,
+    "worst_week_pct": -4.09,
+    "max_margin": 32387
+   },
+   "oos": {
+    "pct_mo": -0.86,
+    "trades": 93,
+    "t": -0.71,
+    "worst_day_pct": -1.97,
+    "worst_week_pct": -4.79,
+    "max_margin": 0
+   },
+   "is_ok": true
+  },
+  "recent k50 sl1000 q5": {
+   "is": {
+    "pct_mo": -4.44,
+    "trades": 140,
+    "t": -19.22,
+    "worst_day_pct": -2.77,
+    "worst_week_pct": -5.52,
+    "max_margin": 0
+   },
+   "oos": {
+    "pct_mo": -5.34,
+    "trades": 93,
+    "t": -17.59,
+    "worst_day_pct": -2.62,
+    "worst_week_pct": -5.55,
+    "max_margin": 0
+   },
+   "is_ok": false
+  },
+  "recent k50 sl1000 all-days": {
+   "is": {
+    "pct_mo": -21.87,
+    "trades": 774,
+    "t": -28.6,
+    "worst_day_pct": -6.87,
+    "worst_week_pct": -13.69,
+    "max_margin": 0
+   },
+   "oos": {
+    "pct_mo": -24.27,
+    "trades": 458,
+    "t": -27.46,
+    "worst_day_pct": -3.4,
+    "worst_week_pct": -9.58,
+    "max_margin": 0
+   },
+   "is_ok": false
+  },
+  "recent k100 sl1000 q5": {
+   "is": {
+    "pct_mo": -3.09,
+    "trades": 140,
+    "t": -11.13,
+    "worst_day_pct": -2.38,
+    "worst_week_pct": -4.39,
+    "max_margin": 0
+   },
+   "oos": {
+    "pct_mo": -2.74,
+    "trades": 93,
+    "t": -4.49,
+    "worst_day_pct": -1.97,
+    "worst_week_pct": -5.26,
+    "max_margin": 0
+   },
+   "is_ok": true
+  },
+  "recent k100 sl1000 all-days": {
+   "is": {
+    "pct_mo": -12.06,
+    "trades": 774,
+    "t": -10.91,
+    "worst_day_pct": -3.36,
+    "worst_week_pct": -7.43,
+    "max_margin": 0
+   },
+   "oos": {
+    "pct_mo": -13.54,
+    "trades": 458,
+    "t": -9.67,
+    "worst_day_pct": -2.04,
+    "worst_week_pct": -6.92,
+    "max_margin": 0
+   },
+   "is_ok": false
+  },
+  "recent k150 sl1000 q5": {
+   "is": {
+    "pct_mo": -2.67,
+    "trades": 140,
+    "t": -7.53,
+    "worst_day_pct": -1.58,
+    "worst_week_pct": -4.38,
+    "max_margin": 0
+   },
+   "oos": {
+    "pct_mo": -1.78,
+    "trades": 93,
+    "t": -1.95,
+    "worst_day_pct": -2.14,
+    "worst_week_pct": -4.79,
+    "max_margin": 0
+   },
+   "is_ok": true
+  },
+  "recent k150 sl1000 all-days": {
+   "is": {
+    "pct_mo": -7.7,
+    "trades": 774,
+    "t": -5.34,
+    "worst_day_pct": -3.39,
+    "worst_week_pct": -7.19,
+    "max_margin": 0
+   },
+   "oos": {
+    "pct_mo": -9.9,
+    "trades": 458,
+    "t": -5.44,
+    "worst_day_pct": -2.14,
+    "worst_week_pct": -7.09,
+    "max_margin": 0
+   },
+   "is_ok": false
+  },
+  "recent hold sl1500 q5": {
+   "is": {
+    "pct_mo": -2.3,
+    "trades": 140,
+    "t": -3.09,
+    "worst_day_pct": -2.08,
+    "worst_week_pct": -5.65,
+    "max_margin": 32387
+   },
+   "oos": {
+    "pct_mo": 0.86,
+    "trades": 93,
+    "t": 0.46,
+    "worst_day_pct": -2.39,
+    "worst_week_pct": -5.97,
+    "max_margin": 18274
+   },
+   "is_ok": false
+  },
+  "recent k50 sl1500 q5": {
+   "is": {
+    "pct_mo": -5.57,
+    "trades": 140,
+    "t": -17.5,
+    "worst_day_pct": -4.42,
+    "worst_week_pct": -7.32,
+    "max_margin": 0
+   },
+   "oos": {
+    "pct_mo": -5.96,
+    "trades": 93,
+    "t": -10.9,
+    "worst_day_pct": -3.28,
+    "worst_week_pct": -6.72,
+    "max_margin": 0
+   },
+   "is_ok": false
+  },
+  "recent k50 sl1500 all-days": {
+   "is": {
+    "pct_mo": -27.42,
+    "trades": 774,
+    "t": -29.94,
+    "worst_day_pct": -6.87,
+    "worst_week_pct": -16.34,
+    "max_margin": 0
+   },
+   "oos": {
+    "pct_mo": -30.38,
+    "trades": 458,
+    "t": -26.44,
+    "worst_day_pct": -4.13,
+    "worst_week_pct": -12.75,
+    "max_margin": 0
+   },
+   "is_ok": false
+  },
+  "recent k100 sl1500 q5": {
+   "is": {
+    "pct_mo": -3.4,
+    "trades": 140,
+    "t": -7.81,
+    "worst_day_pct": -2.38,
+    "worst_week_pct": -5.65,
+    "max_margin": 0
+   },
+   "oos": {
+    "pct_mo": -2.92,
+    "trades": 93,
+    "t": -3.58,
+    "worst_day_pct": -2.41,
+    "worst_week_pct": -6.46,
+    "max_margin": 0
+   },
+   "is_ok": false
+  },
+  "recent k100 sl1500 all-days": {
+   "is": {
+    "pct_mo": -14.36,
+    "trades": 774,
+    "t": -11.23,
+    "worst_day_pct": -3.36,
+    "worst_week_pct": -9.43,
+    "max_margin": 0
+   },
+   "oos": {
+    "pct_mo": -15.94,
+    "trades": 458,
+    "t": -9.59,
+    "worst_day_pct": -2.48,
+    "worst_week_pct": -9.7,
+    "max_margin": 0
+   },
+   "is_ok": false
+  },
+  "recent k150 sl1500 q5": {
+   "is": {
+    "pct_mo": -3.0,
+    "trades": 140,
+    "t": -6.25,
+    "worst_day_pct": -2.08,
+    "worst_week_pct": -5.68,
+    "max_margin": 0
+   },
+   "oos": {
+    "pct_mo": -1.43,
+    "trades": 93,
+    "t": -1.19,
+    "worst_day_pct": -2.39,
+    "worst_week_pct": -5.97,
+    "max_margin": 0
+   },
+   "is_ok": false
+  },
+  "recent k150 sl1500 all-days": {
+   "is": {
+    "pct_mo": -9.14,
+    "trades": 774,
+    "t": -5.66,
+    "worst_day_pct": -3.39,
+    "worst_week_pct": -9.34,
+    "max_margin": 0
+   },
+   "oos": {
+    "pct_mo": -11.08,
+    "trades": 458,
+    "t": -5.18,
+    "worst_day_pct": -2.39,
+    "worst_week_pct": -9.19,
+    "max_margin": 0
+   },
+   "is_ok": false
+  },
+  "_pick": {
+   "cell": "recent hold sl1000 q5",
+   "oos": {
+    "pct_mo": -0.86,
+    "trades": 93,
+    "t": -0.71,
+    "worst_day_pct": -1.97,
+    "worst_week_pct": -4.79,
+    "max_margin": 0
+   },
+   "pass_bar": false
+  }
+ }
+}

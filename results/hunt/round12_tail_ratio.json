@@ -1,0 +1,132 @@
+{
+ "cells": {
+  "R12T h_tdte0 rich n3 w3 sl1500": {
+   "is": {
+    "trades": 54,
+    "per_month_pct": 0.14,
+    "worst_day_pct": -2.02,
+    "worst_week_pct": -2.02,
+    "max_dd_pct": 5.66,
+    "peak_margin": 135498,
+    "t": 0.81
+   },
+   "oos": {
+    "trades": 32,
+    "per_month_pct": -0.4,
+    "worst_day_pct": -2.16,
+    "worst_week_pct": -2.16,
+    "max_dd_pct": 10.5,
+    "peak_margin": 142298,
+    "t": -1.49
+   }
+  },
+  "R12T h_tdte0 rich n3 w3 sl2000": {
+   "is": {
+    "trades": 54,
+    "per_month_pct": 0.17,
+    "worst_day_pct": -2.89,
+    "worst_week_pct": -2.89,
+    "max_dd_pct": 5.99,
+    "peak_margin": 135498,
+    "t": 0.88
+   },
+   "oos": {
+    "trades": 32,
+    "per_month_pct": -0.23,
+    "worst_day_pct": -2.5,
+    "worst_week_pct": -2.5,
+    "max_dd_pct": 7.97,
+    "peak_margin": 142298,
+    "t": -0.81
+   }
+  },
+  "R12T h_tdte0 rich n4 w3 sl1500": {
+   "is": {
+    "trades": 54,
+    "per_month_pct": 0.01,
+    "worst_day_pct": -2.9,
+    "worst_week_pct": -2.9,
+    "max_dd_pct": 6.26,
+    "peak_margin": 135498,
+    "t": 0.08
+   },
+   "oos": {
+    "trades": 32,
+    "per_month_pct": -0.23,
+    "worst_day_pct": -2.0,
+    "worst_week_pct": -2.0,
+    "max_dd_pct": 7.46,
+    "peak_margin": 142298,
+    "t": -1.19
+   }
+  },
+  "R12T h_tdte0 rich n4 w3 sl2000": {
+   "is": {
+    "trades": 54,
+    "per_month_pct": -0.01,
+    "worst_day_pct": -2.9,
+    "worst_week_pct": -2.9,
+    "max_dd_pct": 7.09,
+    "peak_margin": 135498,
+    "t": -0.09
+   },
+   "oos": {
+    "trades": 32,
+    "per_month_pct": -0.34,
+    "worst_day_pct": -2.43,
+    "worst_week_pct": -2.43,
+    "max_dd_pct": 9.83,
+    "peak_margin": 142298,
+    "t": -1.42
+   }
+  },
+  "R12T h_tdte0 rich n5 w3 sl1500": {
+   "is": {
+    "trades": 54,
+    "per_month_pct": -0.05,
+    "worst_day_pct": -2.05,
+    "worst_week_pct": -2.05,
+    "max_dd_pct": 4.66,
+    "peak_margin": 135498,
+    "t": -0.69
+   },
+   "oos": {
+    "trades": 31,
+    "per_month_pct": -0.23,
+    "worst_day_pct": -1.94,
+    "worst_week_pct": -1.94,
+    "max_dd_pct": 5.81,
+    "peak_margin": 142298,
+    "t": -1.62
+   }
+  },
+  "R12T h_tdte0 rich n5 w3 sl2000": {
+   "is": {
+    "trades": 54,
+    "per_month_pct": 0.01,
+    "worst_day_pct": -0.22,
+    "worst_week_pct": -0.22,
+    "max_dd_pct": 4.02,
+    "peak_margin": 135498,
+    "t": 0.18
+   },
+   "oos": {
+    "trades": 31,
+    "per_month_pct": -0.32,
+    "worst_day_pct": -2.8,
+    "worst_week_pct": -2.8,
+    "max_dd_pct": 7.74,
+    "peak_margin": 142298,
+    "t": -1.67
+   }
+  }
+ },
+ "is_pick": null,
+ "spa_is": {
+  "cells": 6,
+  "is_days": 774,
+  "best": "R12T h_tdte0 rich n3 w3 sl2000",
+  "best_is_t": 0.88,
+  "spa_c_p": 0.42233333333333334
+ }
+}
