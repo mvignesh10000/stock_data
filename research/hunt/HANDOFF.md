@@ -1,11 +1,11 @@
-# Strategy hunt handoff (rounds 1-11 + xaxis_9), updated 2026-12-14
+# Strategy hunt handoff (rounds 1-12 + xaxis_9), updated 2026-12-14
 
 Read this first in a fresh session. Branch: `claude/strategy-hunt` (repo mvignesh10000/stock_data). Full per-spec tables are in
-`results/hunt/LEADERBOARD.md` (Round 1 table, Round 2, Instagram, Round 3, 4, 5, 6, 7, 8, 9, 10, 11 sections); this file is the index and the how-to.
+`results/hunt/LEADERBOARD.md` (Round 1 table, Round 2, Instagram, Round 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 sections); this file is the index and the how-to.
 Also read the repo `CLAUDE.md`. The user wants a **new cloud session after every 2 rounds**, with this file kept up to date before switching.
 
-## 0. Status of the session that wrote rounds 10-11 (2026-12-14)
-Rounds 10 (15 specs, section 6c) and 11 (3 specs, section 6d) are complete; all 18 specs failed, no Tier 1 or Tier 2. Both rounds were sent by session_015MtWAgKWLcom1MExDBUPMy. If more specs appear (`git fetch`, re-list `research/hunt/specs`), run them as a new round in a fresh session (steps in section 7).
+## 0. Status (session of 2026-12-14 that ran round 12)
+Round 12 (improved YouTube setups, section 6e) is complete: 12 variant cells, all failed, no Tier 1 or Tier 2. Round 13 had **not** arrived: no `round12_*` specialist spec and no `round13_*` spec existed on any remote branch when checked twice (`git fetch`; `git ls-tree -r origin/<branch>`). Rounds 10-11 (18 specs, 6c and 6d) also all failed. If new specs appear, run them as a new round in a fresh session (section 7); the user asked for rounds 12-13 to be written into this file in full once round 13 is done, so add 6f for round 13 and the specialists' round 12 specs there.
 
 ## 1. Goal and constraints (repeat in every task)
 - Find a NIFTY (SENSEX as a check) option strategy for a **Rs 1 lakh** account earning **3-5 %/month** honestly, out of sample, with no settings picked in hindsight.
@@ -151,6 +151,13 @@ Lessons from round 10: (1) all index gates are data-only and ran in seconds once
 - round11_youtube_hero_zero: expiry-day 14:00 premium-breakout lottery. All six cells (e1/e2/e3, with and without the 50 % stop) negative IS and OOS: e1 no stop -5.5 points IS (t -1.91), -9.3 OOS (t -2.30); e1 with the stop -2.3 / -5.6. The 14:00 straddle overprices the remaining move every year.
 - Assumptions where the specs were silent (K formula, placebo offset s/4, 09:30 side rule, 4-point buffer, next-bar-open entry, 22-point minimum stop, literal ORB reference, exits at target - 4 or 15:10) are listed in the LEADERBOARD notes; the VIX-sigma step cell, SENSEX twin and 2x slippage were not run because the first gates failed.
 - Lesson: retail-video setups reduce to families already rejected (ORB, levels, expiry-day long options); the first gate is cheap, so run it before building any option simulator.
+
+## 6e. Round 12 (run 2026-12-14, improvements of the round 11 YouTube setups; full table in LEADERBOARD.md "Round 12")
+Specs (committed before running): `specs/round12_youtube_{orb,levels,hero}.md`; code `research/hunt/round12_youtube.py orb|levels|hero` (imports helpers from `round11_youtube.py`; re-runs the round 11 base cases and they match exactly); JSONs `results/hunt/round12_youtube_{orb,levels,hero}.json`. Same gates and IS/OOS split as round 11; **12 cells tried**, so a clean pass would need IS t >= 2.64. **None passed.**
+- ORB (round 11: confirmation delayed the entry and gave up the move; plain ORB has no drift, +0.25 bps IS): o1a/o1b confirm at the break bar with no retest wait (+0.49 / +1.20 bps IS), o2 only breaks in the gap direction (-2.80), o3 only when the first 5-minute range is below its 20-day median (**+4.49 bps IS, t 1.43; +4.82 OOS, t 1.36**, the only consistent sign, +4.24 over all break days, Welch t 1.07), o4 exit at 12:30 (-0.95). Gate was +15 bps with t >= 2.
+- Levels (round 11: hit rate = placebo): l1 side by spot direction instead of the premium rule (hit 0.524 vs placebo 0.525), l2 index grid with step 0.25 x the 09:20 straddle (0.564 vs 0.550, z 0.89; +1.1 index points a trade against 5.0 friction), l3 hold to 15:15 (+3.34 points IS, t 1.83, OOS +1.08, friction 3.13; hit = placebo), l4 morning entries only (-0.73). Levels carry no information whichever way they are drawn.
+- Hero zero (round 11: ticket overpriced): h1 trade only when the morning range vs the 14:00 straddle is above its expanding median (-3.84 points IS, worse), h2 start 14:30 (-1.51 IS, -2.37 OOS), h3 50 % trail instead of the 2E target (-2.13 IS, -6.69 OOS). Base e1 stop50 -2.31 / -5.57.
+- Lesson: entry, side rule, level estimate, exit and timing changes each move the results by a few bps or one point and never above friction; the family stays closed. Only o3 (compressed opening range) is worth a pre-check with more months, not a Part B. The round 11 OOS numbers had been seen when the variants were chosen, so OOS sign is a weaker check here.
 
 ## 7. Session routine
 1. `git fetch && git checkout claude/strategy-hunt && git pull`; restore data (section 2); build the engine.

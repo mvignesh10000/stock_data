@@ -1,0 +1,125 @@
+{
+ "cells": {
+  "base e1 stop50": {
+   "is": {
+    "trades": 130,
+    "hit_target": 0.462,
+    "stop_share": 0.454,
+    "decided_hit": 0.504,
+    "gross": {
+     "n": 130,
+     "mean": -2.308,
+     "t": -0.98
+    },
+    "friction_mean": 1.49,
+    "worst_trade_pct_of_1L": -5.88
+   },
+   "oos": {
+    "trades": 76,
+    "hit_target": 0.408,
+    "stop_share": 0.461,
+    "decided_hit": 0.47,
+    "gross": {
+     "n": 76,
+     "mean": -5.572,
+     "t": -1.77
+    },
+    "friction_mean": 1.58,
+    "worst_trade_pct_of_1L": -4.79
+   },
+   "passed": false,
+   "clean": false
+  },
+  "h1 realised vs implied": {
+   "is": {
+    "trades": 61,
+    "hit_target": 0.443,
+    "stop_share": 0.459,
+    "decided_hit": 0.491,
+    "gross": {
+     "n": 61,
+     "mean": -3.838,
+     "t": -1.4
+    },
+    "friction_mean": 1.39,
+    "worst_trade_pct_of_1L": -2.96
+   },
+   "oos": {
+    "trades": 41,
+    "hit_target": 0.415,
+    "stop_share": 0.463,
+    "decided_hit": 0.472,
+    "gross": {
+     "n": 41,
+     "mean": -3.317,
+     "t": -0.79
+    },
+    "friction_mean": 1.56,
+    "worst_trade_pct_of_1L": -2.98
+   },
+   "passed": false,
+   "clean": false
+  },
+  "h2 start 14:30": {
+   "is": {
+    "trades": 103,
+    "hit_target": 0.476,
+    "stop_share": 0.417,
+    "decided_hit": 0.533,
+    "gross": {
+     "n": 103,
+     "mean": -1.505,
+     "t": -0.8
+    },
+    "friction_mean": 1.35,
+    "worst_trade_pct_of_1L": -2.49
+   },
+   "oos": {
+    "trades": 64,
+    "hit_target": 0.578,
+    "stop_share": 0.281,
+    "decided_hit": 0.673,
+    "gross": {
+     "n": 64,
+     "mean": -2.371,
+     "t": -0.94
+    },
+    "friction_mean": 1.42,
+    "worst_trade_pct_of_1L": -2.85
+   },
+   "passed": false,
+   "clean": false
+  },
+  "h3 trail 50%": {
+   "is": {
+    "trades": 130,
+    "hit_target": 0.138,
+    "stop_share": 0.862,
+    "decided_hit": 0.138,
+    "gross": {
+     "n": 130,
+     "mean": -2.133,
+     "t": -0.63
+    },
+    "friction_mean": 1.49,
+    "worst_trade_pct_of_1L": -2.63
+   },
+   "oos": {
+    "trades": 76,
+    "hit_target": 0.145,
+    "stop_share": 0.842,
+    "decided_hit": 0.147,
+    "gross": {
+     "n": 76,
+     "mean": -6.685,
+     "t": -1.92
+    },
+    "friction_mean": 1.58,
+    "worst_trade_pct_of_1L": -3.79
+   },
+   "passed": false,
+   "clean": false
+  }
+ },
+ "any_pass_variant": false
+}

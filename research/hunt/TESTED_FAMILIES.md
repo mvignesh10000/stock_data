@@ -109,3 +109,8 @@ A new idea is only worth testing if it plausibly moves **more than ~15 bps a tra
 - Scout drafts dropped because the trader and risk specialists pushed the same idea first: CPR width (= round10_cpr_width),
   VIX residual (= round10_vix_surprise; the scout's extra "next-day IV mean reversion" target could be added there as a
   report arm), cash-market volume surprise / VPIN (= round10_open_volume and round10_volume_reversal).
+
+## Added in round 12 (improved YouTube setups; all fail, see LEADERBOARD "Round 12")
+- 5-minute ORB variants (instant opposite-option confirm, gap-aligned break, narrow first range, 12:30 exit): best IS +4.5 bps (narrow range, t 1.4, +4.8 OOS), friction needs +15. Only the narrow-range sign is consistent; not an edge today.
+- Premium and index "level grids" (side by spot, expected-move step 0.25 x straddle, hold to close, morning only): real hit rate equals the shifted placebo in every variant.
+- Expiry-day 14:00 / 14:30 premium-breakout lottery (realised-vs-implied filter, later start, trail exit): negative IS and OOS in every variant.

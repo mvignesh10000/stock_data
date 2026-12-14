@@ -1,0 +1,243 @@
+{
+ "base_check": {
+  "is": {
+   "trades": 1367,
+   "hit_target": 0.518,
+   "stop_share": 0.423,
+   "decided_hit": 0.551,
+   "gross": {
+    "n": 1367,
+    "mean": -0.649,
+    "t": -1.06
+   },
+   "friction_mean": 3.44
+  },
+  "oos": {
+   "trades": 915,
+   "hit_target": 0.518,
+   "stop_share": 0.435,
+   "decided_hit": 0.544,
+   "gross": {
+    "n": 915,
+    "mean": -0.433,
+    "t": -0.53
+   },
+   "friction_mean": 4.04
+  }
+ },
+ "cells": {
+  "l1 side by spot direction": {
+   "summary": {
+    "is": {
+     "trades": 1444,
+     "hit_target": 0.524,
+     "stop_share": 0.42,
+     "decided_hit": 0.555,
+     "gross": {
+      "n": 1444,
+      "mean": -0.287,
+      "t": -0.48
+     },
+     "friction_mean": 3.4
+    },
+    "oos": {
+     "trades": 966,
+     "hit_target": 0.53,
+     "stop_share": 0.425,
+     "decided_hit": 0.555,
+     "gross": {
+      "n": 966,
+      "mean": 0.064,
+      "t": 0.08
+     },
+     "friction_mean": 4.0
+    }
+   },
+   "gate1_hit_vs_placebo": {
+    "is_real": 0.524,
+    "is_placebo": 0.525,
+    "diff_points": -0.1,
+    "z": -0.06,
+    "oos_real": 0.53,
+    "oos_placebo": 0.518,
+    "pass": false
+   },
+   "gate2_expectancy": {
+    "is_": {
+     "n": 1444,
+     "mean": -0.287,
+     "t": -0.48
+    },
+    "oos_": {
+     "n": 966,
+     "mean": 0.064,
+     "t": 0.08
+    },
+    "friction": 3.4,
+    "pass": false
+   },
+   "passed": false,
+   "clean": false
+  },
+  "l2 index grid, 0.25 x straddle": {
+   "summary": {
+    "is": {
+     "trades": 1953,
+     "hit_target": 0.564,
+     "stop_share": 0.306,
+     "decided_hit": 0.648,
+     "gross": {
+      "n": 1952,
+      "mean": 1.117,
+      "t": 1.02
+     },
+     "friction_mean": 5.01
+    },
+    "oos": {
+     "trades": 1140,
+     "hit_target": 0.545,
+     "stop_share": 0.314,
+     "decided_hit": 0.634,
+     "gross": {
+      "n": 1140,
+      "mean": 1.025,
+      "t": 0.62
+     },
+     "friction_mean": 5.6
+    }
+   },
+   "gate1_hit_vs_placebo": {
+    "is_real": 0.564,
+    "is_placebo": 0.55,
+    "diff_points": 1.4,
+    "z": 0.89,
+    "oos_real": 0.545,
+    "oos_placebo": 0.557,
+    "pass": false
+   },
+   "gate2_expectancy": {
+    "is_": {
+     "n": 1952,
+     "mean": 1.117,
+     "t": 1.02
+    },
+    "oos_": {
+     "n": 1140,
+     "mean": 1.025,
+     "t": 0.62
+    },
+    "friction": 5.01,
+    "pass": false
+   },
+   "passed": false,
+   "clean": false
+  },
+  "l3 l1 held to 15:15": {
+   "summary": {
+    "is": {
+     "trades": 1014,
+     "hit_target": 0.309,
+     "stop_share": 0.627,
+     "decided_hit": 0.33,
+     "gross": {
+      "n": 1014,
+      "mean": 3.335,
+      "t": 1.83
+     },
+     "friction_mean": 3.13
+    },
+    "oos": {
+     "trades": 676,
+     "hit_target": 0.293,
+     "stop_share": 0.643,
+     "decided_hit": 0.313,
+     "gross": {
+      "n": 676,
+      "mean": 1.082,
+      "t": 0.55
+     },
+     "friction_mean": 3.71
+    }
+   },
+   "gate1_hit_vs_placebo": {
+    "is_real": 0.309,
+    "is_placebo": 0.31,
+    "diff_points": -0.1,
+    "z": -0.06,
+    "oos_real": 0.293,
+    "oos_placebo": 0.277,
+    "pass": false
+   },
+   "gate2_expectancy": {
+    "is_": {
+     "n": 1014,
+     "mean": 3.335,
+     "t": 1.83
+    },
+    "oos_": {
+     "n": 676,
+     "mean": 1.082,
+     "t": 0.55
+    },
+    "friction": 3.13,
+    "pass": false
+   },
+   "passed": false,
+   "clean": false
+  },
+  "l4 l1 morning entries only": {
+   "summary": {
+    "is": {
+     "trades": 844,
+     "hit_target": 0.54,
+     "stop_share": 0.449,
+     "decided_hit": 0.546,
+     "gross": {
+      "n": 844,
+      "mean": -0.726,
+      "t": -0.89
+     },
+     "friction_mean": 3.52
+    },
+    "oos": {
+     "trades": 612,
+     "hit_target": 0.556,
+     "stop_share": 0.44,
+     "decided_hit": 0.558,
+     "gross": {
+      "n": 612,
+      "mean": 0.096,
+      "t": 0.09
+     },
+     "friction_mean": 4.0
+    }
+   },
+   "gate1_hit_vs_placebo": {
+    "is_real": 0.54,
+    "is_placebo": 0.565,
+    "diff_points": -2.5,
+    "z": -1.02,
+    "oos_real": 0.556,
+    "oos_placebo": 0.536,
+    "pass": false
+   },
+   "gate2_expectancy": {
+    "is_": {
+     "n": 844,
+     "mean": -0.726,
+     "t": -0.89
+    },
+    "oos_": {
+     "n": 612,
+     "mean": 0.096,
+     "t": 0.09
+    },
+    "friction": 3.52,
+    "pass": false
+   },
+   "passed": false,
+   "clean": false
+  }
+ },
+ "any_pass": false
+}

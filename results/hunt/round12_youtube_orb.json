@@ -1,0 +1,197 @@
+{
+ "break_days": 1223,
+ "plain_all_days": {
+  "15:15": {
+   "is": {
+    "n": 771,
+    "mean": 0.248,
+    "t": 0.1
+   },
+   "oos": {
+    "n": 451,
+    "mean": 0.126,
+    "t": 0.05
+   }
+  },
+  "12:30": {
+   "is": {
+    "n": 772,
+    "mean": -0.949,
+    "t": -0.53
+   },
+   "oos": {
+    "n": 451,
+    "mean": -1.631,
+    "t": -0.87
+   }
+  }
+ },
+ "cells": {
+  "o1a instant confirm r1": {
+   "cell": {
+    "is": {
+     "n": 510,
+     "mean": 0.489,
+     "t": 0.16
+    },
+    "oos": {
+     "n": 353,
+     "mean": 1.295,
+     "t": 0.42
+    }
+   },
+   "plain_all_days_same_horizon": {
+    "is": {
+     "n": 771,
+     "mean": 0.248,
+     "t": 0.1
+    },
+    "oos": {
+     "n": 451,
+     "mean": 0.126,
+     "t": 0.05
+    }
+   },
+   "diff_vs_all_days_bps": 0.24,
+   "welch_t": 0.06,
+   "gate1": false,
+   "gate2": false,
+   "gate3": true,
+   "passed": false,
+   "clean": false
+  },
+  "o1b instant confirm r2": {
+   "cell": {
+    "is": {
+     "n": 572,
+     "mean": 1.197,
+     "t": 0.42
+    },
+    "oos": {
+     "n": 384,
+     "mean": -0.847,
+     "t": -0.29
+    }
+   },
+   "plain_all_days_same_horizon": {
+    "is": {
+     "n": 771,
+     "mean": 0.248,
+     "t": 0.1
+    },
+    "oos": {
+     "n": 451,
+     "mean": 0.126,
+     "t": 0.05
+    }
+   },
+   "diff_vs_all_days_bps": 0.95,
+   "welch_t": 0.25,
+   "gate1": false,
+   "gate2": false,
+   "gate3": false,
+   "passed": false,
+   "clean": false
+  },
+  "o2 gap aligned": {
+   "cell": {
+    "is": {
+     "n": 375,
+     "mean": -2.802,
+     "t": -0.8
+    },
+    "oos": {
+     "n": 230,
+     "mean": 0.777,
+     "t": 0.19
+    }
+   },
+   "plain_all_days_same_horizon": {
+    "is": {
+     "n": 771,
+     "mean": 0.248,
+     "t": 0.1
+    },
+    "oos": {
+     "n": 451,
+     "mean": 0.126,
+     "t": 0.05
+    }
+   },
+   "diff_vs_all_days_bps": -3.05,
+   "welch_t": -0.71,
+   "gate1": false,
+   "gate2": false,
+   "gate3": true,
+   "passed": false,
+   "clean": false
+  },
+  "o3 narrow range": {
+   "cell": {
+    "is": {
+     "n": 372,
+     "mean": 4.486,
+     "t": 1.43
+    },
+    "oos": {
+     "n": 223,
+     "mean": 4.817,
+     "t": 1.36
+    }
+   },
+   "plain_all_days_same_horizon": {
+    "is": {
+     "n": 771,
+     "mean": 0.248,
+     "t": 0.1
+    },
+    "oos": {
+     "n": 451,
+     "mean": 0.126,
+     "t": 0.05
+    }
+   },
+   "diff_vs_all_days_bps": 4.24,
+   "welch_t": 1.07,
+   "gate1": false,
+   "gate2": false,
+   "gate3": true,
+   "passed": false,
+   "clean": false
+  },
+  "o4 exit 12:30": {
+   "cell": {
+    "is": {
+     "n": 772,
+     "mean": -0.949,
+     "t": -0.53
+    },
+    "oos": {
+     "n": 451,
+     "mean": -1.631,
+     "t": -0.87
+    }
+   },
+   "plain_all_days_same_horizon": {
+    "is": {
+     "n": 772,
+     "mean": -0.949,
+     "t": -0.53
+    },
+    "oos": {
+     "n": 451,
+     "mean": -1.631,
+     "t": -0.87
+    }
+   },
+   "diff_vs_all_days_bps": 0.0,
+   "welch_t": 0.0,
+   "gate1": false,
+   "gate2": false,
+   "gate3": false,
+   "passed": false,
+   "clean": false
+  }
+ },
+ "any_pass": false
+}
