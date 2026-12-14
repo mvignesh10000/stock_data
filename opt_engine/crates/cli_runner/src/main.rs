@@ -11,6 +11,7 @@
 //!   opt_engine regime-study --cache FILE [--date-from N] [--date-to N] [--settle]
 //!   opt_engine cross-study --cache NIFTY.bin --sensex-cache SENSEX.bin [--split N] [--pin-bps 15] [--dates-out DATES.json]
 //!   opt_engine arb-study --cache FILE [--date-from N] [--date-to N] [--split N] [--lot 65] [--from-time 09:20] [--to-time 15:10] [--n-steps 10] [--max-w 4] [--min-edge 1] [--max-per-day 3] [--slip 0.005] [--daily-out DAILY.json]
+//!   opt_engine europe-study --cache FILE [--date-from N] [--date-to N] [--split N] [--dates-out DATES.json]
 //!   opt_engine calendar-study --cache FILE [--date-from N] [--date-to N] [--split N] [--holidays FILE] [--dates-out DATES.json]
 //!
 //! A strategy config is either a bare `NdConfig` object, or
@@ -20,6 +21,7 @@
 mod arb_study;
 mod calendar;
 mod cross_study;
+mod europe_study;
 mod flow_study;
 mod lead_study;
 mod metrics;
@@ -399,6 +401,11 @@ fn main() {
             println!("{}", arb_study::run(days, a.num("split", 20250101), f("lot", 65.0), a.get("from-time").unwrap_or("09:20"), a.get("to-time").unwrap_or("15:10"),
                                           a.num("n-steps", 10) as i64, a.num("max-w", 4) as i64, f("min-edge", 1.0), a.num("max-per-day", 3) as usize, f("slip", 0.005), a.get("daily-out")));
         }
+        "europe-study" => {
+            let cache = data_loader::load_cache(&PathBuf::from(a.req("cache")));
+            let days = slice_days(&cache, a.num("date-from", 0), a.num("date-to", 99_999_999));
+            println!("{}", europe_study::run(days, a.num("split", 20250101), a.get("dates-out")));
+        }
         "regime-study" => {
             let cache = data_loader::load_cache(&PathBuf::from(a.req("cache")));
             let days = slice_days(&cache, a.num("date-from", 0), a.num("date-to", 99_999_999));
@@ -465,7 +472,7 @@ fn main() {
             println!("{}", json!({"status": "SUCCESS", "runs": rep["runs"], "execution_time_ms": rep["execution_time_ms"]}));
         }
         _ => {
-            eprintln!("usage: opt_engine <build-cache|info|backtest|batch-sweep|settle-study|lead-study|flow-study|pcr-study|arb-study|regime-study|cross-study|calendar-study> ...");
+            eprintln!("usage: opt_engine <build-cache|info|backtest|batch-sweep|settle-study|lead-study|flow-study|pcr-study|arb-study|regime-study|europe-study|cross-study|calendar-study> ...");
             std::process::exit(2);
         }
     }

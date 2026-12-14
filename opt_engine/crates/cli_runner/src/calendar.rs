@@ -12,7 +12,7 @@ use serde_json::{json, Value};
 use std::collections::{BTreeMap, HashSet};
 use strategy_api::algotest::hhmm_to_idx;
 
-fn days_from_civil(d: u32) -> i64 {
+pub(crate) fn days_from_civil(d: u32) -> i64 {
     let (y, m, dd) = (
         (d / 10000) as i64,
         ((d / 100) % 100) as i64,
@@ -27,7 +27,7 @@ fn days_from_civil(d: u32) -> i64 {
 }
 
 /// 0 = Monday .. 6 = Sunday
-fn weekday(n: i64) -> i64 {
+pub(crate) fn weekday(n: i64) -> i64 {
     (n + 3).rem_euclid(7)
 }
 
