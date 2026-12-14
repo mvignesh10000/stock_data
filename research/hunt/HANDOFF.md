@@ -84,13 +84,6 @@ Files: all `results/hunt/round6_*.json` and `round7_*.json` are committed; raw d
 
 **Near misses overall (unchanged):** the 12:30 expiry-day trend buy (round 2/3, now with the round-7 vol filter: OOS +2.6-2.8 %/mo, t 1.7-2.1, 49 trades, SENSEX twin negative) is the only candidate; it needs more months or the paper trade. Half-fly call spread and SENSEX put spread as in section 5. Smirk rr arms: re-check with a fresh pre-check after 6+ more months, no hindsight pick.
 
-## 6b. Round 8 quant specs (pushed 2026-12-14, not yet tested)
-- `round8_us_vol_spill` (FRED VIXCLS, new): does India VIX / the Nifty day move keep reacting after 09:20 to last night's
-  US VIX change? Index pre-check first (`round8_quant.py fetch-vix`, `spill --deb <debashis dir>`), options stage only if it passes.
-- `round8_sector_dispersion` (Upstox v3 sector-index 1-min, new): morning cross-sector dispersion -> afternoon Nifty
-  realised vol (straddle buy / fly sell at 12:30), and breadth as a filter on the 12:30 trend buy (`fetch-sectors`, `disp`).
-- Configs `configs/hunt/round8_spill_nifty.jsonl`, `round8_disp_nifty.jsonl`; steps and gates are in each spec.
-
 ## 6b. Rounds 8 and 9 (run 2026-12-14; session reminder: a fresh session after every 2 rounds, so start a new one)
 **Nothing passed. No Tier 1, no Tier 2. Verdict per spec below; exact tables in LEADERBOARD.md "Round 8" and "Round 9"; result JSONs `results/hunt/round8_*.json` (all committed).**
 
@@ -110,6 +103,20 @@ Round 9 (4 specs from the Quantinuous Substack review, spec commit 5118b16, list
 - round8_substack_ema100_regime: EMA100 fall-rate ratio ON/OFF 0.731 (gate 0.7, p 0.042; 2020-24 only 0.87); EMA200 0.686 (passes gate 1) but ON mean weekly return +24.1 bps vs +22.8 unconditional (t 0.14; gate +10, t 2). OOS ON mean -10.5 bps. FAIL.
 
 Lessons from this session: (1) the restore recipe works as written (about 25 min incl. the 4.2 GB debashis download); (2) always diff the engine binary against the merged branch (`cargo build --release` after merging new commits, else subcommands such as `europe-study` are missing); (3) when a hand-written simulator gives an implausible split (0 long trades), check the state machine before reading the numbers; (4) the only recurring pattern is a small positive long-side drift of 2-9 bps a trade in any trend signal on Nifty, far below the 12-15 bps option costs.
+
+## 6c. Round 10 quant specs (pushed 2026-12-14, not yet tested)
+Families already tested in rounds 1-9 (so round 10 avoids them): intraday trend / momentum (12:30 trend buy, ORB, SuperTrend,
+EMA regime, Donchian, gap-and-go, NR7 / NR4, turtle soup, RSI2, round levels, time dilation); premium selling and its gates
+(flies, half-fly, spreads, condors, straddles, strangles, calendars, settlement holds, time of day, term slope, VRP,
+skew / smirk, event crush, VIX runs, vol-managed, sector dispersion, US VIX spill); flows and positioning (PCR, OI, option
+volume, FII / client, dealer gamma, forward carry, synthetic lead); calendars (turn of month, pre-holiday, weekday, expiry
+cycle); cross-asset and lead-lag (US cue gap, Europe open, Bank Nifty, heavyweights, sectors); static arbitrage and pinning.
+- `round10_cricket_mood` (cricsheet.org India men's ODI / T20I results): loss -> next-session r_day; Edmans, Garcia & Norli JF 2007.
+- `round10_us_holiday_gap` (US market holidays from FRED VIXCLS dates): Indian sessions with no US session the night
+  before; is realised vol below the 09:20 VIX-implied move? Flies on those sessions (French & Roll 1986).
+- Trader pushed round10_cpr_width and risk pushed round10_realized_skew first; the quant versions were dropped, not duplicated.
+- Code `research/hunt/round10_quant.py` (fetch-cricket, cricket, usholiday, opt NAME); configs `configs/hunt/round10_dir_nifty.jsonl`
+  (8 directional cells, cricket) and the round-8 `round8_spill_nifty.jsonl` (usholiday).
 
 ## 7. Session routine
 1. `git fetch && git checkout claude/strategy-hunt && git pull`; restore data (section 2); build the engine.
