@@ -1,7 +1,7 @@
-# Strategy hunt handoff (rounds 1-9 + xaxis_9), updated 2026-12-14
+# Strategy hunt handoff (rounds 1-10 + xaxis_9), updated 2026-12-14
 
 Read this first in a fresh session. Branch: `claude/strategy-hunt` (repo mvignesh10000/stock_data). Full per-spec tables are in
-`results/hunt/LEADERBOARD.md` (Round 1 table, Round 2, Instagram, Round 3, 4, 5, 6, 7, 8, 9 sections); this file is the index and the how-to.
+`results/hunt/LEADERBOARD.md` (Round 1 table, Round 2, Instagram, Round 3, 4, 5, 6, 7, 8, 9, 10 sections); this file is the index and the how-to.
 Also read the repo `CLAUDE.md`. The user wants a **new cloud session after every 2 rounds**, with this file kept up to date before switching.
 
 ## 1. Goal and constraints (repeat in every task)
@@ -104,19 +104,31 @@ Round 9 (4 specs from the Quantinuous Substack review, spec commit 5118b16, list
 
 Lessons from this session: (1) the restore recipe works as written (about 25 min incl. the 4.2 GB debashis download); (2) always diff the engine binary against the merged branch (`cargo build --release` after merging new commits, else subcommands such as `europe-study` are missing); (3) when a hand-written simulator gives an implausible split (0 long trades), check the state machine before reading the numbers; (4) the only recurring pattern is a small positive long-side drift of 2-9 bps a trade in any trend signal on Nifty, far below the 12-15 bps option costs.
 
-## 6c. Round 10 quant specs (pushed 2026-12-14, not yet tested)
-Families already tested in rounds 1-9 (so round 10 avoids them): intraday trend / momentum (12:30 trend buy, ORB, SuperTrend,
+## 6c. Round 10 (run 2026-12-14, 8 specs; full tables in LEADERBOARD.md "Round 10"; result JSONs committed)
+**Nothing passed. No Tier 1, no Tier 2. All 8 specs failed their index-level gate; no option cell was run, no SPA needed.** Every
+round-10 script has a Part B / Step 2 / option stage that was never exercised on real data (written by the spec authors on made-up data only).
+Families already tested in rounds 1-9 (so round 10 avoided them): intraday trend / momentum (12:30 trend buy, ORB, SuperTrend,
 EMA regime, Donchian, gap-and-go, NR7 / NR4, turtle soup, RSI2, round levels, time dilation); premium selling and its gates
 (flies, half-fly, spreads, condors, straddles, strangles, calendars, settlement holds, time of day, term slope, VRP,
 skew / smirk, event crush, VIX runs, vol-managed, sector dispersion, US VIX spill); flows and positioning (PCR, OI, option
 volume, FII / client, dealer gamma, forward carry, synthetic lead); calendars (turn of month, pre-holiday, weekday, expiry
 cycle); cross-asset and lead-lag (US cue gap, Europe open, Bank Nifty, heavyweights, sectors); static arbitrage and pinning.
-- `round10_cricket_mood` (cricsheet.org India men's ODI / T20I results): loss -> next-session r_day; Edmans, Garcia & Norli JF 2007.
-- `round10_us_holiday_gap` (US market holidays from FRED VIXCLS dates): Indian sessions with no US session the night
-  before; is realised vol below the 09:20 VIX-implied move? Flies on those sessions (French & Roll 1986).
-- Trader pushed round10_cpr_width and risk pushed round10_realized_skew first; the quant versions were dropped, not duplicated.
-- Code `research/hunt/round10_quant.py` (fetch-cricket, cricket, usholiday, opt NAME); configs `configs/hunt/round10_dir_nifty.jsonl`
-  (8 directional cells, cricket) and the round-8 `round8_spill_nifty.jsonl` (usholiday).
+
+Risk (`research/hunt/round10_risk_study.py --vix-csv "<debashis dir>/INDIA VIX_minute.csv" --stocks <Kaggle stock dir>`, one run for all three; 8 s):
+- round10_volume_reversal: abnormal turnover of the 50 stocks (vs last 20 sessions), terciles from 2021-07..2024-12 (1,181 days). rev_hi / cont_lo arms, v_am -> r_pm (bar 8 bps) and v_day -> r_next_sess (bar 25 bps), |move| >= 30 bps. Best IS: cont_lo v_am +6.3 bps (t 1.53; OOS -5.0); cont_lo v_day +7.2 (t 1.46; OOS +7.6) with control -0.3. 0/4 arms. "Turnover does not condition Nifty reversal."
+- round10_vix_surprise: z = India VIX change net of the Nifty move (rolling 60-session beta), 2,919 days 2015-26. z_am -> r_pm spread IS +1.5 bps (t 0.39); z_day -> r_next_sess IS -1.8 (OOS +11.5 wrong sign); upup flag IS -5.3 (t -0.85). 0/3.
+- round10_realized_skew: rsk / rsj on 1-min Nifty returns, raw and net of the window's return (x_), 8 tests, 2,920 days. Best raw: rsj_am -> r_pm IS +11.3 bps (t 3.29) / OOS +4.7 (the morning-momentum effect from round 8; no trade for raw passes). x_ tests: IS +2.8 / +5.3 / +5.1 / +9.6 bps, t <= 1.55; the two day-signal x_ tests flip sign OOS (-18.3, -10.5). 0/4 x_.
+
+Trader (`research/hunt/round10_trader.py cpr|va|rvol`; cpr/va 2 s each; commands in LEADERBOARD):
+- round10_cpr_width: CPR width and close-location vs |move|/VIX-implied; narrow / wide minus middle |diff| <= 0.04 (bar 0.10); direction arm IS -0.4 bps. 0/6.
+- round10_value_area: 80 % rule on yesterday's value area; raw hit 54.5 % IS / 45.2 % OOS (not 80 %); excess hit over control +17.6 points IS (t 7.9) but mean F +2.2 bps IS (bar 10), -6.9 OOS. FAIL.
+- round10_open_volume: median first-hour relative volume of the stocks (2021-07..2026-06); high-minus-mid y IS +0.065 (t 1.54), OOS -0.01; OLS ln rvol t 1.84; reversal arm IS -4.2 bps. 0/3.
+
+Quant (`research/hunt/round10_quant.py fetch-cricket|cricket|usholiday|opt`; configs `configs/hunt/round10_dir_nifty.jsonl` unused):
+- round10_cricket_mood (cricsheet ODI + T20I, 107 India loss sessions after 2015): loss r_day IS +1.6 bps (t 0.21; gate <= -15, t <= -2), wrong sign; 2015-20 +13, 2021-24 -18, OOS +12.5. ICC losses r_day IS +26 (t 3.29, 14 sessions, wrong sign). FAIL, options not run.
+- round10_us_holiday_gap (FRED VIXCLS dates as the US calendar): nocue (no US session the night before) q diff IS -0.048 (t -1.60; gate -0.10, t <= -2.5), 2021-24 +0.026, OOS 5 sessions. FAIL, flies not run.
+
+Lessons from round 10: (1) all five trader/quant gates were data-only and ran in seconds once the restore was done; (2) specs arrive in batches from several specialists (risk first, then trader, then quant), so re-fetch the branch before declaring a round finished; (3) the pattern from round 9 holds: any signal built on morning direction or day shape carries 2-9 bps in-sample and fades OOS (rsj_am, value-area F, own momentum).
 
 ## 7. Session routine
 1. `git fetch && git checkout claude/strategy-hunt && git pull`; restore data (section 2); build the engine.
