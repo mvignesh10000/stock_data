@@ -101,7 +101,9 @@ pub fn run(
         if let Some(v) = crate::regime_study::straddle_seller_bps(n, t13, x, false) {
             push("nifty_short_straddle", v);
         }
+        // skip minutes with a missing (zero) price, which made the sum NaN in round 6
         let rv: f64 = (t13 + 1..n.spot.len())
+            .filter(|&m| n.spot[m].close > 0.0 && n.spot[m - 1].close > 0.0)
             .map(|m| {
                 ((n.spot[m].close / n.spot[m - 1].close) as f64)
                     .ln()

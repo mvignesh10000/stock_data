@@ -1,4 +1,4 @@
-# Rules specialist: handoff (rounds 1-6)
+# Rules specialist: handoff (rounds 1-7)
 
 For a fresh session picking up the exchange-rules line of the strategy hunt. Results and verdicts for every round
 live in results/hunt/LEADERBOARD.md; this file lists what the rules specialist built and where it stands.
@@ -12,7 +12,12 @@ worst day >= -3%, no week < -5%, neighbours positive, SPA p <= 0.10. Research on
 | 3 | round3_settle_nearmiss | risk_overlay.py `--from` | failed |
 | 4 | round4_synthetic_lead, round4_calendar_flows | strategy_api/src/lead.rs (`kind: lead`), `lead-study`, `calendar-study` | failed: options lead the index by about 1-2 bps, too small to buy |
 | 5 | round5_option_flow, round5_positioning_daily | strategy_api/src/flow.rs (`kind: flow`), `flow-study`, `pcr-study` | failed: OI flow moves the index 0.3-0.5 bps; PCR best bucket 8 bps vs 25 bps gate |
-| 6 | round6_rule_regimes, round6_cross_expiry | `regime-study`, `cross-study`, research/hunt/round6_cross_configs.py | not run yet |
+| 6 | round6_rule_regimes, round6_cross_expiry | `regime-study`, `cross-study`, research/hunt/round6_cross_configs.py | failed pre-checks: largest post-rule change +9.8 bps (t 1.73); SENSEX pin on NIFTY +4 bps (t 0.4) |
+| 7 | round7_static_arb | `arb-study` | not run yet |
+
+Round 7: buy structures whose price is below their no-arbitrage floor (long guts below width, flies at a credit,
+vertical spreads outside 0..width), fill at the next minute, costs and STT on exercise both ways. Fixed in round 7:
+`cross-study` skips zero prices, which had made the `nifty_rv` cell NaN in round 6.
 
 Round 6 in one line each:
 - rule_regimes: split NIFTY 2021-26 at 2024-11-20 and 2025-09-01 and test whether 0/1DTE seller points or trend
