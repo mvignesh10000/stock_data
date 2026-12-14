@@ -1,0 +1,64 @@
+{
+ "is_median_rv20": 11.15,
+ "threshold_rv20": 15.77,
+ "base": {
+  "is": {
+   "trades": 99,
+   "per_month_pct": 1.39,
+   "worst_day_pct": -2.78,
+   "worst_week_pct": -2.78,
+   "max_dd_pct": 24.36,
+   "peak_margin": 0,
+   "t": 1.27
+  },
+  "oos": {
+   "trades": 49,
+   "per_month_pct": 2.63,
+   "worst_day_pct": -2.93,
+   "worst_week_pct": -2.93,
+   "max_dd_pct": 16.86,
+   "peak_margin": 0,
+   "t": 1.69
+  }
+ },
+ "managed": {
+  "is": {
+   "trades": 76,
+   "per_month_pct": 1.08,
+   "worst_day_pct": -2.78,
+   "worst_week_pct": -2.78,
+   "max_dd_pct": 24.36,
+   "peak_margin": 0,
+   "t": 1.25
+  },
+  "oos": {
+   "trades": 38,
+   "per_month_pct": 2.81,
+   "worst_day_pct": -2.93,
+   "worst_week_pct": -2.93,
+   "max_dd_pct": 16.86,
+   "peak_margin": 0,
+   "t": 2.08
+  }
+ },
+ "inverse": {
+  "is": {
+   "trades": 20,
+   "per_month_pct": 0.31,
+   "worst_day_pct": -2.74,
+   "worst_week_pct": -2.74,
+   "max_dd_pct": 8.11,
+   "peak_margin": 0,
+   "t": 0.47
+  },
+  "oos": {
+   "trades": 11,
+   "per_month_pct": -0.18,
+   "worst_day_pct": -2.73,
+   "worst_week_pct": -2.73,
+   "max_dd_pct": 12.99,
+   "peak_margin": 0,
+   "t": -0.23
+  }
+ }
+}
