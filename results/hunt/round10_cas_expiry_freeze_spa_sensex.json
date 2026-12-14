@@ -1,0 +1,13 @@
+{
+ "configs": 8,
+ "days": 14,
+ "best": "fly_settle/exp/post",
+ "best_mean_per_day": -28.8,
+ "best_t": -0.16,
+ "reality_check_p": 1.0,
+ "spa_c_p": 1.0,
+ "best_trades": 14,
+ "best_sharpe_per_trade": -0.043,
+ "trades_needed_for_t2": null,
+ "extra_months_needed": null
+}

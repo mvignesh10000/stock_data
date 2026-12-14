@@ -1,0 +1,13 @@
+{
+ "configs": 12,
+ "days": 15,
+ "best": "condor1_settle/exp/post",
+ "best_mean_per_day": 684.4,
+ "best_t": 1.75,
+ "reality_check_p": 0.196,
+ "spa_c_p": 0.0618,
+ "best_trades": 15,
+ "best_sharpe_per_trade": 0.453,
+ "trades_needed_for_t2": 20,
+ "extra_months_needed": 1.2
+}
