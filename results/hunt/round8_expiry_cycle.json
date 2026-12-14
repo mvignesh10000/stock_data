@@ -1,0 +1,186 @@
+{
+ "monthly_expiries": 143,
+ "weekly_expiries": 310,
+ "cells": {
+  "monthly/T-1": {
+   "2015_2020/intraday": {
+    "n": 72,
+    "mean_bps": 0.69,
+    "other_bps": -7.89,
+    "excess_bps": 8.58,
+    "t": 0.75
+   },
+   "2015_2020/c2c": {
+    "n": 72,
+    "mean_bps": 8.94,
+    "other_bps": 0.29,
+    "excess_bps": 8.65,
+    "t": 0.66
+   },
+   "2021_on/intraday": {
+    "n": 71,
+    "mean_bps": -4.67,
+    "other_bps": 2.27,
+    "excess_bps": -6.94,
+    "t": -0.8
+   },
+   "2021_on/c2c": {
+    "n": 71,
+    "mean_bps": -3.02,
+    "other_bps": 7.9,
+    "excess_bps": -10.93,
+    "t": -1.06
+   }
+  },
+  "monthly/T": {
+   "2015_2020/intraday": {
+    "n": 72,
+    "mean_bps": 4.78,
+    "other_bps": -7.89,
+    "excess_bps": 12.66,
+    "t": 1.21
+   },
+   "2015_2020/c2c": {
+    "n": 72,
+    "mean_bps": 18.22,
+    "other_bps": 0.29,
+    "excess_bps": 17.93,
+    "t": 1.35
+   },
+   "2021_on/intraday": {
+    "n": 71,
+    "mean_bps": -6.05,
+    "other_bps": 2.27,
+    "excess_bps": -8.32,
+    "t": -0.91
+   },
+   "2021_on/c2c": {
+    "n": 71,
+    "mean_bps": 0.87,
+    "other_bps": 7.9,
+    "excess_bps": -7.03,
+    "t": -0.55
+   }
+  },
+  "monthly/T+1": {
+   "2015_2020/intraday": {
+    "n": 71,
+    "mean_bps": 5.25,
+    "other_bps": -7.89,
+    "excess_bps": 13.14,
+    "t": 1.36
+   },
+   "2015_2020/c2c": {
+    "n": 71,
+    "mean_bps": 15.92,
+    "other_bps": 0.29,
+    "excess_bps": 15.62,
+    "t": 1.15
+   },
+   "2021_on/intraday": {
+    "n": 72,
+    "mean_bps": 0.41,
+    "other_bps": 2.27,
+    "excess_bps": -1.85,
+    "t": -0.19
+   },
+   "2021_on/c2c": {
+    "n": 72,
+    "mean_bps": 16.72,
+    "other_bps": 7.9,
+    "excess_bps": 8.82,
+    "t": 0.67
+   }
+  },
+  "weekly/T-1": {
+   "2015_2020/intraday": {
+    "n": 76,
+    "mean_bps": -2.86,
+    "other_bps": -7.89,
+    "excess_bps": 5.02,
+    "t": 0.4
+   },
+   "2015_2020/c2c": {
+    "n": 76,
+    "mean_bps": 19.16,
+    "other_bps": 0.29,
+    "excess_bps": 18.86,
+    "t": 1.57
+   },
+   "2021_on/intraday": {
+    "n": 234,
+    "mean_bps": 1.33,
+    "other_bps": 2.27,
+    "excess_bps": -0.94,
+    "t": -0.18
+   },
+   "2021_on/c2c": {
+    "n": 234,
+    "mean_bps": 7.08,
+    "other_bps": 7.9,
+    "excess_bps": -0.83,
+    "t": -0.12
+   }
+  },
+  "weekly/T": {
+   "2015_2020/intraday": {
+    "n": 76,
+    "mean_bps": -3.19,
+    "other_bps": -7.89,
+    "excess_bps": 4.7,
+    "t": 0.38
+   },
+   "2015_2020/c2c": {
+    "n": 76,
+    "mean_bps": -7.0,
+    "other_bps": 0.29,
+    "excess_bps": -7.29,
+    "t": -0.42
+   },
+   "2021_on/intraday": {
+    "n": 234,
+    "mean_bps": -5.76,
+    "other_bps": 2.27,
+    "excess_bps": -8.03,
+    "t": -1.48
+   },
+   "2021_on/c2c": {
+    "n": 234,
+    "mean_bps": 1.48,
+    "other_bps": 7.9,
+    "excess_bps": -6.42,
+    "t": -0.97
+   }
+  },
+  "weekly/T+1": {
+   "2015_2020/intraday": {
+    "n": 76,
+    "mean_bps": 31.58,
+    "other_bps": -7.89,
+    "excess_bps": 39.46,
+    "t": 1.77
+   },
+   "2015_2020/c2c": {
+    "n": 76,
+    "mean_bps": 24.31,
+    "other_bps": 0.29,
+    "excess_bps": 24.01,
+    "t": 1.49
+   },
+   "2021_on/intraday": {
+    "n": 234,
+    "mean_bps": -7.16,
+    "other_bps": 2.27,
+    "excess_bps": -9.43,
+    "t": -1.82
+   },
+   "2021_on/c2c": {
+    "n": 234,
+    "mean_bps": -3.44,
+    "other_bps": 7.9,
+    "excess_bps": -11.34,
+    "t": -1.61
+   }
+  }
+ }
+}

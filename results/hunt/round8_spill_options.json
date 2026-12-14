@@ -1,0 +1,851 @@
+{
+ "spa_is": {
+  "cells": 36,
+  "is_days": 774,
+  "best": "R8S fly n6 sl2000 q5 tdte0",
+  "best_is_t": 0.99,
+  "spa_c_p": 0.7416666666666667
+ },
+ "cells": {
+  "R8S straddle sl1000 q5 all": {
+   "is": {
+    "trades": 140,
+    "per_month_pct": -2.35,
+    "worst_day_pct": -1.83,
+    "worst_week_pct": -4.09,
+    "max_dd_pct": 94.24,
+    "peak_margin": 0,
+    "t": -4.39
+   },
+   "oos": {
+    "trades": 93,
+    "per_month_pct": -0.89,
+    "worst_day_pct": -1.97,
+    "worst_week_pct": -4.79,
+    "max_dd_pct": 43.77,
+    "peak_margin": 0,
+    "t": -0.71
+   }
+  },
+  "R8S straddle sl1000 q5 tdte0": {
+   "is": {
+    "trades": 24,
+    "per_month_pct": -0.66,
+    "worst_day_pct": -1.58,
+    "worst_week_pct": -1.58,
+    "max_dd_pct": 24.73,
+    "peak_margin": 0,
+    "t": -5.62
+   },
+   "oos": {
+    "trades": 24,
+    "per_month_pct": 0.7,
+    "worst_day_pct": -1.64,
+    "worst_week_pct": -2.48,
+    "max_dd_pct": 14.5,
+    "peak_margin": 0,
+    "t": 0.67
+   }
+  },
+  "R8S straddle sl1000 q5 tdte1-4": {
+   "is": {
+    "trades": 116,
+    "per_month_pct": -1.69,
+    "worst_day_pct": -1.83,
+    "worst_week_pct": -4.09,
+    "max_dd_pct": 71.57,
+    "peak_margin": 0,
+    "t": -3.25
+   },
+   "oos": {
+    "trades": 69,
+    "per_month_pct": -1.59,
+    "worst_day_pct": -1.97,
+    "worst_week_pct": -3.82,
+    "max_dd_pct": 41.5,
+    "peak_margin": 0,
+    "t": -2.43
+   }
+  },
+  "R8S straddle sl1000 q1 all": {
+   "is": {
+    "trades": 123,
+    "per_month_pct": 0.2,
+    "worst_day_pct": -1.74,
+    "worst_week_pct": -4.81,
+    "max_dd_pct": 28.31,
+    "peak_margin": 0,
+    "t": 0.19
+   },
+   "oos": {
+    "trades": 85,
+    "per_month_pct": -1.97,
+    "worst_day_pct": -1.96,
+    "worst_week_pct": -3.82,
+    "max_dd_pct": 62.68,
+    "peak_margin": 0,
+    "t": -2.01
+   }
+  },
+  "R8S straddle sl1000 q1 tdte0": {
+   "is": {
+    "trades": 35,
+    "per_month_pct": 0.23,
+    "worst_day_pct": -1.57,
+    "worst_week_pct": -1.57,
+    "max_dd_pct": 17.9,
+    "peak_margin": 0,
+    "t": 0.3
+   },
+   "oos": {
+    "trades": 20,
+    "per_month_pct": -0.85,
+    "worst_day_pct": -1.96,
+    "worst_week_pct": -1.96,
+    "max_dd_pct": 18.81,
+    "peak_margin": 0,
+    "t": -3.65
+   }
+  },
+  "R8S straddle sl1000 q1 tdte1-4": {
+   "is": {
+    "trades": 88,
+    "per_month_pct": -0.03,
+    "worst_day_pct": -1.74,
+    "worst_week_pct": -4.34,
+    "max_dd_pct": 23.09,
+    "peak_margin": 0,
+    "t": -0.04
+   },
+   "oos": {
+    "trades": 65,
+    "per_month_pct": -1.12,
+    "worst_day_pct": -1.93,
+    "worst_week_pct": -3.78,
+    "max_dd_pct": 47.36,
+    "peak_margin": 0,
+    "t": -1.18
+   }
+  },
+  "R8S straddle sl1000 unconditional": {
+   "is": {
+    "trades": 769,
+    "per_month_pct": -3.66,
+    "worst_day_pct": -2.14,
+    "worst_week_pct": -7.57,
+    "max_dd_pct": 170.91,
+    "peak_margin": 0,
+    "t": -1.71
+   },
+   "oos": {
+    "trades": 456,
+    "per_month_pct": -8.32,
+    "worst_day_pct": -2.04,
+    "worst_week_pct": -7.09,
+    "max_dd_pct": 221.71,
+    "peak_margin": 0,
+    "t": -3.59
+   }
+  },
+  "R8S straddle sl1500 q5 all": {
+   "is": {
+    "trades": 140,
+    "per_month_pct": -2.33,
+    "worst_day_pct": -2.08,
+    "worst_week_pct": -5.65,
+    "max_dd_pct": 95.45,
+    "peak_margin": 0,
+    "t": -3.09
+   },
+   "oos": {
+    "trades": 93,
+    "per_month_pct": 0.89,
+    "worst_day_pct": -2.39,
+    "worst_week_pct": -5.97,
+    "max_dd_pct": 27.64,
+    "peak_margin": 0,
+    "t": 0.46
+   }
+  },
+  "R8S straddle sl1500 q5 tdte0": {
+   "is": {
+    "trades": 24,
+    "per_month_pct": -0.63,
+    "worst_day_pct": -1.98,
+    "worst_week_pct": -1.98,
+    "max_dd_pct": 24.29,
+    "peak_margin": 0,
+    "t": -1.96
+   },
+   "oos": {
+    "trades": 24,
+    "per_month_pct": 2.95,
+    "worst_day_pct": -2.39,
+    "worst_week_pct": -2.39,
+    "max_dd_pct": 8.95,
+    "peak_margin": 0,
+    "t": 1.73
+   }
+  },
+  "R8S straddle sl1500 q5 tdte1-4": {
+   "is": {
+    "trades": 116,
+    "per_month_pct": -1.7,
+    "worst_day_pct": -2.08,
+    "worst_week_pct": -5.65,
+    "max_dd_pct": 71.15,
+    "peak_margin": 0,
+    "t": -2.49
+   },
+   "oos": {
+    "trades": 69,
+    "per_month_pct": -2.06,
+    "worst_day_pct": -2.28,
+    "worst_week_pct": -5.54,
+    "max_dd_pct": 50.9,
+    "peak_margin": 0,
+    "t": -2.86
+   }
+  },
+  "R8S straddle sl1500 q1 all": {
+   "is": {
+    "trades": 123,
+    "per_month_pct": 0.28,
+    "worst_day_pct": -2.66,
+    "worst_week_pct": -6.07,
+    "max_dd_pct": 28.06,
+    "peak_margin": 0,
+    "t": 0.24
+   },
+   "oos": {
+    "trades": 85,
+    "per_month_pct": -2.2,
+    "worst_day_pct": -2.15,
+    "worst_week_pct": -5.32,
+    "max_dd_pct": 68.38,
+    "peak_margin": 0,
+    "t": -1.99
+   }
+  },
+  "R8S straddle sl1500 q1 tdte0": {
+   "is": {
+    "trades": 35,
+    "per_month_pct": 0.25,
+    "worst_day_pct": -2.07,
+    "worst_week_pct": -2.07,
+    "max_dd_pct": 17.64,
+    "peak_margin": 0,
+    "t": 0.31
+   },
+   "oos": {
+    "trades": 20,
+    "per_month_pct": -0.67,
+    "worst_day_pct": -2.15,
+    "worst_week_pct": -2.15,
+    "max_dd_pct": 17.57,
+    "peak_margin": 0,
+    "t": -1.49
+   }
+  },
+  "R8S straddle sl1500 q1 tdte1-4": {
+   "is": {
+    "trades": 88,
+    "per_month_pct": 0.03,
+    "worst_day_pct": -2.66,
+    "worst_week_pct": -5.38,
+    "max_dd_pct": 19.04,
+    "peak_margin": 0,
+    "t": 0.03
+   },
+   "oos": {
+    "trades": 65,
+    "per_month_pct": -1.53,
+    "worst_day_pct": -1.93,
+    "worst_week_pct": -5.32,
+    "max_dd_pct": 55.73,
+    "peak_margin": 0,
+    "t": -1.51
+   }
+  },
+  "R8S straddle sl1500 unconditional": {
+   "is": {
+    "trades": 769,
+    "per_month_pct": -4.1,
+    "worst_day_pct": -3.17,
+    "worst_week_pct": -11.56,
+    "max_dd_pct": 176.67,
+    "peak_margin": 0,
+    "t": -1.71
+   },
+   "oos": {
+    "trades": 456,
+    "per_month_pct": -6.84,
+    "worst_day_pct": -2.39,
+    "worst_week_pct": -9.41,
+    "max_dd_pct": 191.81,
+    "peak_margin": 0,
+    "t": -2.26
+   }
+  },
+  "R8S fly n4 sl1500 q5 all": {
+   "is": {
+    "trades": 139,
+    "per_month_pct": -1.2,
+    "worst_day_pct": -2.45,
+    "worst_week_pct": -3.63,
+    "max_dd_pct": 49.39,
+    "peak_margin": 135284,
+    "t": -2.52
+   },
+   "oos": {
+    "trades": 93,
+    "per_month_pct": -2.5,
+    "worst_day_pct": -2.98,
+    "worst_week_pct": -4.11,
+    "max_dd_pct": 58.71,
+    "peak_margin": 146607,
+    "t": -3.77
+   }
+  },
+  "R8S fly n4 sl1500 q5 tdte0": {
+   "is": {
+    "trades": 24,
+    "per_month_pct": 0.21,
+    "worst_day_pct": -2.45,
+    "worst_week_pct": -2.45,
+    "max_dd_pct": 12.92,
+    "peak_margin": 135284,
+    "t": 0.51
+   },
+   "oos": {
+    "trades": 24,
+    "per_month_pct": -0.95,
+    "worst_day_pct": -2.98,
+    "worst_week_pct": -3.83,
+    "max_dd_pct": 28.34,
+    "peak_margin": 146607,
+    "t": -1.57
+   }
+  },
+  "R8S fly n4 sl1500 q5 tdte1-4": {
+   "is": {
+    "trades": 115,
+    "per_month_pct": -1.41,
+    "worst_day_pct": -2.21,
+    "worst_week_pct": -2.59,
+    "max_dd_pct": 53.03,
+    "peak_margin": 78509,
+    "t": -6.56
+   },
+   "oos": {
+    "trades": 69,
+    "per_month_pct": -1.55,
+    "worst_day_pct": -2.14,
+    "worst_week_pct": -3.02,
+    "max_dd_pct": 36.64,
+    "peak_margin": 78632,
+    "t": -5.42
+   }
+  },
+  "R8S fly n4 sl1500 q1 all": {
+   "is": {
+    "trades": 123,
+    "per_month_pct": -0.91,
+    "worst_day_pct": -2.61,
+    "worst_week_pct": -3.73,
+    "max_dd_pct": 45.64,
+    "peak_margin": 160590,
+    "t": -1.89
+   },
+   "oos": {
+    "trades": 85,
+    "per_month_pct": -1.94,
+    "worst_day_pct": -2.41,
+    "worst_week_pct": -6.63,
+    "max_dd_pct": 42.87,
+    "peak_margin": 146735,
+    "t": -3.48
+   }
+  },
+  "R8S fly n4 sl1500 q1 tdte0": {
+   "is": {
+    "trades": 35,
+    "per_month_pct": 0.09,
+    "worst_day_pct": -2.61,
+    "worst_week_pct": -2.61,
+    "max_dd_pct": 23.6,
+    "peak_margin": 160590,
+    "t": 0.19
+   },
+   "oos": {
+    "trades": 20,
+    "per_month_pct": -0.54,
+    "worst_day_pct": -2.41,
+    "worst_week_pct": -2.41,
+    "max_dd_pct": 22.33,
+    "peak_margin": 146735,
+    "t": -1.16
+   }
+  },
+  "R8S fly n4 sl1500 q1 tdte1-4": {
+   "is": {
+    "trades": 88,
+    "per_month_pct": -1.0,
+    "worst_day_pct": -1.94,
+    "worst_week_pct": -1.98,
+    "max_dd_pct": 37.63,
+    "peak_margin": 77031,
+    "t": -5.24
+   },
+   "oos": {
+    "trades": 65,
+    "per_month_pct": -1.39,
+    "worst_day_pct": -2.11,
+    "worst_week_pct": -4.36,
+    "max_dd_pct": 30.85,
+    "peak_margin": 78915,
+    "t": -4.42
+   }
+  },
+  "R8S fly n4 sl1500 unconditional": {
+   "is": {
+    "trades": 768,
+    "per_month_pct": -7.28,
+    "worst_day_pct": -2.78,
+    "worst_week_pct": -7.16,
+    "max_dd_pct": 278.8,
+    "peak_margin": 160590,
+    "t": -6.71
+   },
+   "oos": {
+    "trades": 455,
+    "per_month_pct": -10.32,
+    "worst_day_pct": -2.98,
+    "worst_week_pct": -8.41,
+    "max_dd_pct": 228.57,
+    "peak_margin": 146884,
+    "t": -8.13
+   }
+  },
+  "R8S fly n4 sl2000 q5 all": {
+   "is": {
+    "trades": 139,
+    "per_month_pct": -1.2,
+    "worst_day_pct": -3.67,
+    "worst_week_pct": -4.83,
+    "max_dd_pct": 49.6,
+    "peak_margin": 135284,
+    "t": -2.37
+   },
+   "oos": {
+    "trades": 93,
+    "per_month_pct": -2.35,
+    "worst_day_pct": -2.98,
+    "worst_week_pct": -4.92,
+    "max_dd_pct": 57.44,
+    "peak_margin": 146607,
+    "t": -3.33
+   }
+  },
+  "R8S fly n4 sl2000 q5 tdte0": {
+   "is": {
+    "trades": 24,
+    "per_month_pct": 0.29,
+    "worst_day_pct": -2.78,
+    "worst_week_pct": -2.78,
+    "max_dd_pct": 11.25,
+    "peak_margin": 135284,
+    "t": 0.65
+   },
+   "oos": {
+    "trades": 24,
+    "per_month_pct": -0.75,
+    "worst_day_pct": -2.98,
+    "worst_week_pct": -3.7,
+    "max_dd_pct": 26.47,
+    "peak_margin": 146607,
+    "t": -1.16
+   }
+  },
+  "R8S fly n4 sl2000 q5 tdte1-4": {
+   "is": {
+    "trades": 115,
+    "per_month_pct": -1.49,
+    "worst_day_pct": -3.67,
+    "worst_week_pct": -2.77,
+    "max_dd_pct": 55.9,
+    "peak_margin": 78509,
+    "t": -5.94
+   },
+   "oos": {
+    "trades": 69,
+    "per_month_pct": -1.6,
+    "worst_day_pct": -2.47,
+    "worst_week_pct": -3.02,
+    "max_dd_pct": 37.75,
+    "peak_margin": 78632,
+    "t": -5.3
+   }
+  },
+  "R8S fly n4 sl2000 q1 all": {
+   "is": {
+    "trades": 123,
+    "per_month_pct": -1.24,
+    "worst_day_pct": -2.75,
+    "worst_week_pct": -4.94,
+    "max_dd_pct": 56.15,
+    "peak_margin": 160590,
+    "t": -2.4
+   },
+   "oos": {
+    "trades": 85,
+    "per_month_pct": -1.11,
+    "worst_day_pct": -2.6,
+    "worst_week_pct": -4.85,
+    "max_dd_pct": 29.19,
+    "peak_margin": 146735,
+    "t": -1.59
+   }
+  },
+  "R8S fly n4 sl2000 q1 tdte0": {
+   "is": {
+    "trades": 35,
+    "per_month_pct": -0.18,
+    "worst_day_pct": -2.75,
+    "worst_week_pct": -2.75,
+    "max_dd_pct": 31.78,
+    "peak_margin": 160590,
+    "t": -0.37
+   },
+   "oos": {
+    "trades": 20,
+    "per_month_pct": 0.39,
+    "worst_day_pct": -2.6,
+    "worst_week_pct": -2.6,
+    "max_dd_pct": 10.37,
+    "peak_margin": 146735,
+    "t": 0.65
+   }
+  },
+  "R8S fly n4 sl2000 q1 tdte1-4": {
+   "is": {
+    "trades": 88,
+    "per_month_pct": -1.07,
+    "worst_day_pct": -2.64,
+    "worst_week_pct": -2.64,
+    "max_dd_pct": 40.1,
+    "peak_margin": 77031,
+    "t": -5.12
+   },
+   "oos": {
+    "trades": 65,
+    "per_month_pct": -1.49,
+    "worst_day_pct": -2.55,
+    "worst_week_pct": -3.92,
+    "max_dd_pct": 33.09,
+    "peak_margin": 78915,
+    "t": -4.37
+   }
+  },
+  "R8S fly n4 sl2000 unconditional": {
+   "is": {
+    "trades": 768,
+    "per_month_pct": -7.41,
+    "worst_day_pct": -3.67,
+    "worst_week_pct": -7.9,
+    "max_dd_pct": 281.26,
+    "peak_margin": 160590,
+    "t": -6.36
+   },
+   "oos": {
+    "trades": 455,
+    "per_month_pct": -9.2,
+    "worst_day_pct": -2.98,
+    "worst_week_pct": -9.25,
+    "max_dd_pct": 203.6,
+    "peak_margin": 146884,
+    "t": -6.57
+   }
+  },
+  "R8S fly n6 sl1500 q5 all": {
+   "is": {
+    "trades": 139,
+    "per_month_pct": -0.67,
+    "worst_day_pct": -2.98,
+    "worst_week_pct": -3.98,
+    "max_dd_pct": 33.84,
+    "peak_margin": 141979,
+    "t": -1.17
+   },
+   "oos": {
+    "trades": 93,
+    "per_month_pct": -1.98,
+    "worst_day_pct": -3.13,
+    "worst_week_pct": -5.86,
+    "max_dd_pct": 53.7,
+    "peak_margin": 153302,
+    "t": -2.15
+   }
+  },
+  "R8S fly n6 sl1500 q5 tdte0": {
+   "is": {
+    "trades": 24,
+    "per_month_pct": 0.41,
+    "worst_day_pct": -2.98,
+    "worst_week_pct": -2.98,
+    "max_dd_pct": 12.44,
+    "peak_margin": 141979,
+    "t": 0.84
+   },
+   "oos": {
+    "trades": 24,
+    "per_month_pct": -0.27,
+    "worst_day_pct": -3.13,
+    "worst_week_pct": -3.2,
+    "max_dd_pct": 22.54,
+    "peak_margin": 153302,
+    "t": -0.33
+   }
+  },
+  "R8S fly n6 sl1500 q5 tdte1-4": {
+   "is": {
+    "trades": 115,
+    "per_month_pct": -1.09,
+    "worst_day_pct": -2.15,
+    "worst_week_pct": -3.98,
+    "max_dd_pct": 40.76,
+    "peak_margin": 85204,
+    "t": -3.73
+   },
+   "oos": {
+    "trades": 69,
+    "per_month_pct": -1.71,
+    "worst_day_pct": -2.18,
+    "worst_week_pct": -5.86,
+    "max_dd_pct": 42.19,
+    "peak_margin": 85327,
+    "t": -3.9
+   }
+  },
+  "R8S fly n6 sl1500 q1 all": {
+   "is": {
+    "trades": 122,
+    "per_month_pct": -1.06,
+    "worst_day_pct": -2.77,
+    "worst_week_pct": -4.58,
+    "max_dd_pct": 45.69,
+    "peak_margin": 83726,
+    "t": -1.9
+   },
+   "oos": {
+    "trades": 85,
+    "per_month_pct": -1.53,
+    "worst_day_pct": -3.08,
+    "worst_week_pct": -7.18,
+    "max_dd_pct": 35.28,
+    "peak_margin": 153430,
+    "t": -2.02
+   }
+  },
+  "R8S fly n6 sl1500 q1 tdte0": {
+   "is": {
+    "trades": 34,
+    "per_month_pct": 0.11,
+    "worst_day_pct": -2.77,
+    "worst_week_pct": -2.77,
+    "max_dd_pct": 21.88,
+    "peak_margin": 82618,
+    "t": 0.23
+   },
+   "oos": {
+    "trades": 20,
+    "per_month_pct": -0.33,
+    "worst_day_pct": -3.08,
+    "worst_week_pct": -3.08,
+    "max_dd_pct": 23.41,
+    "peak_margin": 153430,
+    "t": -0.56
+   }
+  },
+  "R8S fly n6 sl1500 q1 tdte1-4": {
+   "is": {
+    "trades": 88,
+    "per_month_pct": -1.17,
+    "worst_day_pct": -2.22,
+    "worst_week_pct": -3.93,
+    "max_dd_pct": 45.84,
+    "peak_margin": 83726,
+    "t": -3.9
+   },
+   "oos": {
+    "trades": 65,
+    "per_month_pct": -1.19,
+    "worst_day_pct": -2.82,
+    "worst_week_pct": -4.49,
+    "max_dd_pct": 26.37,
+    "peak_margin": 85610,
+    "t": -2.49
+   }
+  },
+  "R8S fly n6 sl1500 unconditional": {
+   "is": {
+    "trades": 767,
+    "per_month_pct": -6.65,
+    "worst_day_pct": -2.98,
+    "worst_week_pct": -8.57,
+    "max_dd_pct": 255.53,
+    "peak_margin": 145705,
+    "t": -5.16
+   },
+   "oos": {
+    "trades": 455,
+    "per_month_pct": -8.52,
+    "worst_day_pct": -3.13,
+    "worst_week_pct": -9.26,
+    "max_dd_pct": 195.11,
+    "peak_margin": 153579,
+    "t": -5.1
+   }
+  },
+  "R8S fly n6 sl2000 q5 all": {
+   "is": {
+    "trades": 139,
+    "per_month_pct": -0.56,
+    "worst_day_pct": -2.98,
+    "worst_week_pct": -5.1,
+    "max_dd_pct": 29.69,
+    "peak_margin": 141979,
+    "t": -0.93
+   },
+   "oos": {
+    "trades": 93,
+    "per_month_pct": -1.8,
+    "worst_day_pct": -3.13,
+    "worst_week_pct": -4.84,
+    "max_dd_pct": 54.18,
+    "peak_margin": 153302,
+    "t": -1.9
+   }
+  },
+  "R8S fly n6 sl2000 q5 tdte0": {
+   "is": {
+    "trades": 24,
+    "per_month_pct": 0.5,
+    "worst_day_pct": -2.98,
+    "worst_week_pct": -2.98,
+    "max_dd_pct": 10.48,
+    "peak_margin": 141979,
+    "t": 0.99
+   },
+   "oos": {
+    "trades": 24,
+    "per_month_pct": -0.29,
+    "worst_day_pct": -3.13,
+    "worst_week_pct": -3.61,
+    "max_dd_pct": 28.25,
+    "peak_margin": 153302,
+    "t": -0.33
+   }
+  },
+  "R8S fly n6 sl2000 q5 tdte1-4": {
+   "is": {
+    "trades": 115,
+    "per_month_pct": -1.06,
+    "worst_day_pct": -2.78,
+    "worst_week_pct": -5.1,
+    "max_dd_pct": 39.69,
+    "peak_margin": 85204,
+    "t": -3.31
+   },
+   "oos": {
+    "trades": 69,
+    "per_month_pct": -1.52,
+    "worst_day_pct": -2.72,
+    "worst_week_pct": -3.9,
+    "max_dd_pct": 37.96,
+    "peak_margin": 85327,
+    "t": -3.45
+   }
+  },
+  "R8S fly n6 sl2000 q1 all": {
+   "is": {
+    "trades": 122,
+    "per_month_pct": -1.24,
+    "worst_day_pct": -3.34,
+    "worst_week_pct": -5.58,
+    "max_dd_pct": 55.88,
+    "peak_margin": 83726,
+    "t": -2.09
+   },
+   "oos": {
+    "trades": 85,
+    "per_month_pct": -1.46,
+    "worst_day_pct": -3.08,
+    "worst_week_pct": -7.88,
+    "max_dd_pct": 37.64,
+    "peak_margin": 153430,
+    "t": -1.78
+   }
+  },
+  "R8S fly n6 sl2000 q1 tdte0": {
+   "is": {
+    "trades": 34,
+    "per_month_pct": -0.18,
+    "worst_day_pct": -3.34,
+    "worst_week_pct": -3.34,
+    "max_dd_pct": 30.08,
+    "peak_margin": 82618,
+    "t": -0.37
+   },
+   "oos": {
+    "trades": 20,
+    "per_month_pct": -0.23,
+    "worst_day_pct": -3.08,
+    "worst_week_pct": -3.08,
+    "max_dd_pct": 23.34,
+    "peak_margin": 153430,
+    "t": -0.35
+   }
+  },
+  "R8S fly n6 sl2000 q1 tdte1-4": {
+   "is": {
+    "trades": 88,
+    "per_month_pct": -1.06,
+    "worst_day_pct": -2.64,
+    "worst_week_pct": -3.31,
+    "max_dd_pct": 42.28,
+    "peak_margin": 83726,
+    "t": -3.33
+   },
+   "oos": {
+    "trades": 65,
+    "per_month_pct": -1.23,
+    "worst_day_pct": -2.82,
+    "worst_week_pct": -5.18,
+    "max_dd_pct": 27.13,
+    "peak_margin": 85610,
+    "t": -2.4
+   }
+  },
+  "R8S fly n6 sl2000 unconditional": {
+   "is": {
+    "trades": 767,
+    "per_month_pct": -6.81,
+    "worst_day_pct": -3.35,
+    "worst_week_pct": -10.07,
+    "max_dd_pct": 260.61,
+    "peak_margin": 145705,
+    "t": -4.87
+   },
+   "oos": {
+    "trades": 455,
+    "per_month_pct": -8.66,
+    "worst_day_pct": -3.32,
+    "worst_week_pct": -10.91,
+    "max_dd_pct": 196.82,
+    "peak_margin": 153579,
+    "t": -4.88
+   }
+  }
+ }
+}

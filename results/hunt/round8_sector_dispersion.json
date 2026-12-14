@@ -1,0 +1,108 @@
+{
+ "sectors": [
+  "AUTO",
+  "BANK",
+  "ENERGY",
+  "FIN",
+  "FMCG",
+  "INFRA",
+  "IT",
+  "MEDIA",
+  "METAL",
+  "PHARMA",
+  "PSUBANK",
+  "REALTY"
+ ],
+ "first": 20220103,
+ "last": 20260515,
+ "breadth_cuts": [
+  0.5833333333333334,
+  0.8333333333333334
+ ],
+ "disp_cuts": [
+  0.0046216397764443145,
+  0.006170212556880571
+ ],
+ "is": {
+  "days": 738,
+  "vol": {
+   "beta_lD": -0.00065,
+   "t_nw": -0.03,
+   "r2_with": 0.6758,
+   "r2_without": 0.6758
+  },
+  "breadth": {
+   "high_bps": {
+    "n": 270,
+    "mean": 1.29439,
+    "t": 0.37
+   },
+   "low_bps": {
+    "n": 247,
+    "mean": 0.19024,
+    "t": 0.08
+   },
+   "high_minus_low": {
+    "diff": 1.10415,
+    "t": 0.26,
+    "n": [
+     270,
+     247
+    ]
+   }
+  },
+  "breadth_tdte01": {
+   "high_minus_low": {
+    "diff": 9.95134,
+    "t": 1.71,
+    "n": [
+     128,
+     96
+    ]
+   }
+  }
+ },
+ "oos": {
+  "days": 338,
+  "vol": {
+   "beta_lD": -0.07693,
+   "t_nw": -1.7,
+   "r2_with": 0.5318,
+   "r2_without": 0.527
+  },
+  "breadth": {
+   "high_bps": {
+    "n": 147,
+    "mean": 3.15258,
+    "t": 0.93
+   },
+   "low_bps": {
+    "n": 104,
+    "mean": 5.78297,
+    "t": 1.44
+   },
+   "high_minus_low": {
+    "diff": -2.63038,
+    "t": -0.5,
+    "n": [
+     147,
+     104
+    ]
+   }
+  },
+  "breadth_tdte01": {
+   "high_minus_low": {
+    "diff": -9.19572,
+    "t": -1.1,
+    "n": [
+     58,
+     45
+    ]
+   }
+  }
+ },
+ "gate": {
+  "vol": false,
+  "breadth": false
+ }
+}
