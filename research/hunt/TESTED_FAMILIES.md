@@ -1,0 +1,108 @@
+# Tested factor families (closed list), as of round 9 + pre-hunt rounds
+
+Written 2026-12-14 for round 10. Before writing a new spec, check its signal against this list. If the signal is a
+re-parameterisation of a family below (new threshold, new time, new instrument for the same signal), it is **not new**.
+Sources: `research/hunt/HANDOFF.md`, `results/hunt/LEADERBOARD.md`, `EXPERIMENT_LOG.md` (pre-hunt rounds 5-14),
+and the user's other channel (ai_trader repo, `claude/strategy-discovery-v2`). "IS"/"OOS" as in HANDOFF section 1.
+
+Standing lesson (rounds 9-11 pre-hunt, round 8-9 hunt): any trend/drift signal on Nifty gives 2-9 bps a trade gross,
+against ~12-15 bps of option friction. Unconditional intraday option selling outside expiry day earns about its cost.
+A new idea is only worth testing if it plausibly moves **more than ~15 bps a trade** or **times volatility selling**.
+
+## A. Option-selling structures (unconditional or lightly filtered)
+| Family | Where tested | Verdict |
+|---|---|---|
+| Expiry-day iron fly / straddle (Strategy B), wings by strikes or premium, leg SL, overall SL, re-entry | pre-hunt v5-v8, R5-R8, round 1 risk_fly_capital | weak, period-dependent; needs Rs 1.4-2L margin |
+| One-sided expiry-day credit spread (half-fly), side rules, lift, capped, two expiries (NIFTY+SENSEX) | round 1 risk_halffly(_pick), round 2 halffly_robust/lift/side_rule/two_expiry, round 3 capped_spread | near miss, day limit breached |
+| Expiry-day OTM put skew spread | round 1 quant_expiry_put_skew | fail (CE control better) |
+| Day-before-expiry fly/condor, DTE1-4 straddles, afternoon theta | round 2 1dte_fly, pre-hunt v6/v7 H2, R10 | fail |
+| Every-day intraday straddle/strangle with wings | pre-hunt R10 | fail (PF 0.57-0.89) |
+| Overnight weekly fly (Strategy W), T-2..T-4 | pre-hunt R12 | live candidate elsewhere, Rs 1.1L margin |
+| Weekend / holiday fly | round 1 quant_nontrading_fly | fail |
+| Monthly 15-delta strangle with adjustments | round 2 monthly_strangle | fail (margin) |
+| Hold to settlement average / settlement-window mispricing (avg, lag, mom, pin, settle_study, settle_nearmiss) | rules_* round 1, round 2 settle_hold, round 3 settle_nearmiss | ~0 %/mo, proxy unverified |
+| Calendar spreads (expiry-day, front-week vs next) | pre-hunt R7, round 7 calendar | fail badly |
+| Static no-arbitrage violations (flies, verticals, guts) | round 7 static_arb | fail |
+| Trailing / hedged straddles, ufly, delta condor | round 1 trader_* | fail |
+| Pre-expiry short near trend, expiry-day staggered ATM straddle, red-day call spread (ai_trader repo) | other channel | small samples, paper only |
+
+## B. Volatility-timing signals for sellers/buyers
+| Family | Where tested | Verdict |
+|---|---|---|
+| India VIX level / regime (sell low-mid VIX, buy high VIX), VIX floor | pre-hunt v8, R6 VIX filter | unstable / mild filter only |
+| IV vs realised (priced vs realised, IV/RV5, IV rank) | round 2 priced_vs_realised, pre-hunt R9/R10 | fail |
+| Realised-vol managed sizing (rv20 filter) | round 7 vol_managed | harmless filter, not an edge |
+| India VIX runs (fade 3-day runs) | round 6 vix_runs | fail |
+| Weekly IV term slope | round 4 term_slope | fail |
+| Event IV crush (FOMC, RBI, budget, India events) | round 4 event_crush | fail |
+| US VIX change -> India realised/implied ratio (us_vol_spill) | round 8 | index gate passed, options fail |
+| Straddle-return momentum (same window next day) | round 5 straddle_momentum | fail |
+| Time-of-day windows for straddle buy/sell | round 5 time_of_day, intraday_long_vol | fail |
+| Narrow-range days NR4/NR7/inside day -> expansion | round 6 nr_expansion | fail |
+| Morning sector dispersion -> afternoon vol | round 8 sector_dispersion | fail |
+| Dealer gamma exposure (GEX from OI) | round 4 dealer_gamma | fail |
+| Trend vs whipsaw day type (descriptive) | pre-hunt R8 | descriptive only |
+
+## C. Directional index signals (any instrument)
+| Family | Where tested | Verdict |
+|---|---|---|
+| Opening-range breakout (futures, options, 30-min ORB sell, gap days) | pre-hunt R10/R11, v8 G, round 9 orb_sell | fail after costs |
+| Morning trend -> afternoon (09:20->12:00/12:30 continuation, 12:30 expiry-day trend buy) | pre-hunt R14, rounds 1-3, round 7 | the one near miss (t 1.7-2.1) |
+| Overnight momentum (day move -> next open), trend filter (Strategy M), overnight drift vs carry | pre-hunt R13/R14, ai_trader overnight follow | real but needs margin |
+| Gap follow / gap fade (raw and US-residual) | pre-hunt R11/R14, round 7 us_cue_gap, round 2 why_failed (Gap-and-Go) | fail |
+| Moving-average / EMA crossovers, EMA100/200 regime | pre-hunt R11, round 9 ema100_regime | fail |
+| SuperTrend / SAR (intraday, weekly+daily, ADX filter) | round 2 sar_spread, round 9 dual_st_adx, dual_st_daily | fail |
+| Donchian / Turtle breakout, Turtle Soup failed breakout | round 4 swing_trend, round 6 turtle_soup | fail |
+| RSI(2) dip, generic mean reversion | round 4 rsi2_dip, pre-hunt R11 MR | fail |
+| Round-number levels (100/500) bounce/break | round 6 round_levels | fail |
+| Session drift (open-to-close put), intraday drift | round 5 intraday_drift | fail |
+| Time Dilation candle count (Instagram) | xaxis_9 | fail |
+| Rule-change regimes (SEBI 2024-25) | round 6 rule_regimes | fail |
+| Expiry cycle (T-1 dip, T+1 bounce), cross-expiry SENSEX day | round 8 expiry_cycle, round 6 cross_expiry | fail |
+| Turn of month, SIP/salary flows, pre-holiday | round 4 calendar_flows, flow_calendar, turn_of_month | fail after costs |
+| European open timing | round 8 europe_open | fail |
+
+## D. Positioning, flow and cross-market leads
+| Family | Where tested | Verdict |
+|---|---|---|
+| Participant-wise OI (FII, client futures crowding) | round 5 fii_positioning, client_crowding, positioning_daily | fail (data ends 2023-04) |
+| Put-call ratio (EOD, intraday, OI and volume) | round 5 positioning_daily, option_flow, pre-hunt R10 filters | fail |
+| Intraday option buying/writing flow (OI change, volume) | round 5 option_flow | fail |
+| Max-OI strike pin, OI walls, max pain | rules_pin_credit, pre-hunt R9/R10 | fail |
+| Option smile shape (risk reversal, put smirk; level, change, intraday change) | round 6 smirk_signal | closest t 2.26, fail |
+| Option-implied forward carry / put-call parity basis | round 8 carry_sentiment | fail |
+| Options leading the index (synthetic lead) | round 4 synthetic_lead | fail |
+| S&P 500 overnight return -> gap; US VIX -> India vol | round 7 us_cue_gap, round 8 us_vol_spill | fail |
+| Bank Nifty residual lead | round 8 bank_lead | fail |
+| Heavyweight stocks lead / divergence | round 8 heavyweight_lead | fail |
+| Sector breadth as trend filter | round 8 sector_dispersion | fail |
+
+## Round 10 specs (pushed 2026-12-14, not yet run): check new ideas against these too
+| Spec | Family | Closest closed idea |
+|---|---|---|
+| round10_cpr_width (trader) | Central Pivot Range width = where yesterday closed inside its range | nr_expansion |
+| round10_value_area (trader) | Market Profile 80 % rule, yesterday's value area | gap fade, round_levels |
+| round10_open_volume (trader) | first-hour Nifty 50 stock volume -> rest-of-day move size | sector_dispersion |
+| round10_volume_reversal (risk) | index moves on heavy stock turnover reverse | rsi2_dip, turtle_soup |
+| round10_vix_surprise (risk) | India VIX change not explained by the Nifty move -> direction | vix_runs, smirk_signal |
+| round10_realized_skew (risk) | realised skewness / signed semivariance -> direction | trend family |
+| round10_scout_jump_iv_drift (scout) | IV path in the minutes after a price jump, and after an IV-only shock | vix_runs, time_of_day |
+| round10_scout_realized_shape (scout) | down vs up semivariance, jump share -> next-day realised over implied (size only) | priced_vs_realised, IV/RV5 |
+| round10_scout_path_efficiency (scout) | straightness of the morning path (efficiency ratio, variance ratio) -> afternoon whipsaw | morning trend, dealer_gamma |
+| round10_scout_indicator_zoo (scout) | 80 textbook rules (MACD, Bollinger, Stochastic, CCI, Ichimoku, candlesticks ...) under FDR/SPA | EMA, SuperTrend, RSI2 |
+
+## Looked at in round 10 and not specced (with the reason)
+- MSCI / FTSE / Nifty rebalance days: about 4-8 events a year, so about 40-80 since 2015 (too few for t 2.5), and NSE's
+  closing auction session started in August 2026, which changes the last-30-minute mechanics the idea relies on.
+- FII/DII provisional cash flows: free history found only for 2018-2024 (Mendeley "Institutional and Daily Returns (NSE)",
+  CC BY 4.0); published after the close, and positioning in futures (a near relative) already failed in round 5.
+- Google search "fear" index (Da, Engelberg & Gao 2015 FEARS): daily Google Trends history for India has to be stitched
+  from short windows and the API often refuses cloud requests, so the data step is unreliable.
+- Monday reversal (fade Friday's move on Monday): source figures are "illustrative, not tested"; weekday is tied to tdte
+  since weekly expiry is on a fixed day, which the tdte work already covers.
+- USD/INR, crude, bond yields: only daily FRED series are free (the INR rate is a New York noon rate), and the residual
+  gap idea with S&P 500 already failed in round 7 (us_cue_gap).
+- Asian session leads (Nikkei, Hang Seng intraday): no free intraday history found.
+- Scout drafts dropped because the trader and risk specialists pushed the same idea first: CPR width (= round10_cpr_width),
+  VIX residual (= round10_vix_surprise; the scout's extra "next-day IV mean reversion" target could be added there as a
+  report arm), cash-market volume surprise / VPIN (= round10_open_volume and round10_volume_reversal).
