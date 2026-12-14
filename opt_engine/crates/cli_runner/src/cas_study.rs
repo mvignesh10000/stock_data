@@ -15,7 +15,7 @@
 
 use core_types::TradingDayData;
 use serde_json::{json, Value};
-use std::collections::{BTreeMap, BTreeSet};
+use std::collections::{BTreeMap, BTreeSet, HashMap};
 use strategy_api::algotest::hhmm_to_idx;
 use strategy_api::MarketView;
 
@@ -39,10 +39,86 @@ fn step(day: &TradingDayData, k: u32, n: i64) -> Option<u32> {
     (s > 0 && day.strike_index(s as u32).is_some()).then_some(s as u32)
 }
 
-/// The synthetic ATM strike at minute m and its two neighbours.
+/// Listed strike spacing around k in cache steps: a SENSEX cache built with --step 50 has quotes only every 100 points.
+fn mult(day: &TradingDayData, k: u32, m: usize) -> i64 {
+    (1..=4)
+        .find(|&j| {
+            [j, -j].iter().any(|&n| {
+                step(day, k, n).is_some_and(|s| {
+                    px(day, s, true, m).is_some() || px(day, s, false, m).is_some()
+                })
+            })
+        })
+        .unwrap_or(1)
+}
+
+/// The synthetic ATM strike at minute m and its two listed neighbours.
 pub(crate) fn synth_strikes(day: &TradingDayData, m: usize) -> Vec<u32> {
     let k = MarketView::new(day, m).atm_by_synthetic();
-    (-1..=1).filter_map(|n| step(day, k, n)).collect()
+    let j = mult(day, k, m);
+    (-1..=1).filter_map(|n| step(day, k, n * j)).collect()
+}
+
+/// Official closes from a CSV of `date,close` lines (YYYYMMDD or YYYY-MM-DD); other lines are skipped.
+pub fn read_official(path: Option<&str>) -> HashMap<u32, f64> {
+    let Some(p) = path else { return HashMap::new() };
+    std::fs::read_to_string(p)
+        .expect("read --official")
+        .lines()
+        .filter_map(|l| {
+            let mut it = l.split(',');
+            let d = it.next()?.trim().replace('-', "").parse::<u32>().ok()?;
+            let c = it.next()?.trim().parse::<f64>().ok()?;
+            Some((d, c))
+        })
+        .collect()
+}
+
+/// Slope of y on x with a Newey-West t (Bartlett, `lag`), and the top-minus-bottom quintile mean of y with a Welch t.
+fn rev_stat(xy: &[(f64, f64)], lag: usize) -> Value {
+    let n = xy.len();
+    if n < 3 {
+        return json!({"n": n});
+    }
+    let nf = n as f64;
+    let (mx, my) = (
+        xy.iter().map(|p| p.0).sum::<f64>() / nf,
+        xy.iter().map(|p| p.1).sum::<f64>() / nf,
+    );
+    let sxx: f64 = xy.iter().map(|p| (p.0 - mx).powi(2)).sum();
+    let b = xy.iter().map(|p| (p.0 - mx) * (p.1 - my)).sum::<f64>() / sxx;
+    let u: Vec<f64> = xy
+        .iter()
+        .map(|p| (p.0 - mx) * ((p.1 - my) - b * (p.0 - mx)))
+        .collect();
+    let mut sv: f64 = u.iter().map(|v| v * v).sum();
+    for l in 1..=lag.min(n - 1) {
+        let w = 1.0 - l as f64 / (lag as f64 + 1.0);
+        sv += 2.0 * w * (l..n).map(|t| u[t] * u[t - l]).sum::<f64>();
+    }
+    let t_nw = if sv > 0.0 { b / (sv.sqrt() / sxx) } else { 0.0 };
+    let mut s = xy.to_vec();
+    s.sort_by(|a, b| a.0.total_cmp(&b.0));
+    let q = (n / 5).max(1);
+    let lo: Vec<f64> = s[..q].iter().map(|p| p.1).collect();
+    let hi: Vec<f64> = s[n - q..].iter().map(|p| p.1).collect();
+    let mv = |v: &[f64]| {
+        let k = v.len() as f64;
+        let m = v.iter().sum::<f64>() / k;
+        (
+            k,
+            m,
+            if k > 1.0 {
+                v.iter().map(|x| (x - m).powi(2)).sum::<f64>() / (k - 1.0)
+            } else {
+                0.0
+            },
+        )
+    };
+    let ((nh, mh, vh), (nl, ml, vl)) = (mv(&hi), mv(&lo));
+    let se = (vh / nh + vl / nl).sqrt();
+    let r = |v: f64| (v * 100.0).round() / 100.0;
+    json!({"n": n, "beta": r(b), "t_nw": r(t_nw), "q5_minus_q1_bps": r(mh - ml), "t_q": r(if se > 0.0 { (mh - ml) / se } else { 0.0 })})
 }
 
 /// Synthetic index at minute m: median of K + C - P over `ks`.
@@ -188,6 +264,7 @@ pub fn run(
     lot: f64,
     sp: f64,
     daily_out: Option<&str>,
+    official: &HashMap<u32, f64>,
 ) -> Value {
     let (e14, e16, x29) = (
         hhmm_to_idx("15:14"),
@@ -213,10 +290,16 @@ pub fn run(
     let mut acc: BTreeMap<String, Vec<(u32, f64)>> = BTreeMap::new();
     let mut daily: BTreeMap<String, Vec<(u32, f64, f64)>> = BTreeMap::new();
     let mut frozen: BTreeMap<&str, (f64, f64)> = BTreeMap::new();
-    for d in days {
-        let rg = regs(d.trade_date);
+    // Reversal rows: (index in days, regime, auction move in bps, close C).
+    let mut rows: Vec<(usize, &'static str, f64, f64)> = vec![];
+    for (i, d) in days.iter().enumerate() {
+        let mut rg = regs(d.trade_date);
         if rg.is_empty() || d.spot.len() <= x29 {
             continue;
+        }
+        let is_frozen = d.spot[x29].close == d.spot[e16].close;
+        if rg[0] == "post" {
+            rg.push(if is_frozen { "post_fz" } else { "post_lv" });
         }
         let g = if d.tdte == 0 { "exp" } else { "non" };
         let mut put = |name: String, v: f64, risk: Option<f64>| {
@@ -236,16 +319,25 @@ pub fn run(
         let ks = synth_strikes(d, e14);
         if let (Some(a), Some(b)) = (synth(d, &ks, e14), synth(d, &ks, x29)) {
             put("auction_bps".into(), (b / a - 1.0) * 1e4, None);
+            let s14 = d.spot[e14].close as f64;
+            let c = official.get(&d.trade_date).copied().unwrap_or(s14 + b - a);
+            rows.push((
+                i,
+                if rg[0] == "pre" { "pre" } else { "post" },
+                (c / s14 - 1.0) * 1e4,
+                c,
+            ));
         }
         for r in &rg {
             let f = frozen.entry(r).or_default();
             f.1 += 1.0;
-            if d.spot[x29].close == d.spot[e16].close {
+            if is_frozen {
                 f.0 += 1.0;
             }
         }
         let k = MarketView::new(d, e14).atm_by_synthetic();
-        let w2 = |n: i64| step(d, k, n);
+        let mk = mult(d, k, e14);
+        let w2 = |n: i64| step(d, k, n * mk);
         let mut drift: Vec<(&str, Vec<Leg>)> = vec![
             ("call_buy", vec![(k, true, 1)]),
             ("put_buy", vec![(k, false, 1)]),
@@ -260,7 +352,8 @@ pub fn run(
             }
         }
         let kf = MarketView::new(d, e16).atm_by_synthetic();
-        let s = |n: i64| step(d, kf, n);
+        let mf = mult(d, kf, e16);
+        let s = |n: i64| step(d, kf, n * mf);
         let mut freeze: Vec<(&str, Vec<Leg>)> = vec![];
         if let (Some(h2), Some(l2)) = (s(2), s(-2)) {
             freeze.push((
@@ -285,7 +378,11 @@ pub fn run(
             ));
         }
         let settle = if d.tdte == 0 {
-            synth(d, &synth_strikes(d, e16), x29)
+            let proxy = synth(d, &synth_strikes(d, e16), x29);
+            if let (Some(p), Some(o)) = (proxy, official.get(&d.trade_date)) {
+                put("proxy_err_bps".into(), (p / o - 1.0) * 1e4, None);
+            }
+            official.get(&d.trade_date).copied().or(proxy)
         } else {
             None
         };
@@ -310,17 +407,39 @@ pub fn run(
             .collect();
         std::fs::write(p, serde_json::to_string(&m).unwrap()).expect("write daily-out");
     }
-    let cells: BTreeMap<&String, Value> = acc
+    let mut cells: BTreeMap<String, Value> = acc
         .iter()
-        .map(|(k, v)| (k, stat(v, !k.starts_with("auction"))))
+        .map(|(k, v)| {
+            (
+                k.clone(),
+                stat(v, !k.starts_with("auction") && !k.starts_with("proxy")),
+            )
+        })
         .collect();
+    // Does the close's auction (or closing-window) move reverse? y = index at 15:14 h sessions later over C, in bps.
+    for h in [1usize, 3] {
+        for tag in ["pre", "post"] {
+            let xy: Vec<(f64, f64)> = rows
+                .iter()
+                .filter(|r| r.1 == tag && r.0 + h < days.len() && days[r.0 + h].spot.len() > e14)
+                .map(|r| {
+                    (
+                        r.2,
+                        ((days[r.0 + h].spot[e14].close as f64) / r.3).ln() * 1e4,
+                    )
+                })
+                .collect();
+            cells.insert(format!("rev_h{}/{}", h, tag), rev_stat(&xy, h));
+        }
+    }
     let fz: BTreeMap<&str, f64> = frozen
         .iter()
         .map(|(k, v)| (*k, (v.0 / v.1 * 100.0).round() / 100.0))
         .collect();
     json!({"status": "SUCCESS", "cas_start": CAS, "ctrl_from": ctrl_from, "half": half, "lot": lot, "slip": sp,
            "first_cas_sessions": first_post, "frozen_share": fz,
-           "note": "auction_bps: 15:14 -> 15:29 synthetic index move in bps (mean is bps); every other cell is ₹ per lot after slippage and costs. drift arms 15:14 -> 15:29; freeze arms entered 15:16. Cell = arm/group/regime.",
+           "official_closes": official.len(),
+           "note": "auction_bps: 15:14 -> 15:29 synthetic index move in bps; proxy_err_bps: 15:29 synthetic minus official close on expiry days, bps; rev_h{1,3}: x = close C (official, else 15:14 index + auction move) over the 15:14 index, y = 15:14 index h sessions later over C, both bps (beta, Newey-West t, top-minus-bottom quintile of x); every other cell is ₹ per lot after slippage and costs. drift arms 15:14 -> 15:29; freeze arms entered 15:16, settled at the official close when given. Regimes add post_fz / post_lv (printed index frozen or not 15:16-15:29). Cell = arm/group/regime.",
            "cells": cells})
 }
 
@@ -400,7 +519,8 @@ pub(crate) mod tests {
             )
         };
         let days = vec![day(20260803, 1), day(20260804, 0)];
-        let r = run(&days, 20250101, 20261001, 65.0, 0.0, None);
+        let off: HashMap<u32, f64> = [(20260804, 26060.0)].into_iter().collect();
+        let r = run(&days, 20250101, 20261001, 65.0, 0.0, None, &off);
         let c = &r["cells"];
         assert_eq!(c["auction_bps/non/post"]["mean"], 23.08);
         assert_eq!(c["call_buy/non/post"]["mean"], 3068.18);
@@ -408,8 +528,36 @@ pub(crate) mod tests {
         // Bought instead: +1,300 less 80 brokerage, 65 x (0.0006 x 80 + 0.0015 x 20) = 5.07 and STT on the
         // exercised 26000 call, 65 x 0.0015 x 60 = 5.85, so ₹1,209.08.
         assert_eq!(c["long_fly_settle/exp/post"]["mean"], 1209.08);
+        assert_eq!(c["proxy_err_bps/exp/post"]["mean"], 0.0);
+        assert_eq!(c["fly_settle/exp/post_fz"]["n"], 1.0);
         assert_eq!(r["frozen_share"]["post"], 1.0);
         assert!(c["fly_settle/non/post"].is_null());
         assert_eq!(c["call_buy/non/post_x1w"]["n"], Value::Null);
+    }
+
+    /// Four CAS sessions; the options price an auction rise of 60 points on the second and fourth, and the next
+    /// session's 15:14 index is back at 26000: x = +23.08 bps, y = ln(26000 / 26060) = -23.05 bps, so beta = -1.
+    #[test]
+    fn auction_move_reverses() {
+        let x = hhmm_to_idx("15:29");
+        let day = |d: u32, j: f32| {
+            chain(
+                d,
+                1,
+                |_| 26000.0,
+                move |m| if m >= x { 26000.0 + j } else { 26000.0 },
+            )
+        };
+        let days = vec![
+            day(20260803, 0.0),
+            day(20260804, 60.0),
+            day(20260805, 0.0),
+            day(20260806, 60.0),
+        ];
+        let r = run(&days, 20250101, 20261001, 65.0, 0.0, None, &HashMap::new());
+        let c = &r["cells"]["rev_h1/post"];
+        assert_eq!(c["n"], 3);
+        assert_eq!(c["beta"], -1.0);
+        assert_eq!(c["q5_minus_q1_bps"], -23.05);
     }
 }

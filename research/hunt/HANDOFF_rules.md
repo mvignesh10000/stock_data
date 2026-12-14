@@ -15,7 +15,8 @@ worst day >= -3%, no week < -5%, neighbours positive, SPA p <= 0.10. Research on
 | 6 | round6_rule_regimes, round6_cross_expiry | `regime-study`, `cross-study`, research/hunt/round6_cross_configs.py | failed pre-checks: largest post-rule change +9.8 bps (t 1.73); SENSEX pin on NIFTY +4 bps (t 0.4) |
 | 7 | round7_static_arb | `arb-study` | failed: all 19 cells lose; mispricings persist one minute only 0-36 % of the time (gate 50 %) |
 | 8 | round8_europe_open, round8_expiry_cycle | `europe-study`, round8_europe_configs.py, round8_expiry_cycle.py | failed: vol shift t 1.87; monthly T+1 +13.1 bps (t 1.36) |
-| 10 | round10_cas_auction_drift, round10_cas_expiry_freeze, round10_rebalance_close | `cas-study`, `rebal-study` | not run yet |
+| 10 | round10_cas_auction_drift, round10_cas_expiry_freeze, round10_rebalance_close | `cas-study`, `rebal-study` | failed; only NIFTY 15:16 expiry condor held to settle positive (+₹684/trade, t 1.75, n 15, SPA p 0.062) |
+| 12 | round12_cas_condor_confirm, round12_auction_impact_reversal | `cas-study` (adds `--official`, real strike spacing, post_fz/post_lv, `rev_h1`/`rev_h3`) | not run yet |
 
 Round 10: NSE and BSE moved F&O stocks to a closing auction on 3 Aug 2026 (continuous trading stops 15:15, auction
 close about 15:28-15:30, F&O trades to 15:40, settlement on the auction price). cas_auction_drift asks whether the
@@ -42,3 +43,8 @@ Round 6 in one line each:
 Data: data/cache/nifty_5y.bin (NIFTY 1-min, 2021-11 to 2026-11), data/cache/sensex_upx.bin (from 2025-09).
 nsearchives.nseindia.com is blocked from the cloud sessions; the Kaggle participant-OI copy ends 2023-04.
 Every study is a subcommand of opt_engine (crates/cli_runner/src/main.rs lists the usage lines); each has a unit test.
+
+Round 12: cas_condor_confirm re-tests the round 10 condor near-miss with the official close as settlement, real
+100-point SENSEX strikes (the round 10 SENSEX cache is on a 50 grid, so its 1-step strikes did not exist) and a
+frozen/live split; one pre-registered arm, no new parameters. auction_impact_reversal asks whether the close-window
+push (15:14 to close) reverses over 1 and 3 sessions (Jegadeesh and Wu 2022, US closing auctions); index gate first.

@@ -11,7 +11,7 @@
 //!   opt_engine regime-study --cache FILE [--date-from N] [--date-to N] [--settle]
 //!   opt_engine cross-study --cache NIFTY.bin --sensex-cache SENSEX.bin [--split N] [--pin-bps 15] [--dates-out DATES.json]
 //!   opt_engine arb-study --cache FILE [--date-from N] [--date-to N] [--split N] [--lot 65] [--from-time 09:20] [--to-time 15:10] [--n-steps 10] [--max-w 4] [--min-edge 1] [--max-per-day 3] [--slip 0.005] [--daily-out DAILY.json]
-//!   opt_engine cas-study --cache FILE [--date-from N] [--date-to N] [--ctrl-from 20250101] [--half 20261001] [--lot 65] [--slip 0.005] [--daily-out DAILY.json]
+//!   opt_engine cas-study --cache FILE [--date-from N] [--date-to N] [--ctrl-from 20250101] [--half 20261001] [--lot 65] [--slip 0.005] [--daily-out DAILY.json] [--official CLOSES.csv]
 //!   opt_engine rebal-study --cache FILE [--date-from N] [--date-to N] [--split 20250101] [--lot 65] [--slip 0.005] [--events EVENTS.json]
 //!   opt_engine europe-study --cache FILE [--date-from N] [--date-to N] [--split N] [--dates-out DATES.json]
 //!   opt_engine calendar-study --cache FILE [--date-from N] [--date-to N] [--split N] [--holidays FILE] [--dates-out DATES.json]
@@ -409,7 +409,8 @@ fn main() {
             let cache = data_loader::load_cache(&PathBuf::from(a.req("cache")));
             let days = slice_days(&cache, a.num("date-from", 0), a.num("date-to", 99_999_999));
             let f = |k: &str, d: f64| a.get(k).and_then(|v| v.parse::<f64>().ok()).unwrap_or(d);
-            println!("{}", cas_study::run(days, a.num("ctrl-from", 20250101), a.num("half", 20261001), f("lot", 65.0), f("slip", 0.005), a.get("daily-out")));
+            let official = cas_study::read_official(a.get("official"));
+            println!("{}", cas_study::run(days, a.num("ctrl-from", 20250101), a.num("half", 20261001), f("lot", 65.0), f("slip", 0.005), a.get("daily-out"), &official));
         }
         "rebal-study" => {
             let cache = data_loader::load_cache(&PathBuf::from(a.req("cache")));
