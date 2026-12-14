@@ -51,9 +51,15 @@ capped by the wings (200-300 points x 65 less the credit) even if the stop slips
 `data/r13/idx_min.parquet`, `data/upstox/index/VIX_1min.parquet` plus the debashis `INDIA VIX_minute.csv` for 2015-21, the
 `data/sim` store for gate 2 and step 2.
 ```
-python3 research/hunt/round12_risk_study.py --vix-csv "<dir>/INDIA VIX_minute.csv"          # gates (vov and tail together)
+python3 research/hunt/round12_risk_study.py --vix-csv "<dir>/INDIA VIX_minute.csv"          # gates
 python3 research/hunt/round12_risk_study.py --vix-csv "<dir>/INDIA VIX_minute.csv" --step2 vov
 ```
 Outputs `results/hunt/round12_risk_study.json`, `results/hunt/round12_risk_sim.json`. Tested on made-up data only: a planted
 VOV effect (realised vol 25 % under VIX in high-VOV spells) came back at gate 1 as -0.17 (t -23); its gross straddle edge
 (+3.6 bps, t 1.4) correctly failed gate 2.
+
+## Dropped from the risk round 12 set
+A third spec on wing prices against a flat smile (long strangle when wings are cheap, condor when rich) duplicated the
+trader's `round12_tail_ratio` (same signal, pushed first), so it was withdrawn. One lesson for that spec: build the flat-smile
+reference from the same strikes, because the plain wings/straddle ratio picks up the 50-point strike rounding (on made-up
+flat-smile data it gave a false +22 % rich-minus-cheap spread, t 2.9).

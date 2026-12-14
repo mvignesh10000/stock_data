@@ -1,17 +1,15 @@
 #!/usr/bin/env python3
-"""Round 12 risk studies (research/hunt/specs/round12_vol_of_vol.md, round12_tail_price.md, round12_recentred_straddle.md).
+"""Round 12 risk studies (research/hunt/specs/round12_vol_of_vol.md, round12_recentred_straddle.md).
 NIFTY only, every trade intraday (09:20 -> 15:15).
 
 vov:    India VIX's own volatility (sd of the last 20 daily log changes of VIX, residual on ln VIX) -> today's ratio of
         realised Nifty vol to the VIX-implied move (10 years, index only), then the gross short ATM straddle (chains).
-tail:   price of the OTM wings (strikes ATM +/- one straddle price) over their price at the ATM straddle's own vol (a flat
-        smile) at 09:20, against its own median of the last 20 sessions with the same days to expiry -> gross long strangle.
 recent: long ATM straddle re-centred whenever spot is k points from its strike (a discrete gamma scalp), on the days
         after a US VIX rise (round8_us_vol_spill top quintile, cut frozen from round 8) and on all days.
 
-  python3 research/hunt/round12_risk_study.py --vix-csv "<dir>/INDIA VIX_minute.csv"    Step 1 gates (vov, tail)
+  python3 research/hunt/round12_risk_study.py --vix-csv "<dir>/INDIA VIX_minute.csv"    Step 1 gates (vov)
         -> results/hunt/round12_risk_study.json
-  python3 research/hunt/round12_risk_study.py --vix-csv ... --step2 vov|tail              only for a passing family
+  python3 research/hunt/round12_risk_study.py --vix-csv ... --step2 vov   only if both vov gates pass
   python3 research/hunt/round12_risk_study.py --recent                                   needs data/hunt/vixcls.csv
         (python3 research/hunt/round8_quant.py fetch-vix)  -> results/hunt/round12_risk_sim.json
 Data: data/r13/idx_min.parquet, data/upstox/index/VIX_1min.parquet (+ the debashis CSV for 2015-21), data/sim store.
@@ -24,7 +22,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, "..", "r13"))
 import lib  # noqa: E402
-from lib import run, IDX, Strategy, LOT  # noqa: E402
+from lib import run, IDX, Strategy  # noqa: E402
 from round10_risk_study import load_index, load_vix, arg  # noqa: E402
 from round8_quant import read_fred  # noqa: E402
 
@@ -94,23 +92,6 @@ def near(day, d, dates):
     e = min(es)
     td = int(np.searchsorted(dates, e, side="right") - np.searchsorted(dates, d) - 1)
     return e, max(td, 0)
-
-
-def bs(S, K, v, call):
-    """Black-Scholes with r = 0 in total-vol form (v = sigma x sqrt(tau)); only sigma x sqrt(tau) matters, so tau needs no guess."""
-    d1 = (math.log(S / K) + v * v / 2) / v
-    n = lambda x: 0.5 * (1 + math.erf(x / math.sqrt(2)))
-    return S * n(d1) - K * n(d1 - v) if call else K * n(v - d1) - S * n(-d1)
-
-
-def flat_wings(S, k, w, pi):
-    """price of the K+w call and K-w put if every strike had the ATM straddle's own vol (bisection on total vol)."""
-    lo, hi = 1e-4, 1.0
-    for _ in range(60):
-        v = (lo + hi) / 2
-        lo, hi = (v, hi) if bs(S, k, v, True) + bs(S, k, v, False) < pi else (lo, v)
-    v = (lo + hi) / 2
-    return bs(S, k + w, v, True) + bs(S, k - w, v, False)
 
 
 def straddle_at(day, e, k, m):
@@ -186,62 +167,9 @@ def vov_gate(rows, store):
     return out
 
 
-# ---------------------------------------------------------------- family 2: tail price (wings vs body)
-def tail_rows(store):
-    dates = np.array(sorted(store), dtype=np.int64)
-    rows, hist = [], {}
-    for d in dates:
-        d = int(d)
-        day = store[d]
-        e, td = near(day, d, dates)
-        s0 = spot(day, M920)
-        if e is None or s0 is None:
-            continue
-        k = int(round(s0 / 50) * 50)
-        pi = straddle_at(day, e, k, M920)
-        if pi is None or pi <= 0:
-            continue
-        w = max(50, int(round(pi / 50) * 50))
-        c0, p0 = px(day, e, k + w, "CE", M920), px(day, e, k - w, "PE", M920)
-        c1, p1 = px(day, e, k + w, "CE", M1515), px(day, e, k - w, "PE", M1515)
-        if None in (c0, p0, c1, p1):
-            continue
-        flat = flat_wings(s0, k, w, pi)
-        if flat <= 0.5:
-            continue
-        W, b = (c0 + p0) / flat, min(td, 4)  # market wings over flat-smile wings: > 1 = fat tails priced in
-        h = hist.setdefault(b, [])
-        z = W / float(np.median(h[-20:])) - 1 if len(h) >= 10 else None
-        h.append(W)
-        rows.append({"date": d, "tdte": td, "W": round(W, 4), "z": z, "w": w, "prem": c0 + p0,
-                     "R": (c1 + p1 - c0 - p0) / (c0 + p0), "R_bps": (c1 + p1 - c0 - p0) / s0 * 1e4})
-    return rows
-
-
-def tail_gate(rows):
-    cuts = terciles(rows, "z")
-    g = {nm: split_cmp(rows, "z", "R", cuts, lo, hi) for nm, lo, hi in CHAIN_PERIODS}
-    by_td = {}
-    for td in range(5):
-        sub = [r for r in rows if min(r["tdte"], 4) == td]
-        if len(sub) > 40:
-            by_td[td] = split_cmp(sub, "z", "R", cuts, 0, SPLIT)
-    i = g["is"]
-    cheap, rich, allm = i["bottom"]["mean"], i["top"]["mean"], i["all"]["mean"]
-    d = i["top_minus_bottom"]  # rich minus cheap
-    halves = [g[k]["top_minus_bottom"]["diff"] for k in ("is_a", "is_b", "oos")]
-    buy = (cheap is not None and cheap >= 0.10 and d["diff"] is not None and -d["diff"] >= 0.10 and -(d["t"] or 0) >= 2.5
-           and all(h is not None and h < 0 for h in halves) and (g["oos"]["bottom"]["mean"] or -1) > 0)
-    rich_td = [r for r in rows if r["date"] < SPLIT and r["tdte"] >= 1 and r["z"] is not None]
-    sell = (rich is not None and allm is not None and rich <= allm - 0.05 and d["diff"] is not None and d["diff"] <= -0.10
-            and (d["t"] or 0) <= -2.5 and all(h is not None and h < 0 for h in halves) and len(rich_td) > 100)
-    return {"cuts_z": [round(c, 4) for c in cuts], "R_long_strangle": g, "by_tdte_is": by_td,
-            "buy_cheap_pass": bool(buy), "sell_rich_pass": bool(sell), "passed": bool(buy or sell)}
-
-
 # ---------------------------------------------------------------- option books (engine)
 class Book(Strategy):
-    """kind: straddle_buy | fly_sell(w) | strangle_buy | condor_sell(w) | recentre(k); plan: set of dates (None = all days)."""
+    """kind: straddle_buy | fly_sell(w) | recentre(k); plan: set of dates (None = all days)."""
 
     def __init__(self, kind, plan, sl, w=0, k=0, min_tdte=0):
         self.kind, self.plan, self.sl, self.w, self.k, self.min_tdte = kind, plan, sl, w, k, min_tdte
@@ -265,14 +193,7 @@ class Book(Strategy):
         k = ctx.atm(m)
         if self.kind in ("straddle_buy", "recentre"):
             return self._straddle(ctx, m)
-        pi = (ctx.px(self.e, k, "CE", m) or 0) + (ctx.px(self.e, k, "PE", m) or 0)
-        d = max(50, int(round(pi / 50) * 50))
-        if self.kind == "strangle_buy":
-            legs = [(k + d, "CE", "B"), (k - d, "PE", "B")]
-        elif self.kind == "fly_sell":
-            legs = [(k, "CE", "S"), (k, "PE", "S"), (k + self.w, "CE", "B"), (k - self.w, "PE", "B")]
-        else:  # condor_sell: short at +/- one straddle price, wings w beyond
-            legs = [(k + d, "CE", "S"), (k - d, "PE", "S"), (k + d + self.w, "CE", "B"), (k - d - self.w, "PE", "B")]
+        legs = [(k, "CE", "S"), (k, "PE", "S"), (k + self.w, "CE", "B"), (k - self.w, "PE", "B")]  # fly_sell
         for kk, opt, side in sorted(legs, key=lambda x: x[2]):  # buys first
             if ctx.open(self.e, kk, opt, side, 1, m) is None:
                 ctx.close_all(m, "no price")
@@ -347,38 +268,23 @@ def books(cells, name):
     json.dump(old, open(path, "w"), indent=1)
 
 
-def step2(which, study, rows):
-    g = study[which]
+def step2(study, rows):
+    g = study["vov"]
     if not g.get("passed"):
-        print(which, "gate not passed: no option stage")
+        print("vov gate not passed: no option stage")
         return
     cells = []
-    if which == "vov":
-        lo, hi = g["cuts_z"]
-        top = {r["date"] for r in rows if r["z"] >= hi}
-        if g["side"] == "sell_top":
-            for w in (200, 300):
-                for sl in (1500, 2000):
-                    cells += [(f"vov fly w{w} sl{sl} top", ("fly_sell", top, sl, {"w": w, "min_tdte": 1})),
-                              (f"vov fly w{w} sl{sl} all-days", ("fly_sell", None, sl, {"w": w, "min_tdte": 1}))]
-        else:
-            for sl in (1000, 1500):
-                cells += [(f"vov straddle sl{sl} top", ("straddle_buy", top, sl, {})),
-                          (f"vov straddle sl{sl} all-days", ("straddle_buy", None, sl, {}))]
+    top = {r["date"] for r in rows if r["z"] >= g["cuts_z"][1]}
+    if g["side"] == "sell_top":
+        for w in (200, 300):
+            for sl in (1500, 2000):
+                cells += [(f"vov fly w{w} sl{sl} top", ("fly_sell", top, sl, {"w": w, "min_tdte": 1})),
+                          (f"vov fly w{w} sl{sl} all-days", ("fly_sell", None, sl, {"w": w, "min_tdte": 1}))]
     else:
-        lo, hi = g["cuts_z"]
-        if g["buy_cheap_pass"]:
-            cheap = {r["date"] for r in rows if r["z"] is not None and r["z"] <= lo}
-            for sl in (1000, 1500):
-                cells += [(f"tail strangle sl{sl} cheap", ("strangle_buy", cheap, sl, {})),
-                          (f"tail strangle sl{sl} all-days", ("strangle_buy", None, sl, {}))]
-        if g["sell_rich_pass"]:
-            rich = {r["date"] for r in rows if r["z"] is not None and r["z"] >= hi}
-            for w in (100, 200):
-                for sl in (1500, 2000):
-                    cells += [(f"tail condor w{w} sl{sl} rich", ("condor_sell", rich, sl, {"w": w, "min_tdte": 1})),
-                              (f"tail condor w{w} sl{sl} all-days", ("condor_sell", None, sl, {"w": w, "min_tdte": 1}))]
-    books(cells, which)
+        for sl in (1000, 1500):
+            cells += [(f"vov straddle sl{sl} top", ("straddle_buy", top, sl, {})),
+                      (f"vov straddle sl{sl} all-days", ("straddle_buy", None, sl, {}))]
+    books(cells, "vov")
 
 
 def us_q5_days(store_dates):
@@ -415,24 +321,19 @@ def main():
         return
     idx, vix = load_index(), load_vix(arg("--vix-csv"))
     vrows, vfit = vov_rows(idx, vix) if vix else ([], None)
-    store = lib.load()[0] if os.path.isdir(P("data/sim")) else None
-    trows = tail_rows(store) if store else []
     sp = P("results/hunt/round12_risk_study.json")
     if "--step2" in sys.argv:
-        which = arg("--step2")
-        step2(which, json.load(open(sp)), vrows if which == "vov" else trows)
+        step2(json.load(open(sp)), vrows)
         return
-    study = {"vov": vov_gate(vrows, store) if vrows else {"passed": False, "note": "NOT RUN: VIX data missing"},
-             "tail": tail_gate(trows) if trows else {"passed": False, "note": "NOT RUN: chain store missing"}}
+    store = lib.load()[0] if os.path.isdir(P("data/sim")) else None
     if vrows:
-        study["vov"].update({"days": len(vrows), "first": vrows[0]["date"], "fit_lvov_on_lv": vfit})
-    if trows:
-        study["tail"].update({"days": len(trows), "first": trows[0]["date"]})
-    for k, g in study.items():
-        print(k, "PASS" if g.get("passed") else "fail", json.dumps({x: g.get(x) for x in ("gate1_pass", "gate2_pass", "buy_cheap_pass",
-                                                                                      "sell_rich_pass", "note")}))
+        g = vov_gate(vrows, store)
+        g.update({"days": len(vrows), "first": vrows[0]["date"], "fit_lvov_on_lv": vfit})
+    else:
+        g = {"passed": False, "note": "NOT RUN: VIX data missing"}
+    print("vov", "PASS" if g.get("passed") else "fail", json.dumps({x: g.get(x) for x in ("gate1_pass", "gate2_pass", "note")}))
     os.makedirs(os.path.dirname(sp), exist_ok=True)
-    json.dump(study, open(sp, "w"), indent=1)
+    json.dump({"vov": g}, open(sp, "w"), indent=1)
 
 
 if __name__ == "__main__":
