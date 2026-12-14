@@ -4,6 +4,9 @@ Read this first in a fresh session. Branch: `claude/strategy-hunt` (repo mvignes
 `results/hunt/LEADERBOARD.md` (Round 1 table, Round 2, Instagram, Round 3, 4, 5, 6, 7, 8, 9, 10 sections); this file is the index and the how-to.
 Also read the repo `CLAUDE.md`. The user wants a **new cloud session after every 2 rounds**, with this file kept up to date before switching.
 
+## 0. Status of the session that wrote rounds 10-11 (2026-12-14)
+Round 10 is complete (15 specs, section 6c). Round 11 specs had not been pushed when this was written; if a Round 11 section is missing from LEADERBOARD.md the round was not run: re-list `research/hunt/specs` for `round11_*` and run them (steps in section 7).
+
 ## 1. Goal and constraints (repeat in every task)
 - Find a NIFTY (SENSEX as a check) option strategy for a **Rs 1 lakh** account earning **3-5 %/month** honestly, out of sample, with no settings picked in hindsight.
 - Risk: 1-2 % risk per trade, 2-3 % daily stop, 5 % weekly cap. Pass bar used everywhere: peak margin <= Rs 1 lakh, no day worse than -3 %, no week worse than -5 %, profitable OOS, usually OOS >= 1.0-1.5 %/mo (3 %/mo for rules specs), OOS t >= 2, neighbours mostly positive, SENSEX twin not losing, SPA p <= 0.10 where a spec asks.
@@ -104,9 +107,8 @@ Round 9 (4 specs from the Quantinuous Substack review, spec commit 5118b16, list
 
 Lessons from this session: (1) the restore recipe works as written (about 25 min incl. the 4.2 GB debashis download); (2) always diff the engine binary against the merged branch (`cargo build --release` after merging new commits, else subcommands such as `europe-study` are missing); (3) when a hand-written simulator gives an implausible split (0 long trades), check the state machine before reading the numbers; (4) the only recurring pattern is a small positive long-side drift of 2-9 bps a trade in any trend signal on Nifty, far below the 12-15 bps option costs.
 
-## 6c. Round 10 (run 2026-12-14, 8 specs; full tables in LEADERBOARD.md "Round 10"; result JSONs committed)
-**Nothing passed. No Tier 1, no Tier 2. All 8 specs failed their index-level gate; no option cell was run, no SPA needed.** Every
-round-10 script has a Part B / Step 2 / option stage that was never exercised on real data (written by the spec authors on made-up data only).
+## 6c. Round 10 (run 2026-12-14, 15 specs: 3 risk, 3 trader, 2 quant, 3 rules, 4 scout; full tables in LEADERBOARD.md "Round 10"; result JSONs committed)
+**Nothing passed. No Tier 1, no Tier 2.** 14 specs failed their first gate; one cell of the scout jump spec passed its index gate and lost at the options stage. The risk / trader / quant scripts have a Part B / Step 2 / option stage that was never exercised on real data (written on made-up data only); the only options stage run in round 10 is `round10_scout.py jump-opt`.
 Families already tested in rounds 1-9 (so round 10 avoided them): intraday trend / momentum (12:30 trend buy, ORB, SuperTrend,
 EMA regime, Donchian, gap-and-go, NR7 / NR4, turtle soup, RSI2, round levels, time dilation); premium selling and its gates
 (flies, half-fly, spreads, condors, straddles, strangles, calendars, settlement holds, time of day, term slope, VRP,
@@ -128,7 +130,19 @@ Quant (`research/hunt/round10_quant.py fetch-cricket|cricket|usholiday|opt`; con
 - round10_cricket_mood (cricsheet ODI + T20I, 107 India loss sessions after 2015): loss r_day IS +1.6 bps (t 0.21; gate <= -15, t <= -2), wrong sign; 2015-20 +13, 2021-24 -18, OOS +12.5. ICC losses r_day IS +26 (t 3.29, 14 sessions, wrong sign). FAIL, options not run.
 - round10_us_holiday_gap (FRED VIXCLS dates as the US calendar): nocue (no US session the night before) q diff IS -0.048 (t -1.60; gate -0.10, t <= -2.5), 2021-24 +0.026, OOS 5 sessions. FAIL, flies not run.
 
-Lessons from round 10: (1) all five trader/quant gates were data-only and ran in seconds once the restore was done; (2) specs arrive in batches from several specialists (risk first, then trader, then quant), so re-fetch the branch before declaring a round finished; (3) the pattern from round 9 holds: any signal built on morning direction or day shape carries 2-9 bps in-sample and fades OOS (rsj_am, value-area F, own momentum).
+Rules (`opt_engine cas-study|rebal-study`, rebuild the engine after merging: `cargo build --release`; outputs `results/hunt/round10_cas_{nifty,sensex}.json`, `round10_rebal_*.json`, SPA `round10_cas_expiry_freeze_spa_*.json`):
+- round10_cas_auction_drift: the closing auction (from 3 Aug 2026) shows no up-lean: NIFTY 15:14 -> 15:29 drift without the launch week -0.28 bps (t -0.28, 48 sessions; gate +5 bps, t 2.5); the call spread loses Rs 261 a trade (t -9.3). **Data check fails:** `frozen_share.post` is 0.55 / 0.52 (NIFTY / SENSEX), not near 1, so the vendor minute files do not show the 15:16-15:29 freeze on about half the sessions. FAIL.
+- round10_cas_expiry_freeze: no fly arm positive on both indexes; NIFTY fly_settle +276 Rs (t 0.49) but fly_mkt -207. The one positive cell, NIFTY condor1_settle (not in the spec's gate list) +684 a trade (t 1.75, 80 % positive, 15 expiries; without the launch week +828, t 2.12; SPA_c over 12 arms p 0.062; SENSEX cannot be run for it): a watch item for a forward paper trade only. FAIL.
+- round10_rebalance_close: last-hour realised vol on 51 rebalance days is 1.11x month-ends (t 0.89; gate 1.4, t 2.5); the 14:30 straddle loses Rs 509 a trade (t -3.06). FAIL.
+- Side finding (rules specialist): `strategy_api::settle` (15:00-15:30 VWAP of the printed index) is wrong for expiries from 3 Aug 2026; `settle.rs` was not changed. Round 1-9 settle results end earlier or were already unverified.
+
+Scout (`research/hunt/round10_scout.py shape|path|zoo|jump|jump-opt --deb <clean debashis dir>`; **written this session from the specs, which said the script did not exist**; also needs `data/sim` for jump, `results/hunt/round8_expiry_dates.json`, `data/hunt/vixcls.csv` is not used):
+- round10_scout_realized_shape: signed semivariance (SJV) predicts next-day realised/implied (spread +0.080, t 4.61, same sign in both halves) but NW t with controls -1.33, spread < 0.10, OOS +0.033. 1-minute jump share survives controls (NW t -4.73, spread +0.059; below the bar). FAIL.
+- round10_scout_path_efficiency: no morning path signal moves the afternoon whipsaw W (bar 0.15; best IS -0.06, ER_day -> next-day W). FAIL.
+- round10_scout_jump_iv_drift: 722 Lee-Mykland jump days; arm A (IV after a price jump) fails; arm B (5-minute IV shock >= 3 sd with a flat Nifty) reverts: after a spike up the weekly ATM IV falls -0.91 vol points over 30 minutes (t -2.58, OOS -1.47) and passes the gate, but all 16 fly cells lose (IS -0.5 to -0.6 %/mo, OOS -0.9 to -1.0 %/mo on 40 trades, twin similar, SPA_c 1.0), and about 40 % of the events coincide with the ATM strike changing (baseline 15 %). FAIL at options.
+- round10_scout_indicator_zoo: 80 textbook rules (MACD, Bollinger, stochastic, Williams, CCI, Keltner, Ichimoku, Aroon, 9 candlestick families, 15-minute and daily): 5 BH-significant (4 positive long 15-minute rules, stochastic long negative), best SPA_c p 0.009, but the best IS mean is 11.4 bps (aroon long, OOS -0.1) against a 15 bps bar. FAIL; the family is closed.
+
+Lessons from round 10: (1) all index gates are data-only and ran in seconds once the restore was done; (2) specs arrive in batches from several specialists (risk, then trader, quant, rules, scout; the last four-spec batch needed a script written from the spec), so `git fetch` and re-list `research/hunt/specs` before declaring a round finished; (2b) an index-level or IV-series pass is not an option pass: the jump arm-B gate passed on an IV reversion that the fly could not collect, and 40 % of its events were strike-switching artifacts; (3) the pattern from round 9 holds: any signal built on morning direction or day shape carries 2-9 bps in-sample and fades OOS (rsj_am, value-area F, own momentum).
 
 ## 7. Session routine
 1. `git fetch && git checkout claude/strategy-hunt && git pull`; restore data (section 2); build the engine.
