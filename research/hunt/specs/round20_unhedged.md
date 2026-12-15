@@ -1,0 +1,40 @@
+# round20_unhedged (session-designed, round 20): re-test the margin-blocked near misses unhedged, in percent of the margin they need
+
+Written 2026-12-15 before any round 20 option number was computed. Inputs already seen (disclosed): the round 18 / 19 result tables (R5 overnight edge, round 19 naked-straddle reference
+IS-WF +Rs 54 / OOS +Rs 566 a night), the round 16 calm-morning tables. Nothing below was tuned on a round 20 result.
+
+## 0. Constraint change and the capital convention
+User, 2026-12-15 (quoted): "I am good with margin amounts. 1 lakh i mentioned is just for reference. I am good with any amount." So the Rs 1 lakh cap is gone.
+- **Capital of a structure = the real Upstox margin it needs** (POST /v2/charges/margin, a calculation, no order; `research/hunt/r20_margins.py`, measured 2026-12-15 at spot 25,900.6, lot 65; `results/hunt/round20_margins.json`).
+  Per trade, margin = measured margin x (spot at entry / 25,900.6) (margin is roughly proportional to notional; the VIX-dependence of SPAN is ignored). Non-expiry-day margins are used for dte >= 1, expiry-day margins (2 % ELM included) for dte 0.
+- Returns are "net % per month of that margin" = sum of net P&L / months / mean margin. This is the most flattering denominator: a cash buffer of 25-30 % on top of margin (which a real account needs for mark-to-market) lowers every % figure by about a fifth. Said once here, not repeated.
+- Risk limits are percentages of that capital: **per trade 1-2 %, day 2-3 %, week 5 %.** Evaluated as realised: worst single trade/night >= -3 % (the daily stop), worst calendar week >= -5 %. A trade with a hard stop must also stay >= -2 % plus slippage (flag only). A position held overnight has no stop that works across a gap, so for overnight series the worst night is the day limit and the maximum possible loss (defined-risk wings: width x lot less credit) is reported as a flag.
+- Target 3-5 %/month of margin, profitable months and quarters.
+
+## 1. Part A: range compression (R5) overnight, unhedged and with far wings
+Signal (fixed in round 18 / 19, **not re-tuned**): R5 = ln(ATR5 / ATR20), sell the overnight ATM straddle when R5 is at or below its expanding 33rd percentile (past values only, >= 120 history), the round 19 rule M1. Nights: dte >= 1, entry bar open at 15:20, exit bar open at next session 09:20, 1 lot = 65. M0 = every night (reference, not a family member).
+Structures (7, the family for multiplicity): A1 naked ATM straddle; A2 / A3 / A4 naked strangle +-100 / +-200 / +-300 (strikes in 50-point steps from the rounded spot, sell OTM CE and PE); A5 / A6 / A7 straddle + long wings +-500 / +-800 / +-1200. Margins measured (non-expiry day): straddle Rs 198,655; strangles 198,215 / 197,000 / 194,715; wings 80,557 / 96,179 / 120,755. A trade is dropped, and counted, if any leg has no quote at entry or exit.
+Costs (the hunt's conventions): fill at the bar open +- max(0.5 % of price, Rs 0.10), Rs 20 an order, STT 0.15 % on sold premium, exchange 0.0353 % of premium turnover, GST 18 % on brokerage + exchange, stamp 0.003 % on buys. Also reported for every series: frictionless, statutory-only, half slippage (0.25 %).
+Periods: WF-IS = from the 250th eligible night (as round 19) to 2024-12-31; OOS = 2025-01-01 to the last day of the Kaggle/lake data used in round 19 (2026-11-09) = **dirty for R5** (the factor was selected with OOS information); FRESH = sessions after 2026-11-09 from the Upstox backfill, reported alone.
+Tier 1 (all): OOS net >= +3 % per month of margin, OOS trade t >= 2.0, WF-IS net > 0, worst night >= -3 %, worst week >= -5 %, >= 60 % of OOS months with a trade profitable, SPA_c p <= 0.10 over the 7 structures (stationary bootstrap, mean block 10, 2,000 draws), placebo p <= 0.10 (1,000 random night sets of the same size from M0 nights). Tier 2 = the same but OOS >= +1 % per month and the risk limits may be breached ("a real edge that needs another structure"). Anything else: fail. Because the OOS is dirty, **any Tier 1 / 2 here is labelled "provisional until FRESH"**.
+Tail control = far wings only (an overnight position cannot be stopped across a gap). Reported: edge kept = frictionless mean of the wing structure / frictionless mean of the naked straddle; worst night and week as % of each structure's own margin; the 10 worst nights of the naked straddle with their dates (descriptive only, no rule is derived from them).
+
+### A-bias: how much does the OOS-informed selection weaken R5? (diagnostics, no pass/fail)
+(i) k = the number of the 37 round 18 tests that pass the IS-only part of Gate S (BH q < 0.10 on IS data, same sign in both IS halves). R5's OOS one-sided p multiplied by k (Bonferroni among the IS-significant candidates).
+(ii) Re-selection experiment: cutoffs 2023-12-31 and 2024-12-31; with data to the cutoff only (halves = halves of that window), BH q < 0.10 on the 37 tests and the same sign in both halves; report which factors are selected and the rho in the following period (2024; 2025-01..2026-11-09) and whether the sign holds.
+(iii) IS-WF, OOS, pooled and FRESH means side by side for A1.
+
+## 2. Part B: intraday sellers, unhedged, frictionless first
+Day sets: **EXP** = expiry days (dte 0); **CALM** = days whose same-day morning m = ln(realised 09:20..E / VIX-implied over the same minutes) is in the IS (<= 2024-12-31) bottom tercile at that E (cuts fixed on IS only), **BUSY** = top tercile. realised = sqrt(sum of squared 1-minute log returns of the index over the window), implied = VIX/100 x sqrt(minutes / (375 x 252)), VIX read at the start of the window. (An independent reimplementation of round 15; calm-set sizes are compared with round 15's 918 / 916 / 910 days and disclosed.)
+Entries: EXP E in {09:20, 12:30}; CALM and BUSY E in {10:30, 11:15, 12:30}. Exit 15:15 (bar open). Entry/exit fill = bar open +- slippage as above.
+Structures: naked ATM straddle; naked strangle +-100; +-200; for CALM also the iron fly with wings +-200 (round 15 "n4") and +-300 ("n6") for comparison with the engine numbers of round 16 (validation: frictionless / statutory / default IS totals within about 25 % of round 16's table, else the discrepancy is stated).
+Stops: none, and an overall MTM stop of 2 % of the structure's margin on 1-minute bar closes (exit at the next bar open - slippage convention as above).
+Cells: EXP 2 E x 3 structures x 2 stops = 12; CALM 3 E x 5 structures x 2 stops = 30. **N = 42**; Bonferroni clean bar |t| >= 3.24 (two-sided 5 %), SPA_c on the 42 OOS series. BUSY and all-days are diagnostics.
+Gate F (the round 16 / 17 lesson; the frictionless option P&L must show the signal): for each (E, structure) the CALM frictionless mean must be >= the structure's round-trip cost and exceed BUSY by Welch t >= 3.2 in IS, and have the same sign in OOS. A cell can reach Tier 2 / 1 only if its (E, structure) passes Gate F.
+Tier bars for cells: P1 worst day >= -3 % and week >= -5 % of margin; Tier 2 = IS net > 0, OOS net >= +1 % per month, OOS t >= 2, P1; Tier 1 = Tier 2, OOS >= 3 %/month, |IS t| >= 3.24, SPA_c p <= 0.10, >= 2/3 of neighbouring cells (same structure, other E or stop) positive OOS.
+
+## 3. Part C: expiry condor
+The 15:16 condor held to the official close (round 12 / 14 near miss) needs the Rust engine `cas-study`, the official closes and the engine cache. If it cannot be rebuilt in about 15 minutes it is **not re-run**; its round 14 numbers are re-expressed in % of the real expiry-day margin (condor +-300 / +-700 Rs 161,099) and the reason is stated. The only expiry after the round 14 data is today's (2026-12-15), which is not expired in the lake when this is written.
+
+## 4. Outputs
+`results/hunt/round20_overnight.json`, `round20_intraday.json`, `round20_bias.json`, `round20_margins.json`; LEADERBOARD.md "Round 20"; a plain-words verdict per near miss. Code `research/hunt/r20_*.py`. If nothing reaches Tier 2 the answer is "no rule" with the numbers; no setting is changed after seeing results (amendments, if any, are written before the next run and disclosed, as in round 19).

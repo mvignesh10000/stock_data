@@ -1,0 +1,55 @@
+{
+ "spot": 25900.6,
+ "lot": 65,
+ "atm": 25900,
+ "expiries_used": [
+  "2026-12-15",
+  "2026-12-22"
+ ],
+ "margins": {
+  "dte>=1 (2026-12-22)": {
+   "naked straddle": 198654.69,
+   "naked strangle +-100": 198214.89999999997,
+   "naked strangle +-200": 196999.72499999998,
+   "naked strangle +-300": 194714.78,
+   "naked strangle +-400": 191633.90999999997,
+   "naked strangle +-500": 187877.235,
+   "straddle + wings +-200": 70227.69,
+   "straddle + wings +-300": 72952.49,
+   "straddle + wings +-400": 76380.59000000001,
+   "straddle + wings +-500": 80556.84000000001,
+   "straddle + wings +-600": 85289.49000000002,
+   "straddle + wings +-800": 96178.94000000002,
+   "straddle + wings +-1000": 108240.99000000002,
+   "straddle + wings +-1200": 120754.79000000001,
+   "straddle + wings +-1500": 139747.14,
+   "straddle + wings +-2000": 169773.24,
+   "condor +-100 wings +-500": 79680.9,
+   "condor +-200 wings +-600": 82690.725,
+   "condor +-300 wings +-700": 85178.73,
+   "condor +-300 wings +-800": 90778.48000000001
+  },
+  "expiry day (2026-12-15)": {
+   "naked straddle": 292945.9,
+   "naked strangle +-100": 287732.51,
+   "naked strangle +-200": 281237.70999999996,
+   "naked strangle +-300": 274684.27999999997,
+   "naked strangle +-400": 268092.11,
+   "naked strangle +-500": 261474.32999999996,
+   "straddle + wings +-200": 147793.09999999998,
+   "straddle + wings +-300": 154346.39999999997,
+   "straddle + wings +-400": 160938.69999999995,
+   "straddle + wings +-500": 167556.34999999998,
+   "straddle + wings +-600": 174146.69999999995,
+   "straddle + wings +-800": 187331.3,
+   "straddle + wings +-1000": 200409.94999999998,
+   "straddle + wings +-1200": 213445.69999999998,
+   "straddle + wings +-1500": 232961.94999999998,
+   "straddle + wings +-2000": 265478.19999999995,
+   "condor +-100 wings +-500": 161449.86,
+   "condor +-200 wings +-600": 161037.11,
+   "condor +-300 wings +-700": 161098.72999999998,
+   "condor +-300 wings +-800": 167668.27999999997
+  }
+ }
+}
