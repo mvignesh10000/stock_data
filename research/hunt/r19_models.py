@@ -13,13 +13,17 @@ from r18_scan import FACT
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 IS_END, WARM, REFIT, LOT = 20241231, 250, 63, 65
-MARGIN = {100: 66546.0, 200: 68301.0}  # real Upstox margins, results/r13/margins.json
+MARGIN = {100: 66546.0, 200: 68301.0, 400: 73684.0, 800: 91493.0}
+WINGS = (100, 200, 400, 800)  # real Upstox margins, results/r13/margins.json
 CAP = 100000.0
 LAKE_END = 20261109
 
 
+SLIP_PCT, STATUTORY = 0.005, True  # sensitivity runs (r19_sens.py) change these; the spec values are the defaults
+
+
 def slip(p):
-    return np.maximum(0.005 * p, 0.10)
+    return np.maximum(SLIP_PCT * p, 0.10) if SLIP_PCT > 0 else 0.0 * p
 
 
 def fly_pnl(q, d, m, exp, K0, dx, mx, w):
@@ -41,7 +45,7 @@ def fly_pnl(q, d, m, exp, K0, dx, mx, w):
     stt = 0.0015 * sold
     gst = 0.18 * (brok + exch)
     stamp = 0.00003 * bought
-    return gross_pts * LOT - (brok + exch + stt + gst + stamp), gross_pts * LOT
+    return gross_pts * LOT - ((brok + exch + stt + gst + stamp) if STATUTORY else 0.0), gross_pts * LOT
 
 
 def build_trades(p, q):
@@ -61,11 +65,11 @@ def build_trades(p, q):
         else:
             dx, mx, m = d, 365, 5
         res = {}
-        for w in (100, 200):
+        for w in WINGS:
             x = fly_pnl(q, d, m, r["exp"], K0, dx, mx, w)
             if x is not None:
                 res[w] = x
-        if len(res) == 2:
+        if 100 in res:
             out[d] = res
     return out
 
@@ -156,6 +160,8 @@ def stats(days, pnl, all_days, w, lo, hi):
     for a, b in sel:
         k = dt.datetime.strptime(str(a), "%Y%m%d").isocalendar()[:2]; wk[k] = wk.get(k, 0) + b
     per_days = [x for x in all_days if lo <= x <= hi]
+    if not per_days:
+        return dict(n=0)
     mo = months(min(per_days), max(per_days))
     t = v.mean() / (v.std(ddof=1) / math.sqrt(len(v))) if len(v) > 2 and v.std() > 0 else float("nan")
     return dict(n=int(len(v)), mean=float(v.mean()), win=float((v > 0).mean()), net_pct_mo=float(v.sum() / mo / CAP * 100), t=float(t), worst_day=float(v.min()), worst_week=float(min(wk.values())),
@@ -194,17 +200,18 @@ def main():
         first_pred = dl[WARM] if len(dl) > WARM else 99999999
         for kd in kinds:
             sig = np.ones(p.height, bool) if kd == "M0" else sell_signals(p, kd)
-            for w in (100, 200):
-                days = [d for d, s in zip(dl, sig) if s and (kd == "M0" or d >= first_pred)]
+            for w in WINGS:
+                days = [d for d, s in zip(dl, sig) if s and (kd == "M0" or d >= first_pred) and w in trades[d]]
                 if kd == "M0":
-                    days = [d for d in dl if d >= first_pred]
+                    days = [d for d in dl if d >= first_pred and w in trades[d]]
                 pnl = [trades[d][w][0] for d in days]; gross = [trades[d][w][1] for d in days]
+                dlw = [d for d in dl if w in trades[d]]
                 key = f"{nm}_{kd}_w{w}"
                 series[key] = (days, pnl)
                 r = dict(timing=nm, model=kd, wing=w)
-                r["wf_is"] = stats(days, pnl, dl, w, first_pred, IS_END)
-                r["oos"] = stats(days, pnl, dl, w, IS_END + 1, LAKE_END)
-                r["fresh"] = stats(days, pnl, dl, w, LAKE_END + 1, 99999999)
+                r["wf_is"] = stats(days, pnl, dlw, w, first_pred, IS_END)
+                r["oos"] = stats(days, pnl, dlw, w, IS_END + 1, LAKE_END)
+                r["fresh"] = stats(days, pnl, dlw, w, LAKE_END + 1, 99999999)
                 for per, (lo, hi) in (("wf_is", (first_pred, IS_END)), ("oos", (IS_END + 1, LAKE_END))):
                     g = [x for dd, x in zip(days, gross) if lo <= dd <= hi]
                     r[per]["gross_mean"] = float(np.mean(g)) if g else None

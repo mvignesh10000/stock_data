@@ -36,6 +36,9 @@ def load_spot():
     for nm, deb, upx in (("nifty", "NIFTY 50_minute.csv", "index__NIFTY_1min.parquet"), ("vix", "INDIA VIX_minute.csv", "index__VIX_1min.parquet")):
         a = pl.read_csv(f"{D}/idxsrc/{deb}").with_columns(pl.col("date").str.to_datetime("%Y-%m-%d %H:%M:%S").cast(pl.Datetime("us")).alias("ts")).select("ts", "open", "high", "low", "close")
         b = pl.read_parquet(f"{D}/_dl/upstox-nifty-sensex-1min/{upx}").select("ts", "open", "high", "low", "close")
+        nl = f"{D}/upstox/index/{upx.split('__')[1]}"  # newer lake from etl/upstox_backfill.py (optional)
+        if os.path.exists(nl):
+            b = pl.concat([b, pl.read_parquet(nl).select("ts", "open", "high", "low", "close")]).unique("ts").sort("ts")
         x = pl.concat([a.filter(pl.col("ts") < b["ts"].min()), b]).unique("ts").sort("ts")
         x = x.with_columns(pl.col("ts").dt.strftime("%Y%m%d").cast(pl.Int64).alias("d"),
                            (pl.col("ts").dt.hour().cast(pl.Int32) * 60 + pl.col("ts").dt.minute().cast(pl.Int32) - 555).alias("m"))
@@ -54,7 +57,7 @@ def load_quotes(mins=(5, 10, 365, 370)):
         dmax = max(dmax, x["trade_date"].max())
         parts.append(x.select(pl.col("trade_date").cast(pl.Int64).alias("d"), pl.col("minute_idx").cast(pl.Int32).alias("m"), pl.col("expiry_date").cast(pl.Int64).alias("exp"),
                               pl.col("strike").cast(pl.Int64), pl.col("is_call").cast(pl.Int8).alias("cp"), pl.col("open").cast(pl.Float64).alias("px")))
-    fs = sorted(glob.glob(f"{D}/_dl/upstox-nifty-sensex-1min/options__NIFTY__expiry_eq_*.parquet"))
+    fs = sorted(glob.glob(f"{D}/_dl/upstox-nifty-sensex-1min/options__NIFTY__expiry_eq_*.parquet") + glob.glob(f"{D}/upstox/options/NIFTY/expiry=*.parquet"), key=lambda f: f[-18:-8])
     exps = [int(f[-18:-8].replace("-", "")) for f in fs]
     ups = []
     for f, e in zip(fs, exps):
@@ -64,7 +67,7 @@ def load_quotes(mins=(5, 10, 365, 370)):
         ups.append(x.select("d", "m", pl.lit(e, dtype=pl.Int64).alias("exp"), pl.col("strike").cast(pl.Int64), (pl.col("opt") == "CE").cast(pl.Int8).alias("cp"), pl.col("open").cast(pl.Float64).alias("px")))
     u = pl.concat(ups)
     # rank-0 expiry of day d = smallest lake expiry >= d; keep only those rows
-    ex = pl.DataFrame({"exp": sorted(exps)})
+    ex = pl.DataFrame({"exp": sorted(set(exps))})
     r0 = u.select("d").unique().sort("d").join_asof(ex.sort("exp").with_columns(pl.col("exp").alias("e0")), left_on="d", right_on="exp", strategy="forward").select("d", "e0")
     u = u.join(r0, on="d").filter(pl.col("exp") == pl.col("e0")).drop("e0")
     q = pl.concat(parts + [u]).filter(pl.col("px") > 0).unique(["d", "m", "exp", "strike", "cp"])

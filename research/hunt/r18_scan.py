@@ -7,7 +7,7 @@ import numpy as np, polars as pl
 from scipy.stats import spearmanr, rankdata, t as tdist
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-IS_END, HALF, SEED = 20241231, 20230701, 18
+IS_END, HALF, SEED, LAKE_END = 20241231, 20230701, 18, 20261109
 FACT = ["V1", "V2", "V3", "V4", "V5", "V6", "V7", "R1", "R2", "R3", "R4", "R5", "G1", "G2", "G4", "G5", "B1", "B2"]
 
 
@@ -45,7 +45,7 @@ def rho_p(x, y):
 
 
 def main():
-    p = pl.read_parquet(f"{ROOT}/data/hunt/r18/panel.parquet")
+    p = pl.read_parquet(f"{ROOT}/data/hunt/r18/panel.parquet").filter(pl.col("d") <= LAKE_END)  # FRESH days after LAKE_END are reported separately
     p = p.with_columns(pl.col("dte").clip(0, 5).alias("dtec"))
     y1 = p.filter(pl.col("tt") == 0).drop_nulls("ret")
     y2 = p.filter((pl.col("tt") == 1) & (pl.col("dte") >= 1)).drop_nulls("ret")
