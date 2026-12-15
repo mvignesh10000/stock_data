@@ -3,7 +3,7 @@
 Engine: Rust opt_engine (real costs, slippage, SPAN + exposure + 2 % expiry ELM model) for the intraday specs; the Python simulator (approximate SPAN margin) for trader_* and quant_nontrading_fly. Walk-forward: config chosen on 2021-11..2024-12 only, reported on 2025-01..2026-11.
 Criteria: peak margin <= Rs 1 lakh, no day < -3 %, no week < -5 %, OOS profitable, target 3-5 %/month.
 Tier 1 = pre-declared IS pick passes everything and earns >= 1.5 %/mo OOS on >= 40 OOS trades; Tier 2 = some cells pass all criteria but the IS pick does not or the edge is small; Tier 3 = nothing passes.
-**No spec reached the 3-5 %/month target and none is Tier 1.**
+**No spec reached the 3-5 %/month target and none is Tier 1.** (From round 20 the Rs 1 lakh cap is dropped at the user's instruction and returns are % of the real margin; the Round 1 table below is the old Rs 1 lakh framing.)
 
 | # | Spec | Tier | IS-picked config | IS %/mo | OOS %/mo | OOS worst day | OOS worst wk | peak margin | cells passing all / total | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|

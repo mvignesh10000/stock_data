@@ -1,4 +1,4 @@
-# Tested factor families (closed list), as of round 17 + pre-hunt rounds
+# Tested factor families (closed list), as of round 21 + pre-hunt rounds
 
 Written 2026-12-14 for round 10 (updated after round 10 ran). Before writing a new spec, check its signal against this list. If the signal is a
 re-parameterisation of a family below (new threshold, new time, new instrument for the same signal), it is **not new**.
@@ -171,3 +171,17 @@ New method: every factor is tested against the **frictionless P&L of an ATM stra
 | GIFT Nifty, US futures at 09:15 IST, intraday Asia / Europe | round18 data check | **no data** here (Yahoo 404 for GIFT symbols, futures intraday only ~60 days); proxy = the 09:15 gap in ATR and implied-sd units (fails) |
 | Walk-forward ridge, gradient-boosted trees, 3-regime k-means, R5 and R5+G4 rules on the 18 round 18 factors -> sell an iron fly overnight or intraday, wings 100 / 200 / 400 / 800 | round19 (32 model series + baselines) | fail: OOS net -0.2 to -3.2 %/mo in every model series, SPA_c p 1.00; wings 100 / 200 give the straddle edge back (frictionless fly mean +Rs 16 / +57 against about Rs 500 of friction); wings 400 / 800 keep the edge only on the R5 rule (+Rs 230 / +355 a night frictionless, +1.1 %/mo) and lose it to costs, with single-night losses of Rs 6k-25k |
 | Naked ATM short straddle on the R5 rule (reference, needs Rs 1.87 lakh margin) | round19 reference | IS-WF +Rs 54 a night at spec costs, OOS +Rs 566 (not clean for R5), worst night -Rs 10k: not a Rs 1 lakh strategy |
+
+
+## Added in rounds 20 and 21 (margin cap removed: % of real margin; see LEADERBOARD "Round 20" and "Round 21")
+| Family | Where tested | Verdict |
+|---|---|---|
+| R5 range-compression overnight seller, unhedged (naked ATM straddle, strangles +-100 / 200 / 300) | round20 A | provisional Tier 2: OOS +0.9 to +1.5 %/mo of margin (t 2.5-2.8), WF-IS +0.3, worst night -3.5 to -5.4 %, mostly 2025-26; about 0.8 %/mo at limit-respecting capital |
+| Same with far wings +-500 / 800 / 1200 as tail control | round20 A | fail: frictionless edge kept 66-93 % but net Rs 152-215 against Rs 563 naked; worst night -10 to -13 % of the smaller margin; no quotes for +-800 / +-1200 before 2024-10 |
+| Selection bias check on R5 (Bonferroni among IS-only candidates, re-selection at 2023-12-31 and 2024-12-31) | round20 A-bias | R5 is selected without OOS; p 0.04 after x8; the size of the OOS lift is regime, not selection |
+| Calm-morning seller unhedged (naked straddle / strangles +-100 / 200, 4-leg flies at real margin, 2 % stop) | round20 B (30 cells) | fail: Gate F fails in all 15 pairs, IS negative, OOS about zero; closed hedged or not |
+| Expiry-day 09:20 / 12:30 sellers unhedged with a 2 % stop | round20 B (12 cells) | 2 cells Tier 2 on paper (09:20 strangle +-100 / +-200), IS t 0.16 / 1.03, negative 2022-23, lost on the 4 fresh expiries: regime-dated, watch item |
+| 15:16 expiry condor and unhedged variants held to the official close | round20 C | condor1 replication post-CAS +Rs 268 (n 19, t 0.71); unhedged straddle +Rs 108 a weekly expiry on Rs 2.4 lakh: closed |
+| 1-minute RV compression (F1), jump ratio, signed jump variation, overnight variance share (F4), recent gap vs implied overnight move (F5), 20-session momentum, distance from 50-session mean, down streak, monthly-expiry week, turn of month, US VIX change, S&P range compression, put/call OI | round21 part 1 (60 tests) | 3 pass the IS gate (F4-Y2, F1-Y2 = R5 again, F5-Y1), 1 passes both gates (F4-Y2, partial after R5 -0.16 IS / -0.10 OOS, weak second IS half); family-wise check p 0.43; the rest fail |
+| Ridge, trees, k-means regime, Gaussian-mixture regime, R5 AND F4, z(R5) - z(F4) on 32 factors, overnight naked straddle and strangle +-200 | round21 part 2 | nothing adds information beyond R5 (paired t < 1 for the regime and combination models); ridge / trees +2.6-3.2 %/mo OOS with negative WF-IS and losses in 2023-24 (regime learning); k-means strangle +-200 best risk profile (+1.45 %/mo, worst night -1.26 %), dirty OOS |
+Pattern after round 21: the only own-price premium that survives unhedged and with a clean statistical gate is range compression on the overnight straddle; its size is 0.3-1.5 %/month of margin, well below the 3-5 % target, and it is concentrated in 2025-26. Next step is forward evidence (paper trade, real bid/ask), not more factors.
