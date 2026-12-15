@@ -378,3 +378,86 @@ Notes (round 14): signals for u, heavyweight residual gap and Wikipedia attentio
 | round15_calm_morning (same-day persistence: ln(realised 09:20..E / implied) bottom tercile, then sell a defined-risk structure at E to 15:15) | **Index gate passes at all three entry times, by a wide margin:** q (E..15:15) top-minus-bottom tercile IS **+0.329 (t 25.4; E 10:30), +0.360 (t 28.7; 11:15), +0.383 (t 29.5; 12:30)**, OOS +0.312 / +0.339 / +0.377 (t 9.8-10.2), NW t with controls 21.0 / 23.3 / 26.6; signed afternoon return +2.7 / -0.4 / -1.2 bps (no direction). **Options (3 entries x fly n4, fly n6, condor o3w4, exit 15:15, sl 1,500; 27 calm series, SPA_c p 0.58, best IS t 0.81):** unconditional every-day cells -5.3 to -7.3 %/mo IS (t -4.8 to -11.5); busy-morning days -2.2 to -3.4; **calm-morning days -0.76 to -1.75 %/mo IS (t -1.3 to -6.5), OOS -0.13 to -1.93**; best calm cell 12:30 fly n6 OOS -0.13 %/mo (t -0.30, 92 trades), 12:30 fly n4 OOS -0.36 (t -0.90); peak margin Rs 1.39-1.46 lakh in every calm cell (> 1 lakh on expiry-day lots); worst week up to -4.6 % | **FAIL at the option stage**: the strongest vol signal found in any round (q gap 0.33-0.38, about 10x the earlier ones) cuts the bleed of selling from -6 %/mo to -1 %/mo and stops at about break-even; costs on a four-leg structure still exceed what a calm morning pays |
 
 Notes (round 15): Nikkei day return uses the same calendar date as the Nifty session (FRED NIKKEI225 close vs previous observation); US S&P residual uses the latest FRED observation before the session. Holidays are weekdays between two sessions in the minute data (Muhurat sessions under 300 bars are dropped, so the day count is 2,911). Calm-morning cuts are IS terciles of the morning ratio per entry time, the option cells enter at the engine's entry_time and use the engine's costs; the busy tercile is the diagnostic (not counted in SPA). The spec counted 6 morning tests (q and signed return per entry); direction was reported as the control.
+
+
+# Round 16 (session-designed: no `round16_*` spec existed; three refinements of the round-15 calm-morning seller; spec `round16_refine.md` committed before any run, script `research/hunt/round16_refine.py configs|sets|report`, output `results/hunt/round16_refine.json`)
+
+Data restored and extended to the latest available: Upstox index to 2026-12-14, NIFTY weekly options to the 2026-12-08 expiry (the 2026-12-15 expiry had not expired), 1,253 cache days. The calm-morning day sets reproduce round 15 exactly on the IS days (q gap +0.329 / +0.360 / +0.383, NW t 21.0 / 23.3 / 26.6; calm days 918 / 916 / 910 including 100 / 98 / 92 OOS). The OOS days are the same ones round 15 saw (the options data end on the same expiry), so the OOS is **not fresh**; the family size for multiple testing was set to N = 66 (27 round-15 calm series + 39 new) and the clean bar to **|t| >= 3.37** before running.
+
+Two engine facts found while writing the spec: slippage per fill is max(price x pct, Rs 0.10), so a Rs 5-15 wing pays the Rs 0.10 floor and lowering the percentage only helps the ATM legs; brokerage is Rs 20 an order (Rs 160 per fly round trip).
+
+**Result: FAIL, nothing passes any tier.** 39 series (A two-leg 18, B cheaper execution 12, C expiry day only 9); SPA_c over the 39: **p 0.89** (best IS t 0.81, C fly n6 12:30). IS pick per refinement: A = PS o2 w4 11:15 (IS -0.14, OOS -0.70 %/mo, t -1.56); B and C: no series passes the risk gate (the four-leg fly needs Rs 1.39-1.53 lakh of margin in the engine; the two-leg spreads need Rs 76-80k, the naked strangles Rs 2.5-2.8 lakh). The literal "closed as a family" rule (no series with IS > 0) was not triggered: 5 series have IS > 0 (C fly n4 10:30 +0.11, 12:30 +0.22, fly n6 10:30 +0.38, 12:30 +0.29, strangle o6 10:30 +0.05) but every one of them fails the margin gate and none has IS t above 0.81.
+
+| Series | IS %/mo (t, n) | OOS %/mo (t, n) | peak margin Rs | worst day / week % (OOS) |
+|---|---|---|---|---|
+| A CS_atm_w4 1030 | -0.29 (-0.45, 205) | -0.15 (-0.21, 100) | 79,545 | -2.19 / -5.36 |
+| A CS_atm_w4 1115 | -1.34 (-2.38, 198) | +0.43 (0.69, 98) | 79,535 | -2.22 / -3.45 |
+| A CS_atm_w4 1230 | -1.36 (-2.59, 198) | +0.37 (0.76, 92) | 80,087 | -2.28 / -4.07 |
+| A CS_o2_w4 1030 | -0.61 (-1.44, 205) | -0.57 (-1.14, 100) | 79,545 | -2.27 / -3.67 |
+| A CS_o2_w4 1115 | -1.29 (-3.39, 198) | -0.06 (-0.15, 98) | 79,535 | -2.6 / -3.75 |
+| A CS_o2_w4 1230 | -1.01 (-3.02, 198) | +0.15 (0.48, 92) | 80,087 | -1.95 / -3.79 |
+| A PS_atm_w4 1030 | -0.92 (-1.6, 205) | -0.36 (-0.52, 100) | 79,545 | -2.62 / -4.12 |
+| A PS_atm_w4 1115 | -0.76 (-1.39, 198) | -0.44 (-0.7, 98) | 79,535 | -2.98 / -3.89 |
+| A PS_atm_w4 1230 | -0.13 (-0.26, 198) | -1.18 (-2.51, 92) | 80,087 | -2.38 / -3.47 |
+| A PS_o2_w4 1030 | -0.55 (-1.42, 205) | -0.83 (-1.65, 100) | 79,545 | -2.62 / -3.49 |
+| A PS_o2_w4 1115 | -0.14 (-0.4, 198) | -0.70 (-1.56, 98) | 79,535 | -2.73 / -3.18 |
+| A PS_o2_w4 1230 | -0.27 (-0.92, 198) | -0.97 (-3.0, 92) | 80,087 | -2.3 / -3.18 |
+| A strangle_o10 1030 | -0.40 (-1.68, 205) | -0.27 (-1.16, 100) | 261,389 | -2.01 / -1.84 |
+| A strangle_o10 1115 | -0.37 (-3.19, 198) | -0.34 (-1.63, 98) | 261,236 | -2.27 / -2.27 |
+| A strangle_o10 1230 | -0.52 (-4.99, 198) | -0.45 (-2.81, 92) | 264,486 | -1.73 / -2.59 |
+| A strangle_o6 1030 | +0.05 (0.14, 205) | -0.02 (-0.06, 100) | 274,779 | -3.08 / -2.05 |
+| A strangle_o6 1115 | -0.22 (-1.02, 198) | -0.12 (-0.4, 98) | 274,626 | -2.37 / -2.37 |
+| A strangle_o6 1230 | -0.35 (-1.93, 198) | -0.33 (-1.51, 92) | 277,876 | -2.6 / -3.01 |
+| B fly_n4 1030 S1 | -0.87 (-1.75, 205) | -1.44 (-2.58, 100) | 145,699 | -3.83 / -3.83 |
+| B fly_n4 1030 S2 | -0.67 (-1.34, 205) | -1.23 (-2.2, 100) | 145,699 | -3.81 / -3.81 |
+| B fly_n4 1115 S1 | -1.38 (-3.34, 198) | -0.60 (-1.16, 98) | 145,680 | -2.66 / -3.35 |
+| B fly_n4 1115 S2 | -1.18 (-2.86, 198) | -0.42 (-0.81, 98) | 145,680 | -2.64 / -3.13 |
+| B fly_n4 1230 S1 | -1.15 (-2.93, 198) | -0.02 (-0.05, 92) | 146,785 | -2.05 / -2.39 |
+| B fly_n4 1230 S2 | -0.95 (-2.43, 198) | +0.18 (0.5, 92) | 146,785 | -2.04 / -2.36 |
+| B fly_n6 1030 S1 | -0.41 (-0.71, 205) | -1.31 (-2.02, 100) | 152,394 | -4.5 / -4.5 |
+| B fly_n6 1030 S2 | -0.25 (-0.42, 205) | -1.19 (-1.81, 100) | 152,394 | -4.48 / -4.48 |
+| B fly_n6 1115 S1 | -1.30 (-2.75, 198) | -0.29 (-0.5, 98) | 152,375 | -2.65 / -3.91 |
+| B fly_n6 1115 S2 | -1.12 (-2.37, 198) | -0.13 (-0.22, 98) | 152,375 | -2.63 / -4.02 |
+| B fly_n6 1230 S1 | -0.99 (-2.26, 198) | +0.18 (0.43, 92) | 153,480 | -2.09 / -3.68 |
+| B fly_n6 1230 S2 | -0.81 (-1.86, 198) | +0.33 (0.81, 92) | 153,480 | -2.08 / -3.52 |
+| C condor_o3w4 1030 | -0.25 (-1.15, 52) | -0.18 (-0.64, 26) | 145,699 | -2.29 / -2.29 |
+| C condor_o3w4 1115 | -0.40 (-2.24, 44) | -0.45 (-1.92, 23) | 145,680 | -2.56 / -2.56 |
+| C condor_o3w4 1230 | -0.18 (-1.26, 39) | -0.02 (-0.47, 18) | 146,785 | -0.95 / -0.95 |
+| C fly_n4 1030 | +0.11 (0.24, 52) | -0.49 (-0.95, 26) | 145,699 | -3.88 / -3.88 |
+| C fly_n4 1115 | -0.07 (-0.19, 44) | +0.04 (0.08, 23) | 145,680 | -2.71 / -2.71 |
+| C fly_n4 1230 | +0.22 (0.66, 39) | +0.74 (2.7, 18) | 146,785 | -2.1 / -2.1 |
+| C fly_n6 1030 | +0.38 (0.78, 52) | -0.42 (-0.74, 26) | 152,394 | -4.55 / -4.55 |
+| C fly_n6 1115 | -0.01 (-0.02, 44) | +0.14 (0.28, 23) | 152,375 | -2.69 / -2.69 |
+| C fly_n6 1230 | +0.29 (0.81, 39) | +0.79 (2.77, 18) | 153,480 | -2.14 / -2.14 |
+
+Hindsight only (never counts): the best OOS cells are C fly n6 12:30 (+0.79 %/mo, t 2.77, **18 trades**) and C fly n4 12:30 (+0.74, t 2.70, 18 trades); their IS is +0.29 / +0.22 (t 0.81 / 0.66, 39 trades), neighbours at 10:30 are -0.42 / -0.49 OOS, margin Rs 1.46-1.53 lakh. That is one 12:30 expiry-day cell with 18 OOS trades and a margin above the limit; at a Rs 1.5 lakh account it would be about +0.5 %/mo.
+
+**Why it fails (friction decomposition, frictionless D0, statutory-costs-only D1, default, half slippage S1, near-touch S2; IS rupees on calm days, fly n4 | fly n6, entries 10:30 / 11:15 / 12:30):**
+
+| Cell | D0 frictionless | D1 + statutory costs | default | S1 | S2 |
+|---|---|---|---|---|---|
+| fly n4 10:30 (205 trades) | +31,684 | -13,867 | -48,025 | -32,648 | -25,035 |
+| fly n4 11:15 (198) | +7,053 | -36,934 | -65,510 | -51,625 | -44,092 |
+| fly n4 12:30 (198) | +15,486 | -28,487 | -57,264 | -43,098 | -35,613 |
+| fly n6 10:30 (205) | +42,163 | -2,725 | -28,427 | -15,431 | -9,235 |
+| fly n6 11:15 (198) | +7,765 | -35,578 | -62,642 | -48,956 | -42,194 |
+| fly n6 12:30 (197) | +20,040 | -23,279 | -52,036 | -36,986 | -30,387 |
+| condor o3w4 10:30 / 11:15 / 12:30 | +9,636 / -7,502 / -2,450 | -31,914 / -47,628 / -42,574 | -48,206 / -62,364 / -57,777 | | |
+
+- Even with **zero slippage and zero costs** the calm-morning fly earns only Rs 36-206 per trade in the IS (Rs 7k-42k over 4 years, 0.14-0.85 %/mo); statutory costs (brokerage Rs 160 + STT + exchange + GST) take about Rs 222 a trade and default slippage about Rs 165 more (fly n4 10:30: (31,684 + 13,867) / 205 and (-13,867 + 48,025) / 205). Statutory costs alone (D1) make all 9 IS cells negative (fly n6 10:30 only just: -2,725); halving the slippage (S1) or near-touch fills (S2) leaves every IS cell negative.
+- Frictionless gross per trade by day type (IS | OOS, Rs): calm vs busy vs all days. fly n4 10:30: 155 / 102 / 101 | -16 / 18 / 59; 11:15: 36 / 65 / 46 | 168 / -40 / 71; 12:30: 78 / 75 / 81 | 312 / -73 / 60. fly n6 12:30: 102 / 98 / 101 | 343 / -56 / 72. **In the IS the calm tercile earns the same gross as the busy tercile and as all days: the option market already prices the calm morning in its own implied vol.** The +0.33..+0.38 gap is measured against India VIX (a 30-day benchmark that moves slowly); against the option's own price it is zero in-sample. OOS the calm side is better at 11:15 and 12:30 (Rs 168-343 a trade on 92-98 trades) but still below the Rs 387 round-trip friction (222 + 165) and the opposite sign at 10:30.
+- Notes: the OOS days were already seen in round 15 (so no fresh data); no bid/ask history was reachable (the `upstox-bidask-1s-*` sets returned 403), so S1/S2 are sensitivities and not calibrated fills. D0/D1 are diagnostics and cannot pass. Two-leg structures pay Rs 80 brokerage a round trip instead of Rs 160 and still lose (A spreads IS -0.13 to -1.36 %/mo, OOS -1.18 to +0.43 with no pattern; the naked strangles are within -0.5 to +0.05 %/mo IS but need Rs 2.5-2.8 lakh margin).
+
+
+# Round 17 (session-designed: no `round17_*` spec existed; spec `round17_ideas.md` committed before any run, script `research/hunt/round17_ideas.py configs|index|fric`, outputs `results/hunt/round17_*.json`)
+
+New in the method: every idea gets **Gate F** (frictionless short fly n4 at 09:20 and 12:30 on the signal's calm side, mean gross >= Rs 400 a trade in IS and OOS, Welch t vs the other tercile >= 3.2 in IS) on top of the usual index Gate Q, because round 16 showed that a VIX-benchmarked q can pass while the option's own price already contains it. 17 tests were counted (Gate Q 11, Gate F 6), clean bar |t| >= 3.2. **Result: 0 of 3 ideas pass.** One signal passes Gate Q and fails Gate F by a wide margin.
+
+| Idea (family, why new) | Gate Q (index) | Gate F (frictionless fly, IS calm gross vs other tercile; OOS) | Verdict |
+|---|---|---|---|
+| round17_leverage_drawdown (A1: ln of yesterday's close over the previous-252-session high; the price-level state, not VIX, EMA direction or rv20) | q top-minus-bottom -0.120 IS (t -8.5, NW -2.10), halves -0.131 / -0.120 (NW -2.37 / -1.20), OOS -0.020 (NW -0.22); r_day -4.6 bps (t -0.98), r_cc -2.5 (t -0.42) | calm = shallow-drawdown tercile. 09:20: Rs 74 vs 105 (t -0.24); 12:30: Rs -29 vs 172 (t -1.96); OOS 286 / 166 on 52 trades | FAIL (Q 0/3, F 0/2) |
+| round17_leverage_momentum (A2: 20-session return to yesterday's close) | **q gate passes: -0.157 IS (t -11.5, NW -4.28), halves -0.162 / -0.152 (NW -3.01 / -4.13), OOS -0.079 (t -2.37, NW -1.39)**; r_day -1.1 bps, r_cc +5.3 (t 0.87) | calm = high-momentum tercile. 09:20: Rs 36 vs 61 (t -0.21); 12:30: Rs 87 vs 174 (t -0.93); OOS -70 / -68 | **FAIL at Gate F**: a second VIX-benchmarked q signal (after the calm morning) whose option P&L shows no separation, and the sign is the wrong one |
+| round17_last_half_hour (B: ln(15:00 / 14:30) -> 15:00-15:29 return and next gap) | r_last +4.83 bps IS (t 4.62; halves +5.08 / +4.45), OOS +1.0 (t 0.45); next gap +3.2 bps IS (t 0.87), OOS +20.0 (t 2.38) | not run (Gate Q failed the 15 bps bar) | FAIL: the IS effect reproduces the published sign and is 5 bps, a third of the friction bar and gone OOS |
+| round17_geomagnetic_ap (C: ln(1 + Ap of the previous calendar day), GFZ) | q +0.004 IS (t 0.28, NW -1.00), OOS -0.011; r_day +1.2 bps IS (OOS +20.6 bps, t 2.71, sign flips between IS halves); r_cc -1.9 IS, OOS +24.1 (t 2.28) | calm = low-Ap tercile. 09:20: Rs 53 vs 167 (t -0.81); 12:30: Rs 105 vs 73 (t 0.29); OOS -37 / 0 | FAIL (Q 0/3, F 0/2); the OOS return gaps (+20.6 / +24.1 bps) have the opposite or no sign in IS and are 2 of 3 OOS-only comparisons, not a gate pass |
+
+Notes (round 17): signals known before the open use the close of D-1 (A1, A2) or the previous calendar day's Ap (C); terciles are IS cuts; calm side = lower mean IS q. Gate F runs on all four fly n4 series (frictionless and default costs, 09:20 and 12:30; day-level P&L masked by the tercile sets, so no extra sweep per signal). The fly margin in the engine is about Rs 1.39 lakh, so a Gate F pass would still need a two-leg structure before the Rs 1 lakh limit. Rejected in design (see spec): a busy-morning long straddle (not a new family and no frictionless support in round 16), an overnight calm-day strategy (needs the Python overnight simulator and `data/sim`, not restored).

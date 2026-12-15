@@ -1,4 +1,4 @@
-# Tested factor families (closed list), as of round 9 + pre-hunt rounds
+# Tested factor families (closed list), as of round 17 + pre-hunt rounds
 
 Written 2026-12-14 for round 10 (updated after round 10 ran). Before writing a new spec, check its signal against this list. If the signal is a
 re-parameterisation of a family below (new threshold, new time, new instrument for the same signal), it is **not new**.
@@ -146,3 +146,16 @@ Pattern after rounds 8, 12 and 13: three different signals (US VIX, heavyweight 
 | Same-day morning realised/implied -> afternoon realised/implied; sell a fly/condor after a calm morning (10:30, 11:15, 12:30) | round15_calm_morning | index gate **pass by a wide margin** (q gap +0.33 to +0.38, NW t > 20, OOS the same); options fail: calm-morning flies -0.8 to -1.9 %/mo IS, best OOS -0.13 %/mo (12:30 fly n6, t -0.3), margin > Rs 1 lakh; the bleed falls from -6 to -1 %/mo, costs still win |
 
 Pattern after round 15: a q signal now exists that is ten times the earlier ones (intraday persistence, 0.33-0.38 vs 0.04-0.13) and a seller that waits for a calm morning still ends at about break-even after costs. Filtering the days for a four-leg defined-risk structure cannot rescue it; a cheaper structure (two legs, no wings, so more margin) or a better execution (no 0.5 % slippage on the wings) is the only direction left, and both leave the Rs 1 lakh risk limits.
+
+## Added in rounds 16 and 17 (all fail; see LEADERBOARD "Round 16" and "Round 17")
+| Family | Where tested | Verdict |
+|---|---|---|
+| Calm-morning seller, two-leg structures (one-sided credit spreads atm / o2, wing 4; naked strangles o6 / o10) | round16_refine A (18 series) | fail: IS -0.13 to -1.36 %/mo for the spreads, none positive OOS in the IS pick (-0.70), strangles need Rs 2.5-2.8 lakh margin |
+| Calm-morning fly with cheaper execution (half slippage S1, near-touch S2) | round16_refine B (12 series) | fail: every IS cell still negative (Rs 9k-52k over 4 years); statutory costs alone are already negative in all 9 IS cells; margin Rs 1.39-1.53 lakh |
+| Calm-morning fly / condor on expiry day only | round16_refine C (9 series) | fail the margin gate; 12:30 fly n4 / n6 OOS +0.74 / +0.79 %/mo on 18 trades (t 2.7-2.8) but IS +0.22 / +0.29 (t 0.7-0.8), SPA_c p 0.89 over 39 series |
+| **Frictionless option P&L as the gate (own-IV benchmark)** | round16 D0, round17 Gate F | method lesson: calm mornings earn the same frictionless gross as busy mornings in the IS (Rs 36-206 a trade vs 37-150), so a q gap measured against VIX is already priced in the option's own implied vol; round-trip friction of the fly is about Rs 387 (222 statutory + 165 slippage) |
+| Distance from the 252-session high, 20-session momentum (leverage state) -> q and frictionless fly P&L | round17_leverage_drawdown, round17_leverage_momentum | Gate Q: drawdown fail, momentum passes (-0.157 IS, NW t -4.28, OOS -0.079); Gate F fail for both (no separation, momentum wrong sign) |
+| Penultimate half hour -> last half hour return and next gap (closing-session momentum) | round17_last_half_hour | fail: r_last +4.8 bps IS (t 4.62, OOS +1.0), bar 15 bps; next gap IS +3.2 bps |
+| Geomagnetic activity (daily Ap, GFZ) -> q, return, frictionless fly P&L | round17_geomagnetic_ap | fail: q +0.004 IS, no separation of fly P&L |
+
+Pattern after round 17: two vol signals (calm morning, 20-session momentum) pass an index gate against VIX and show no separation in the option's own frictionless P&L. An index q gate against VIX is necessary but no longer sufficient; use the frictionless option P&L (D0) as the primary gate. Not yet tried and needing the Python overnight simulator (`data/sim`): same-day calm -> overnight fly (Strategy W conditioning).
