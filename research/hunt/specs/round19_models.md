@@ -30,3 +30,11 @@ Tier 2 = all except the worst-day / worst-week limits. Anything else fails. Neig
 
 ## 4. Outputs
 `results/hunt/round19_models.json` (every series, IS / OOS / FRESH), table in LEADERBOARD.md "Round 19", and for the best series a plain-words trade rule sized for Rs 1 lakh with its margin, worst day and costs.
+
+## 5. Amendment A (written after the first run of section 1-3 and before the second run; disclosed)
+**What happened.** The first run (wings w = 100 and 200, 20 series, results kept in `results/hunt/round19_models_narrow_wings.json`) lost in every series: OOS net -1.4 to -3.4 %/mo for the 16 model series, SPA_c p 1.00. A frictionless check shows why and it is a
+design flaw of my spec, not a model result: the overnight ATM straddle earns +Rs 241 a night frictionless (969 nights), but the iron fly with wings 100 earns +Rs 16 (sd 4.1 points) and with wings 200 +Rs 57 (sd 10.7 points), because the bought wings give back almost all of the
+edge; the round-trip friction of 8 legs is about Rs 500. No signal can rescue a structure whose unconditional frictionless gross is 3 % of its friction.
+**Amendment.** Wider wings are the only way to keep the straddle's premium inside Rs 1 lakh of real margin: w = **400** (Rs 73,684, quotes exist for the whole period) and w = **800** (Rs 91,493; quotes only in the Upstox era, from 2024-10, so no WF-IS beyond 2024-10..12 and it cannot reach Tier 1 on the WF-IS rule; reported OOS only).
+Everything else is unchanged: same five models, same schedule, same rule, no tuning. The SPA_c family is now **all 32 model series** (16 narrow + 16 wide), the Tier bars are unchanged, and the wide wings were chosen from the margin table and the frictionless check above, not from any model result.
+The wing choice is **not a free parameter that was tuned**: the two wide wings are the two margin-feasible widths in the round 13 measurement that have quotes; if neither works, "no rule".
