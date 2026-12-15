@@ -1,0 +1,2893 @@
+{
+ "A1 naked straddle|M0": {
+  "structure": "A1 naked straddle",
+  "model": "M0",
+  "margin_today": 198654.69,
+  "dropped": 0,
+  "signals": 735,
+  "wf_is": {
+   "spec": {
+    "n": 359,
+    "mean_rs": -48.43196620207253,
+    "win": 0.5793871866295265,
+    "net_pct_mo": -0.5121381381726475,
+    "t": -0.6303837006226112,
+    "worst_night_pct": -6.002548473916149,
+    "worst_week_pct": -6.226764704758237,
+    "worst_night_rs": -11290.0468323628,
+    "months_with_trade": 23,
+    "months_profitable": 0.34782608695652173,
+    "months": 22.308008213552363,
+    "mean_margin": 164621.17800208525
+   },
+   "half_slip": {
+    "n": 359,
+    "mean_rs": 13.469149829611359,
+    "win": 0.6155988857938719,
+    "net_pct_mo": 0.08488094148982023,
+    "t": 0.10473608358612241,
+    "worst_night_pct": -5.886913441808055,
+    "worst_week_pct": -5.990755432519292,
+    "worst_night_rs": -11163.800580875068,
+    "months_with_trade": 23,
+    "months_profitable": 0.43478260869565216,
+    "months": 22.308008213552363,
+    "mean_margin": 164621.17800208525
+   },
+   "statutory": {
+    "n": 359,
+    "mean_rs": 76.81158200968659,
+    "win": 0.6350974930362117,
+    "net_pct_mo": 0.6970727314112125,
+    "t": 0.8624884043510731,
+    "worst_night_pct": -5.820024011704137,
+    "worst_week_pct": -5.751244861760198,
+    "worst_night_rs": -11036.953079883247,
+    "months_with_trade": 23,
+    "months_profitable": 0.5652173913043478,
+    "months": 22.308008213552363,
+    "mean_margin": 164621.17800208525
+   },
+   "frictionless": {
+    "n": 359,
+    "mean_rs": 200.9025110474536,
+    "win": 0.6740947075208914,
+    "net_pct_mo": 1.9195347152654167,
+    "t": 2.3764283926167304,
+    "worst_night_pct": -5.742927809421315,
+    "worst_week_pct": -5.4395738456894644,
+    "worst_night_rs": -10890.749702453613,
+    "months_with_trade": 23,
+    "months_profitable": 0.7391304347826086,
+    "months": 22.308008213552363,
+    "mean_margin": 164621.17800208525
+   }
+  },
+  "oos": {
+   "spec": {
+    "n": 361,
+    "mean_rs": 37.93082613493632,
+    "win": 0.6343490304709142,
+    "net_pct_mo": 0.30036776768095763,
+    "t": 0.15223779086191094,
+    "worst_night_pct": -28.58354118671945,
+    "worst_week_pct": -29.227749913132577,
+    "worst_night_rs": -50210.062984933,
+    "months_with_trade": 23,
+    "months_profitable": 0.6086956521739131,
+    "months": 22.143737166324435,
+    "mean_margin": 186770.65069231985
+   },
+   "half_slip": {
+    "n": 361,
+    "mean_rs": 115.96402835100277,
+    "win": 0.6509695290858726,
+    "net_pct_mo": 0.9865399030548897,
+    "t": 0.5012837604892539,
+    "worst_night_pct": -28.469785197197545,
+    "worst_week_pct": -29.046602049196842,
+    "worst_night_rs": -50010.238359933,
+    "months_with_trade": 23,
+    "months_profitable": 0.6521739130434783,
+    "months": 22.143737166324435,
+    "mean_margin": 186770.65069231985
+   },
+   "statutory": {
+    "n": 361,
+    "mean_rs": 195.03795979144604,
+    "win": 0.6620498614958449,
+    "net_pct_mo": 1.6818225432057596,
+    "t": 0.8567971448308475,
+    "worst_night_pct": -28.352328893303007,
+    "worst_week_pct": -28.858121119460346,
+    "worst_night_rs": -49803.913734933,
+    "months_with_trade": 23,
+    "months_profitable": 0.7391304347826086,
+    "months": 22.143737166324435,
+    "mean_margin": 186770.65069231985
+   },
+   "frictionless": {
+    "n": 361,
+    "mean_rs": 326.7789473684211,
+    "win": 0.6842105263157895,
+    "net_pct_mo": 2.8357071829483966,
+    "t": 1.4452799212863934,
+    "worst_night_pct": -28.264851335314674,
+    "worst_week_pct": -28.632772776555846,
+    "worst_night_rs": -49650.25,
+    "months_with_trade": 23,
+    "months_profitable": 0.782608695652174,
+    "months": 22.143737166324435,
+    "mean_margin": 186770.65069231985
+   }
+  },
+  "fresh": {
+   "spec": {
+    "n": 15,
+    "mean_rs": 670.7116516246672,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 5.091174747821586,
+    "t": 1.773292966284064,
+    "worst_night_pct": -0.7257602614329491,
+    "worst_week_pct": 0.18783753941592385,
+    "worst_night_rs": -1424.6815599450001,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 195997.99434344377
+   },
+   "half_slip": {
+    "n": 15,
+    "mean_rs": 766.9901932913334,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 5.828670015977302,
+    "t": 2.0444888121472955,
+    "worst_night_pct": -0.6771721684292158,
+    "worst_week_pct": 0.3622365728242638,
+    "worst_night_rs": -1329.302184945,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 195997.99434344377
+   },
+   "statutory": {
+    "n": 15,
+    "mean_rs": 863.7280682913336,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 6.569722422763484,
+    "t": 2.320670161010265,
+    "worst_night_pct": -0.6285840754254824,
+    "worst_week_pct": 0.5366356062326026,
+    "worst_night_rs": -1233.9228099449995,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 195997.99434344377
+   },
+   "frictionless": {
+    "n": 15,
+    "mean_rs": 1004.4666666666669,
+    "win": 0.7333333333333333,
+    "net_pct_mo": 7.647193781621746,
+    "t": 2.7084114083602935,
+    "worst_night_pct": -0.5579414717525535,
+    "worst_week_pct": 0.7629559654464007,
+    "worst_night_rs": -1095.2499999999995,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 195997.99434344377
+   }
+  }
+ },
+ "A1 naked straddle|M1": {
+  "structure": "A1 naked straddle",
+  "model": "M1",
+  "margin_today": 198654.69,
+  "dropped": 0,
+  "signals": 221,
+  "wf_is": {
+   "spec": {
+    "n": 106,
+    "mean_rs": 93.11838412444723,
+    "win": 0.6698113207547169,
+    "net_pct_mo": 0.25761491306786977,
+    "t": 0.6146378598824687,
+    "worst_night_pct": -6.002548473916149,
+    "worst_week_pct": -6.002548473916149,
+    "worst_night_rs": -10718.58600712569,
+    "months_with_trade": 19,
+    "months_profitable": 0.631578947368421,
+    "months": 22.308008213552363,
+    "mean_margin": 167728.27063995384
+   },
+   "half_slip": {
+    "n": 106,
+    "mean_rs": 153.59259060699276,
+    "win": 0.6981132075471698,
+    "net_pct_mo": 0.426834905442218,
+    "t": 1.0260626114396179,
+    "worst_night_pct": -5.863984085520791,
+    "worst_week_pct": -5.863984085520791,
+    "worst_night_rs": -10471.15538311751,
+    "months_with_trade": 19,
+    "months_profitable": 0.6842105263157895,
+    "months": 22.308008213552363,
+    "mean_margin": 167728.27063995384
+   },
+   "statutory": {
+    "n": 106,
+    "mean_rs": 215.41432066859574,
+    "win": 0.7264150943396226,
+    "net_pct_mo": 0.6002855356298061,
+    "t": 1.4543558384074267,
+    "worst_night_pct": -5.725419697125432,
+    "worst_week_pct": -5.725419697125432,
+    "worst_night_rs": -10223.72475910933,
+    "months_with_trade": 19,
+    "months_profitable": 0.7368421052631579,
+    "months": 22.308008213552363,
+    "mean_margin": 167728.27063995384
+   },
+   "frictionless": {
+    "n": 106,
+    "mean_rs": 338.90753562000566,
+    "win": 0.7358490566037735,
+    "net_pct_mo": 0.9533417571746473,
+    "t": 2.3162932982714692,
+    "worst_night_pct": -5.611190939752275,
+    "worst_week_pct": -5.611190939752275,
+    "worst_night_rs": -10019.749603271484,
+    "months_with_trade": 19,
+    "months_profitable": 0.7368421052631579,
+    "months": 22.308008213552363,
+    "mean_margin": 167728.27063995384
+   }
+  },
+  "oos": {
+   "spec": {
+    "n": 109,
+    "mean_rs": 563.2660720878073,
+    "win": 0.7339449541284404,
+    "net_pct_mo": 1.4760191204968358,
+    "t": 2.5025689396594606,
+    "worst_night_pct": -5.351355301717281,
+    "worst_week_pct": -5.467921226220171,
+    "worst_night_rs": -9857.854238590002,
+    "months_with_trade": 20,
+    "months_profitable": 0.6,
+    "months": 22.143737166324435,
+    "mean_margin": 188500.34641269955
+   },
+   "half_slip": {
+    "n": 109,
+    "mean_rs": 635.7727521336788,
+    "win": 0.7522935779816514,
+    "net_pct_mo": 1.6663836823378526,
+    "t": 2.8388198090239345,
+    "worst_night_pct": -5.256733154961305,
+    "worst_week_pct": -5.290642557078252,
+    "worst_night_rs": -9683.548613590003,
+    "months_with_trade": 20,
+    "months_profitable": 0.65,
+    "months": 22.143737166324435,
+    "mean_margin": 188500.34641269955
+   },
+   "statutory": {
+    "n": 109,
+    "mean_rs": 709.5285950235872,
+    "win": 0.7522935779816514,
+    "net_pct_mo": 1.8600204291850628,
+    "t": 3.184154430201977,
+    "worst_night_pct": -5.159773352036926,
+    "worst_week_pct": -5.110127181935255,
+    "worst_night_rs": -9504.936738589999,
+    "months_with_trade": 20,
+    "months_profitable": 0.65,
+    "months": 22.143737166324435,
+    "mean_margin": 188500.34641269955
+   },
+   "frictionless": {
+    "n": 109,
+    "mean_rs": 839.0784403669724,
+    "win": 0.7614678899082569,
+    "net_pct_mo": 2.1992204229614205,
+    "t": 3.7700868909245866,
+    "worst_night_pct": -5.0669800118056445,
+    "worst_week_pct": -4.870924992568588,
+    "worst_night_rs": -9333.999999999998,
+    "months_with_trade": 20,
+    "months_profitable": 0.75,
+    "months": 22.143737166324435,
+    "mean_margin": 188500.34641269955
+   }
+  },
+  "fresh": {
+   "spec": {
+    "n": 6,
+    "mean_rs": 1165.416670168334,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 3.553548127918554,
+    "t": 1.8279703263502178,
+    "worst_night_pct": -0.6368850337135862,
+    "worst_week_pct": 0.817939600483891,
+    "worst_night_rs": -1245.8140729000013,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 196472.9265649348
+   },
+   "half_slip": {
+    "n": 6,
+    "mean_rs": 1250.4231285016679,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 3.813503657622214,
+    "t": 1.9755035887843742,
+    "worst_night_pct": -0.5908624558608572,
+    "worst_week_pct": 0.9180621609388858,
+    "worst_night_rs": -1155.7890729000012,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 196472.9265649348
+   },
+   "statutory": {
+    "n": 6,
+    "mean_rs": 1335.4945868350005,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 4.073656023143049,
+    "t": 2.1248044710569665,
+    "worst_night_pct": -0.544839878008128,
+    "worst_week_pct": 1.0181847213938777,
+    "worst_night_rs": -1065.7640729000007,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 196472.9265649348
+   },
+   "frictionless": {
+    "n": 6,
+    "mean_rs": 1471.1666666666672,
+    "win": 0.8333333333333334,
+    "net_pct_mo": 4.488163670045646,
+    "t": 2.346975599602216,
+    "worst_night_pct": -0.47517896266716525,
+    "worst_week_pct": 1.162223833293417,
+    "worst_night_rs": -929.5000000000007,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 196472.9265649348
+   }
+  },
+  "spa_p": 0.035,
+  "placebo_p": 0.041,
+  "edge_kept_wf_is": 1.0,
+  "edge_kept_oos": 1.0,
+  "edge_kept_fresh": 1.0
+ },
+ "A strangle +-100|M0": {
+  "structure": "A strangle +-100",
+  "model": "M0",
+  "margin_today": 198214.89999999997,
+  "dropped": 0,
+  "signals": 735,
+  "wf_is": {
+   "spec": {
+    "n": 359,
+    "mean_rs": -1.2279347505184515,
+    "win": 0.6183844011142061,
+    "net_pct_mo": -0.04582932153472289,
+    "t": -0.0624509398330763,
+    "worst_night_pct": -6.268996104139922,
+    "worst_week_pct": -5.285506444761954,
+    "worst_night_rs": -11169.591654572341,
+    "months_with_trade": 23,
+    "months_profitable": 0.43478260869565216,
+    "months": 22.308008213552363,
+    "mean_margin": 164256.7328038695
+   },
+   "half_slip": {
+    "n": 359,
+    "mean_rs": 32.28913417544531,
+    "win": 0.6267409470752089,
+    "net_pct_mo": 0.27055896767380155,
+    "t": 0.36965874528094766,
+    "worst_night_pct": -6.146436116969819,
+    "worst_week_pct": -5.179898504302054,
+    "worst_night_rs": -10951.224154076426,
+    "months_with_trade": 23,
+    "months_profitable": 0.43478260869565216,
+    "months": 22.308008213552363,
+    "mean_margin": 164256.7328038695
+   },
+   "statutory": {
+    "n": 359,
+    "mean_rs": 73.67718708573216,
+    "win": 0.649025069637883,
+    "net_pct_mo": 0.6707015901207124,
+    "t": 0.9188997711894864,
+    "worst_night_pct": -6.023876129799721,
+    "worst_week_pct": -5.068295817475164,
+    "worst_night_rs": -10732.856653580517,
+    "months_with_trade": 23,
+    "months_profitable": 0.4782608695652174,
+    "months": 22.308008213552363,
+    "mean_margin": 164256.7328038695
+   },
+   "frictionless": {
+    "n": 359,
+    "mean_rs": 185.45820186795626,
+    "win": 0.6963788300835655,
+    "net_pct_mo": 1.774317727265801,
+    "t": 2.432540270855991,
+    "worst_night_pct": -5.9173190177273876,
+    "worst_week_pct": -4.82222831006562,
+    "worst_night_rs": -10543.00178527832,
+    "months_with_trade": 23,
+    "months_profitable": 0.7391304347826086,
+    "months": 22.308008213552363,
+    "mean_margin": 164256.7328038695
+   }
+  },
+  "oos": {
+   "spec": {
+    "n": 361,
+    "mean_rs": 93.80911143379778,
+    "win": 0.6565096952908587,
+    "net_pct_mo": 0.7891967676583167,
+    "t": 0.4138974653705794,
+    "worst_night_pct": -28.155165347810136,
+    "worst_week_pct": -28.515479198479547,
+    "worst_night_rs": -49348.083538800005,
+    "months_with_trade": 23,
+    "months_profitable": 0.6521739130434783,
+    "months": 22.143737166324435,
+    "mean_margin": 186357.17007191278
+   },
+   "half_slip": {
+    "n": 361,
+    "mean_rs": 143.3209348409999,
+    "win": 0.667590027700831,
+    "net_pct_mo": 1.2268582898177147,
+    "t": 0.6450672587602951,
+    "worst_night_pct": -28.057900022587035,
+    "worst_week_pct": -28.381259737162733,
+    "worst_night_rs": -49177.6047888,
+    "months_with_trade": 23,
+    "months_profitable": 0.7391304347826086,
+    "months": 22.143737166324435,
+    "mean_margin": 186357.17007191278
+   },
+   "statutory": {
+    "n": 361,
+    "mean_rs": 197.70708304044592,
+    "win": 0.6786703601108033,
+    "net_pct_mo": 1.7067717528831563,
+    "t": 0.8996256651000964,
+    "worst_night_pct": -27.956926172905906,
+    "worst_week_pct": -28.237442738611925,
+    "worst_night_rs": -49000.6260388,
+    "months_with_trade": 23,
+    "months_profitable": 0.7391304347826086,
+    "months": 22.143737166324435,
+    "mean_margin": 186357.17007191278
+   },
+   "frictionless": {
+    "n": 361,
+    "mean_rs": 316.68324099722986,
+    "win": 0.7091412742382271,
+    "net_pct_mo": 2.751209059383797,
+    "t": 1.450758897797567,
+    "worst_night_pct": -27.87697835104478,
+    "worst_week_pct": -28.033335965876383,
+    "worst_night_rs": -48860.5,
+    "months_with_trade": 23,
+    "months_profitable": 0.782608695652174,
+    "months": 22.143737166324435,
+    "mean_margin": 186357.17007191278
+   }
+  },
+  "fresh": {
+   "spec": {
+    "n": 15,
+    "mean_rs": 730.2686211139996,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 5.567079694535978,
+    "t": 2.1160458209420714,
+    "worst_night_pct": -0.6447992146955971,
+    "worst_week_pct": 0.3985740586771348,
+    "worst_night_rs": -1262.9512673250008,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 195564.0858465827
+   },
+   "half_slip": {
+    "n": 15,
+    "mean_rs": 797.7153294473334,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 6.085043541927848,
+    "t": 2.3296946410342647,
+    "worst_night_pct": -0.6117006057700565,
+    "worst_week_pct": 0.5280160471585835,
+    "worst_night_rs": -1198.1218923250012,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 195564.0858465827
+   },
+   "statutory": {
+    "n": 15,
+    "mean_rs": 866.7675377806665,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 6.615300863830256,
+    "t": 2.550153604752211,
+    "worst_night_pct": -0.5766440392793,
+    "worst_week_pct": 0.6594159932052488,
+    "worst_night_rs": -1129.4575173250012,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 195564.0858465827
+   },
+   "frictionless": {
+    "n": 15,
+    "mean_rs": 994.0666666666665,
+    "win": 0.7333333333333333,
+    "net_pct_mo": 7.592056412334024,
+    "t": 2.9343110212800827,
+    "worst_night_pct": -0.512719396314933,
+    "worst_week_pct": 0.8653448974097149,
+    "worst_night_rs": -1004.2500000000011,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 195564.0858465827
+   }
+  }
+ },
+ "A strangle +-100|M1": {
+  "structure": "A strangle +-100",
+  "model": "M1",
+  "margin_today": 198214.89999999997,
+  "dropped": 0,
+  "signals": 221,
+  "wf_is": {
+   "spec": {
+    "n": 106,
+    "mean_rs": 107.38985075404054,
+    "win": 0.7169811320754716,
+    "net_pct_mo": 0.30358260339868687,
+    "t": 0.7836619571634528,
+    "worst_night_pct": -6.268996104139922,
+    "worst_week_pct": -6.268996104139922,
+    "worst_night_rs": -11169.591654572341,
+    "months_with_trade": 19,
+    "months_profitable": 0.6842105263157895,
+    "months": 22.308008213552363,
+    "mean_margin": 167356.94683106343
+   },
+   "half_slip": {
+    "n": 106,
+    "mean_rs": 139.3030724205745,
+    "win": 0.7169811320754716,
+    "net_pct_mo": 0.39083515443209327,
+    "t": 1.017626224145213,
+    "worst_night_pct": -6.146436116969819,
+    "worst_week_pct": -6.146436116969819,
+    "worst_night_rs": -10951.224154076426,
+    "months_with_trade": 19,
+    "months_profitable": 0.6842105263157895,
+    "months": 22.308008213552363,
+    "mean_margin": 167356.94683106343
+   },
+   "statutory": {
+    "n": 106,
+    "mean_rs": 179.66522100431067,
+    "win": 0.7264150943396226,
+    "net_pct_mo": 0.5043635309761018,
+    "t": 1.3246517659439279,
+    "worst_night_pct": -6.023876129799721,
+    "worst_week_pct": -6.023876129799721,
+    "worst_night_rs": -10732.856653580517,
+    "months_with_trade": 19,
+    "months_profitable": 0.7368421052631579,
+    "months": 22.308008213552363,
+    "mean_margin": 167356.94683106343
+   },
+   "frictionless": {
+    "n": 106,
+    "mean_rs": 290.899508418677,
+    "win": 0.7547169811320755,
+    "net_pct_mo": 0.8230942623696377,
+    "t": 2.168826453520012,
+    "worst_night_pct": -5.9173190177273876,
+    "worst_week_pct": -5.9173190177273876,
+    "worst_night_rs": -10543.00178527832,
+    "months_with_trade": 19,
+    "months_profitable": 0.7368421052631579,
+    "months": 22.308008213552363,
+    "mean_margin": 167356.94683106343
+   }
+  },
+  "oos": {
+   "spec": {
+    "n": 109,
+    "mean_rs": 569.27522812011,
+    "win": 0.7522935779816514,
+    "net_pct_mo": 1.494642134120898,
+    "t": 2.7731242972706074,
+    "worst_night_pct": -5.01765912404215,
+    "worst_week_pct": -5.07707740262698,
+    "worst_night_rs": -9222.682004529996,
+    "months_with_trade": 20,
+    "months_profitable": 0.7,
+    "months": 22.143737166324435,
+    "mean_margin": 188083.03652009723
+   },
+   "half_slip": {
+    "n": 109,
+    "mean_rs": 613.3843175696513,
+    "win": 0.7614678899082569,
+    "net_pct_mo": 1.6109632973862902,
+    "t": 3.003755294179362,
+    "worst_night_pct": -4.940031457420725,
+    "worst_week_pct": -4.949452148992877,
+    "worst_night_rs": -9079.99887953,
+    "months_with_trade": 20,
+    "months_profitable": 0.75,
+    "months": 22.143737166324435,
+    "mean_margin": 188083.03652009723
+   },
+   "statutory": {
+    "n": 109,
+    "mean_rs": 663.513868028367,
+    "win": 0.7614678899082569,
+    "net_pct_mo": 1.7429726650339745,
+    "t": 3.264959577251725,
+    "worst_night_pct": -4.859353674634568,
+    "worst_week_pct": -4.8162807257933515,
+    "worst_night_rs": -8931.709504529998,
+    "months_with_trade": 20,
+    "months_profitable": 0.75,
+    "months": 22.143737166324435,
+    "mean_margin": 188083.03652009723
+   },
+   "frictionless": {
+    "n": 109,
+    "mean_rs": 780.4770642201835,
+    "win": 0.7798165137614679,
+    "net_pct_mo": 2.049898357888575,
+    "t": 3.8452536221134253,
+    "worst_night_pct": -4.774094866530499,
+    "worst_week_pct": -4.5997232995537845,
+    "worst_night_rs": -8774.999999999998,
+    "months_with_trade": 20,
+    "months_profitable": 0.75,
+    "months": 22.143737166324435,
+    "mean_margin": 188083.03652009723
+   }
+  },
+  "fresh": {
+   "spec": {
+    "n": 6,
+    "mean_rs": 1136.5506630524999,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 3.474067047016569,
+    "t": 1.9082250071823423,
+    "worst_night_pct": -0.5686228239712979,
+    "worst_week_pct": 0.8133045456629229,
+    "worst_night_rs": -1109.8235902199995,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 196037.96664340465
+   },
+   "half_slip": {
+    "n": 6,
+    "mean_rs": 1193.0871213858338,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 3.6474463024194916,
+    "t": 2.017439049598002,
+    "worst_night_pct": -0.5372180707272156,
+    "worst_week_pct": 0.8842416367181238,
+    "worst_night_rs": -1048.5285902199996,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 196037.96664340465
+   },
+   "statutory": {
+    "n": 6,
+    "mean_rs": 1250.7800380525002,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 3.824335778797619,
+    "t": 2.1284135121755874,
+    "worst_night_pct": -0.5058133174831333,
+    "worst_week_pct": 0.9551787277733228,
+    "worst_night_rs": -987.2335902199998,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 196037.96664340465
+   },
+   "frictionless": {
+    "n": 6,
+    "mean_rs": 1373.125,
+    "win": 0.8333333333333334,
+    "net_pct_mo": 4.198961368627048,
+    "t": 2.342513164823851,
+    "worst_night_pct": -0.44293024193668695,
+    "worst_week_pct": 1.0855806887425263,
+    "worst_night_rs": -864.4999999999998,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 196037.96664340465
+   }
+  },
+  "spa_p": 0.035,
+  "placebo_p": 0.066,
+  "edge_kept_wf_is": 0.8583447632301783,
+  "edge_kept_oos": 0.9301598356869241,
+  "edge_kept_fresh": 0.9333578792341676
+ },
+ "A strangle +-200|M0": {
+  "structure": "A strangle +-200",
+  "model": "M0",
+  "margin_today": 196999.72499999998,
+  "dropped": 3,
+  "signals": 735,
+  "wf_is": {
+   "spec": {
+    "n": 356,
+    "mean_rs": 75.0556948575111,
+    "win": 0.6376404494382022,
+    "net_pct_mo": 0.6507333152227717,
+    "t": 1.3469577456748594,
+    "worst_night_pct": -3.2963922436085418,
+    "worst_week_pct": -3.7211846879983663,
+    "worst_night_rs": -6261.75332666301,
+    "months_with_trade": 23,
+    "months_profitable": 0.43478260869565216,
+    "months": 22.308008213552363,
+    "mean_margin": 163209.1847460055
+   },
+   "half_slip": {
+    "n": 356,
+    "mean_rs": 90.97978190029276,
+    "win": 0.6404494382022472,
+    "net_pct_mo": 0.7969794055337672,
+    "t": 1.6463331332401079,
+    "worst_night_pct": -3.2471627173199638,
+    "worst_week_pct": -3.6440563559689,
+    "worst_night_rs": -6241.72520166301,
+    "months_with_trade": 23,
+    "months_profitable": 0.4782608695652174,
+    "months": 22.308008213552363,
+    "mean_margin": 163209.1847460055
+   },
+   "statutory": {
+    "n": 356,
+    "mean_rs": 122.55189777003461,
+    "win": 0.6713483146067416,
+    "net_pct_mo": 1.104916412848748,
+    "t": 2.281302989310889,
+    "worst_night_pct": -3.196368077560495,
+    "worst_week_pct": -3.556457493353969,
+    "worst_night_rs": -6202.19707666301,
+    "months_with_trade": 23,
+    "months_profitable": 0.5652173913043478,
+    "months": 22.308008213552363,
+    "mean_margin": 163209.1847460055
+   },
+   "frictionless": {
+    "n": 356,
+    "mean_rs": 226.8572961249713,
+    "win": 0.7415730337078652,
+    "net_pct_mo": 2.1340370778426494,
+    "t": 4.403492012543726,
+    "worst_night_pct": -3.123072137337135,
+    "worst_week_pct": -3.3627171353879763,
+    "worst_night_rs": -6100.250024795532,
+    "months_with_trade": 23,
+    "months_profitable": 0.8695652173913043,
+    "months": 22.308008213552363,
+    "mean_margin": 163209.1847460055
+   }
+  },
+  "oos": {
+   "spec": {
+    "n": 361,
+    "mean_rs": 81.02206814056233,
+    "win": 0.6952908587257618,
+    "net_pct_mo": 0.6821760357318944,
+    "t": 0.38726942206336373,
+    "worst_night_pct": -27.07733561026021,
+    "worst_week_pct": -27.095256538740525,
+    "worst_night_rs": -47167.999707485,
+    "months_with_trade": 23,
+    "months_profitable": 0.6086956521739131,
+    "months": 22.143737166324435,
+    "mean_margin": 185214.68999527808
+   },
+   "half_slip": {
+    "n": 361,
+    "mean_rs": 111.03805082754288,
+    "win": 0.7119113573407202,
+    "net_pct_mo": 0.9500377248528877,
+    "t": 0.5406443204993362,
+    "worst_night_pct": -26.993197200992615,
+    "worst_week_pct": -26.995084487647308,
+    "worst_night_rs": -47021.432832485,
+    "months_with_trade": 23,
+    "months_profitable": 0.7391304347826086,
+    "months": 22.143737166324435,
+    "mean_margin": 185214.68999527808
+   },
+   "statutory": {
+    "n": 361,
+    "mean_rs": 151.69732437324927,
+    "win": 0.7146814404432132,
+    "net_pct_mo": 1.3109734463304241,
+    "t": 0.747744575642736,
+    "worst_night_pct": -26.905327391569024,
+    "worst_week_pct": -26.876928740954263,
+    "worst_night_rs": -46868.365957485,
+    "months_with_trade": 23,
+    "months_profitable": 0.7391304347826086,
+    "months": 22.143737166324435,
+    "mean_margin": 185214.68999527808
+   },
+   "frictionless": {
+    "n": 361,
+    "mean_rs": 262.23088642659275,
+    "win": 0.7423822714681441,
+    "net_pct_mo": 2.28712781958098,
+    "t": 1.305005793748276,
+    "worst_night_pct": -26.83063282171402,
+    "worst_week_pct": -26.685449824729922,
+    "worst_night_rs": -46738.25,
+    "months_with_trade": 23,
+    "months_profitable": 0.782608695652174,
+    "months": 22.143737166324435,
+    "mean_margin": 185214.68999527808
+   }
+  },
+  "fresh": {
+   "spec": {
+    "n": 15,
+    "mean_rs": 664.4838576410002,
+    "win": 0.7333333333333333,
+    "net_pct_mo": 5.106445724633642,
+    "t": 2.3772087648022553,
+    "worst_night_pct": -0.4966332196196808,
+    "worst_week_pct": 0.4635066702791438,
+    "worst_night_rs": -966.7789401599996,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 194365.1619109017
+   },
+   "half_slip": {
+    "n": 15,
+    "mean_rs": 709.5727326409998,
+    "win": 0.7333333333333333,
+    "net_pct_mo": 5.4550104295502875,
+    "t": 2.560801112363872,
+    "worst_night_pct": -0.47487935801367287,
+    "worst_week_pct": 0.5611565979346914,
+    "worst_night_rs": -924.4314401600011,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 194365.1619109017
+   },
+   "statutory": {
+    "n": 15,
+    "mean_rs": 759.5777743076668,
+    "win": 0.7333333333333333,
+    "net_pct_mo": 5.84135533011037,
+    "t": 2.7583239260056587,
+    "worst_night_pct": -0.4497864539508703,
+    "worst_week_pct": 0.6616705397066905,
+    "worst_night_rs": -875.5839401600002,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 194365.1619109017
+   },
+   "frictionless": {
+    "n": 15,
+    "mean_rs": 876.85,
+    "win": 0.7333333333333333,
+    "net_pct_mo": 6.746714192586163,
+    "t": 3.1943021141336527,
+    "worst_night_pct": -0.39066796744482324,
+    "worst_week_pct": 0.856990917171783,
+    "worst_night_rs": -760.5000000000002,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 194365.1619109017
+   }
+  }
+ },
+ "A strangle +-200|M1": {
+  "structure": "A strangle +-200",
+  "model": "M1",
+  "margin_today": 196999.72499999998,
+  "dropped": 1,
+  "signals": 221,
+  "wf_is": {
+   "spec": {
+    "n": 105,
+    "mean_rs": 169.23260776734972,
+    "win": 0.7238095238095238,
+    "net_pct_mo": 0.4620843395331686,
+    "t": 2.5338990725156885,
+    "worst_night_pct": -1.8396618042834534,
+    "worst_week_pct": -0.7624602157938091,
+    "worst_night_rs": -3537.4454630579635,
+    "months_with_trade": 19,
+    "months_profitable": 0.8421052631578947,
+    "months": 22.308008213552363,
+    "mean_margin": 166228.58096620484
+   },
+   "half_slip": {
+    "n": 105,
+    "mean_rs": 183.16911840016428,
+    "win": 0.7238095238095238,
+    "net_pct_mo": 0.499270174295104,
+    "t": 2.730334987659398,
+    "worst_night_pct": -1.83061091883391,
+    "worst_week_pct": -0.7209991891905292,
+    "worst_night_rs": -3520.041713305918,
+    "months_with_trade": 19,
+    "months_profitable": 0.8421052631578947,
+    "months": 22.308008213552363,
+    "mean_margin": 166228.58096620484
+   },
+   "statutory": {
+    "n": 105,
+    "mean_rs": 213.109867169543,
+    "win": 0.7428571428571429,
+    "net_pct_mo": 0.5843618766760909,
+    "t": 3.193885694791544,
+    "worst_night_pct": -1.8128133792538896,
+    "worst_week_pct": -0.6758803095785032,
+    "worst_night_rs": -3485.819213553874,
+    "months_with_trade": 19,
+    "months_profitable": 0.8421052631578947,
+    "months": 22.308008213552363,
+    "mean_margin": 166228.58096620484
+   },
+   "frictionless": {
+    "n": 105,
+    "mean_rs": 316.50664899247033,
+    "win": 0.8095238095238095,
+    "net_pct_mo": 0.8803546088371709,
+    "t": 4.807697265118627,
+    "worst_night_pct": -1.7594718163350347,
+    "worst_week_pct": -0.6069528328818031,
+    "worst_night_rs": -3383.249888420105,
+    "months_with_trade": 19,
+    "months_profitable": 0.8421052631578947,
+    "months": 22.308008213552363,
+    "mean_margin": 166228.58096620484
+   }
+  },
+  "oos": {
+   "spec": {
+    "n": 109,
+    "mean_rs": 456.5783303247981,
+    "win": 0.7706422018348624,
+    "net_pct_mo": 1.2048131379694642,
+    "t": 2.6898394398809056,
+    "worst_night_pct": -4.390748829688586,
+    "worst_week_pct": -4.221039101203782,
+    "worst_night_rs": -8020.9165312449995,
+    "months_with_trade": 20,
+    "months_profitable": 0.75,
+    "months": 22.143737166324435,
+    "mean_margin": 186929.97585763797
+   },
+   "half_slip": {
+    "n": 109,
+    "mean_rs": 482.3187328477338,
+    "win": 0.7889908256880734,
+    "net_pct_mo": 1.2732851651275403,
+    "t": 2.8564670294787184,
+    "worst_night_pct": -4.328013662826765,
+    "worst_week_pct": -4.1325397448479055,
+    "worst_night_rs": -7906.313406245003,
+    "months_with_trade": 20,
+    "months_profitable": 0.75,
+    "months": 22.143737166324435,
+    "mean_margin": 186929.97585763797
+   },
+   "statutory": {
+    "n": 109,
+    "mean_rs": 519.9489472972753,
+    "win": 0.7889908256880734,
+    "net_pct_mo": 1.3729117920668645,
+    "t": 3.0931776133286446,
+    "worst_night_pct": -4.261720315639564,
+    "worst_week_pct": -4.036735855457323,
+    "worst_night_rs": -7785.210281245001,
+    "months_with_trade": 20,
+    "months_profitable": 0.75,
+    "months": 22.143737166324435,
+    "mean_margin": 186929.97585763797
+   },
+   "frictionless": {
+    "n": 109,
+    "mean_rs": 628.8243119266056,
+    "win": 0.7889908256880734,
+    "net_pct_mo": 1.6603314327853724,
+    "t": 3.7457317952324494,
+    "worst_night_pct": -4.182640972481941,
+    "worst_week_pct": -3.8369444660662113,
+    "worst_night_rs": -7640.750000000001,
+    "months_with_trade": 20,
+    "months_profitable": 0.8,
+    "months": 22.143737166324435,
+    "mean_margin": 186929.97585763797
+   }
+  },
+  "fresh": {
+   "spec": {
+    "n": 6,
+    "mean_rs": 952.7748658799998,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 2.932277117929783,
+    "t": 1.9110823896636457,
+    "worst_night_pct": -0.4666920014756263,
+    "worst_week_pct": 0.7000556145562691,
+    "worst_night_rs": -905.2933785550003,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 194836.13753713717
+   },
+   "half_slip": {
+    "n": 6,
+    "mean_rs": 987.9452825466664,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 3.040907473700711,
+    "t": 1.9950655871182899,
+    "worst_night_pct": -0.4459125724224653,
+    "worst_week_pct": 0.7487990390195993,
+    "worst_night_rs": -864.9852535549998,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 194836.13753713717
+   },
+   "statutory": {
+    "n": 6,
+    "mean_rs": 1027.94736588,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 3.164298419593458,
+    "t": 2.084651112311798,
+    "worst_night_pct": -0.42513314336930463,
+    "worst_week_pct": 0.79754246348293,
+    "worst_night_rs": -824.6771285549997,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 194836.13753713717
+   },
+   "frictionless": {
+    "n": 6,
+    "mean_rs": 1140.75,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 3.511823510204768,
+    "t": 2.317890043988028,
+    "worst_night_pct": -0.3669175539320442,
+    "worst_week_pct": 0.8733533829340756,
+    "worst_night_rs": -711.7499999999998,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 194836.13753713717
+   }
+  },
+  "spa_p": 0.035,
+  "placebo_p": 0.082,
+  "edge_kept_wf_is": 0.723342231496266,
+  "edge_kept_oos": 0.7494225589345237,
+  "edge_kept_fresh": 0.7754050073637699
+ },
+ "A strangle +-300|M0": {
+  "structure": "A strangle +-300",
+  "model": "M0",
+  "margin_today": 194714.78,
+  "dropped": 8,
+  "signals": 735,
+  "wf_is": {
+   "spec": {
+    "n": 351,
+    "mean_rs": 89.43540356055045,
+    "win": 0.5470085470085471,
+    "net_pct_mo": 0.7751918226513259,
+    "t": 2.2931983370063205,
+    "worst_night_pct": -2.9554806597037007,
+    "worst_week_pct": -2.9344300384536246,
+    "worst_night_rs": -5307.707783059999,
+    "months_with_trade": 23,
+    "months_profitable": 0.5652173913043478,
+    "months": 22.308008213552363,
+    "mean_margin": 161209.03625271373
+   },
+   "half_slip": {
+    "n": 351,
+    "mean_rs": 96.70985262473452,
+    "win": 0.5470085470085471,
+    "net_pct_mo": 0.8405757179718538,
+    "t": 2.476827466494687,
+    "worst_night_pct": -2.91787980049482,
+    "worst_week_pct": -2.8871851761987934,
+    "worst_night_rs": -5240.180908060002,
+    "months_with_trade": 23,
+    "months_profitable": 0.5652173913043478,
+    "months": 22.308008213552363,
+    "mean_margin": 161209.03625271373
+   },
+   "statutory": {
+    "n": 351,
+    "mean_rs": 124.65878317357911,
+    "win": 0.6267806267806267,
+    "net_pct_mo": 1.1152374962258542,
+    "t": 3.2821203722578254,
+    "worst_night_pct": -2.8775553560081426,
+    "worst_week_pct": -2.8174055672585014,
+    "worst_night_rs": -5167.762783060002,
+    "months_with_trade": 23,
+    "months_profitable": 0.6521739130434783,
+    "months": 22.308008213552363,
+    "mean_margin": 161209.03625271373
+   },
+   "frictionless": {
+    "n": 351,
+    "mean_rs": 224.87407174066257,
+    "win": 0.7863247863247863,
+    "net_pct_mo": 2.103595348569013,
+    "t": 6.187982451174907,
+    "worst_night_pct": -2.808640764874782,
+    "worst_week_pct": -2.6333498017604096,
+    "worst_night_rs": -5044.000000000002,
+    "months_with_trade": 23,
+    "months_profitable": 0.9565217391304348,
+    "months": 22.308008213552363,
+    "mean_margin": 161209.03625271373
+   }
+  },
+  "oos": {
+   "spec": {
+    "n": 361,
+    "mean_rs": 48.65796242410806,
+    "win": 0.7174515235457064,
+    "net_pct_mo": 0.40976695249981926,
+    "t": 0.2587025512774599,
+    "worst_night_pct": -25.389252794080587,
+    "worst_week_pct": -25.236755635975083,
+    "worst_night_rs": -43714.422904834995,
+    "months_with_trade": 23,
+    "months_profitable": 0.6521739130434783,
+    "months": 22.143737166324435,
+    "mean_margin": 183066.4363374049
+   },
+   "half_slip": {
+    "n": 361,
+    "mean_rs": 66.3584122163517,
+    "win": 0.7229916897506925,
+    "net_pct_mo": 0.5702304205435954,
+    "t": 0.36082277420438813,
+    "worst_night_pct": -25.31777433764787,
+    "worst_week_pct": -25.16419508476466,
+    "worst_night_rs": -43591.353529834996,
+    "months_with_trade": 23,
+    "months_profitable": 0.7391304347826086,
+    "months": 22.143737166324435,
+    "mean_margin": 183066.4363374049
+   },
+   "statutory": {
+    "n": 361,
+    "mean_rs": 100.01639801967598,
+    "win": 0.7368421052631579,
+    "net_pct_mo": 0.8720698967059217,
+    "t": 0.5530064392999305,
+    "worst_night_pct": -25.238670002454,
+    "worst_week_pct": -25.055340274462438,
+    "worst_night_rs": -43455.154154835,
+    "months_with_trade": 23,
+    "months_profitable": 0.7391304347826086,
+    "months": 22.143737166324435,
+    "mean_margin": 183066.4363374049
+   },
+   "frictionless": {
+    "n": 361,
+    "mean_rs": 205.14612188365652,
+    "win": 0.7617728531855956,
+    "net_pct_mo": 1.8111618664448281,
+    "t": 1.148880030468834,
+    "worst_night_pct": -25.167287505575526,
+    "worst_week_pct": -24.870171863822346,
+    "worst_night_rs": -43332.25,
+    "months_with_trade": 23,
+    "months_profitable": 0.782608695652174,
+    "months": 22.143737166324435,
+    "mean_margin": 183066.4363374049
+   }
+  },
+  "fresh": {
+   "spec": {
+    "n": 15,
+    "mean_rs": 554.1891576276668,
+    "win": 0.7333333333333333,
+    "net_pct_mo": 4.315894769559107,
+    "t": 2.608995297576799,
+    "worst_night_pct": -0.3808797832006564,
+    "worst_week_pct": 0.4743227321237955,
+    "worst_night_rs": -723.7231664200002,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 192110.77447517047
+   },
+   "half_slip": {
+    "n": 15,
+    "mean_rs": 583.3774076276666,
+    "win": 0.7333333333333333,
+    "net_pct_mo": 4.544277522944268,
+    "t": 2.764918021200603,
+    "worst_night_pct": -0.35839997541174773,
+    "worst_week_pct": 0.4784313905811666,
+    "worst_night_rs": -687.1637732899998,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 192110.77447517047
+   },
+   "statutory": {
+    "n": 15,
+    "mean_rs": 621.5475742943335,
+    "win": 0.7333333333333333,
+    "net_pct_mo": 4.842570686893188,
+    "t": 2.9547469216966795,
+    "worst_night_pct": -0.34351290526077616,
+    "worst_week_pct": 0.4918193002345358,
+    "worst_night_rs": -658.6206482899995,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 192110.77447517047
+   },
+   "frictionless": {
+    "n": 15,
+    "mean_rs": 731.6833333333332,
+    "win": 0.8,
+    "net_pct_mo": 5.702787134617084,
+    "t": 3.485187344016258,
+    "worst_night_pct": -0.28816418168689306,
+    "worst_week_pct": 0.5422103409614495,
+    "worst_night_rs": -552.4999999999995,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 192110.77447517047
+   }
+  }
+ },
+ "A strangle +-300|M1": {
+  "structure": "A strangle +-300",
+  "model": "M1",
+  "margin_today": 194714.78,
+  "dropped": 2,
+  "signals": 221,
+  "wf_is": {
+   "spec": {
+    "n": 104,
+    "mean_rs": 96.26812454371618,
+    "win": 0.6346153846153846,
+    "net_pct_mo": 0.2573464894163555,
+    "t": 2.1004046579972324,
+    "worst_night_pct": -1.146142426940382,
+    "worst_week_pct": -0.5810164246263668,
+    "worst_night_rs": -2178.3298821106564,
+    "months_with_trade": 19,
+    "months_profitable": 0.6842105263157895,
+    "months": 22.308008213552363,
+    "mean_margin": 164142.02206096577
+   },
+   "half_slip": {
+    "n": 104,
+    "mean_rs": 101.68735891752405,
+    "win": 0.6346153846153846,
+    "net_pct_mo": 0.271629256579683,
+    "t": 2.2138344142203987,
+    "worst_night_pct": -1.1419101555923121,
+    "worst_week_pct": -0.5722631324490738,
+    "worst_night_rs": -2170.2861321106566,
+    "months_with_trade": 19,
+    "months_profitable": 0.6842105263157895,
+    "months": 22.308008213552363,
+    "mean_margin": 164142.02206096577
+   },
+   "statutory": {
+    "n": 104,
+    "mean_rs": 128.25321829967666,
+    "win": 0.6826923076923077,
+    "net_pct_mo": 0.3481033156267555,
+    "t": 2.8409563183877524,
+    "worst_night_pct": -1.1274178324913449,
+    "worst_week_pct": -0.5276427236007466,
+    "worst_night_rs": -2142.7423821106563,
+    "months_with_trade": 19,
+    "months_profitable": 0.6842105263157895,
+    "months": 22.308008213552363,
+    "mean_margin": 164142.02206096577
+   },
+   "frictionless": {
+    "n": 104,
+    "mean_rs": 227.56249891221523,
+    "win": 0.8365384615384616,
+    "net_pct_mo": 0.633752757748961,
+    "t": 5.174763047307812,
+    "worst_night_pct": -1.0755954352134545,
+    "worst_week_pct": -0.4605564488283469,
+    "worst_night_rs": -2044.2500185966492,
+    "months_with_trade": 19,
+    "months_profitable": 0.7894736842105263,
+    "months": 22.308008213552363,
+    "mean_margin": 164142.02206096577
+   }
+  },
+  "oos": {
+   "spec": {
+    "n": 109,
+    "mean_rs": 326.43077313436703,
+    "win": 0.7614678899082569,
+    "net_pct_mo": 0.8723645378547505,
+    "t": 2.47223325786211,
+    "worst_night_pct": -3.491163232335235,
+    "worst_week_pct": -3.0522091008478873,
+    "worst_night_rs": -6303.603037959999,
+    "months_with_trade": 20,
+    "months_profitable": 0.75,
+    "months": 22.143737166324435,
+    "mean_margin": 184761.82707628282
+   },
+   "half_slip": {
+    "n": 109,
+    "mean_rs": 341.02457015271557,
+    "win": 0.7706422018348624,
+    "net_pct_mo": 0.9117223575120498,
+    "t": 2.5960006795409925,
+    "worst_night_pct": -3.4406021456886515,
+    "worst_week_pct": -2.9924376236150803,
+    "worst_night_rs": -6212.31053796,
+    "months_with_trade": 20,
+    "months_profitable": 0.75,
+    "months": 22.143737166324435,
+    "mean_margin": 184761.82707628282
+   },
+   "statutory": {
+    "n": 109,
+    "mean_rs": 372.4312731343671,
+    "win": 0.7798165137614679,
+    "net_pct_mo": 0.9957005215696116,
+    "t": 2.8463740695252957,
+    "worst_night_pct": -3.386441124072571,
+    "worst_week_pct": -2.9244068963197103,
+    "worst_night_rs": -6114.51803796,
+    "months_with_trade": 20,
+    "months_profitable": 0.75,
+    "months": 22.143737166324435,
+    "mean_margin": 184761.82707628282
+   },
+   "frictionless": {
+    "n": 109,
+    "mean_rs": 476.24128440366974,
+    "win": 0.7981651376146789,
+    "net_pct_mo": 1.2729052972640489,
+    "t": 3.6433009263193328,
+    "worst_night_pct": -3.311940171937138,
+    "worst_week_pct": -2.735683763672597,
+    "worst_night_rs": -5980.0,
+    "months_with_trade": 20,
+    "months_profitable": 0.8,
+    "months": 22.143737166324435,
+    "mean_margin": 184761.82707628282
+   }
+  },
+  "fresh": {
+   "spec": {
+    "n": 6,
+    "mean_rs": 716.4229345450004,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 2.2323826088495786,
+    "t": 1.861348930325479,
+    "worst_night_pct": -0.3702782724892234,
+    "worst_week_pct": 0.4784313905811666,
+    "worst_night_rs": -709.9381482899993,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 192576.2873861545
+   },
+   "half_slip": {
+    "n": 6,
+    "mean_rs": 736.536372045,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 2.2953176487017046,
+    "t": 1.9236945717936493,
+    "worst_night_pct": -0.35839997541174773,
+    "worst_week_pct": 0.4784313905811666,
+    "worst_night_rs": -687.1637732899998,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 192576.2873861545
+   },
+   "statutory": {
+    "n": 6,
+    "mean_rs": 766.8954345450003,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 2.389981491437991,
+    "t": 2.007173442238945,
+    "worst_night_pct": -0.34351290526077616,
+    "worst_week_pct": 0.4918193002345358,
+    "worst_night_rs": -658.6206482899995,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 192576.2873861545
+   },
+   "frictionless": {
+    "n": 6,
+    "mean_rs": 873.166666666667,
+    "win": 0.8333333333333334,
+    "net_pct_mo": 2.7212042955281723,
+    "t": 2.2878430779456322,
+    "worst_night_pct": -0.28816418168689306,
+    "worst_week_pct": 0.5422103409614495,
+    "worst_night_rs": -552.4999999999995,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 192576.2873861545
+   }
+  },
+  "spa_p": 0.035,
+  "placebo_p": 0.145,
+  "edge_kept_wf_is": 0.5349062884403122,
+  "edge_kept_oos": 0.5675765953364084,
+  "edge_kept_fresh": 0.593519882179676
+ },
+ "A straddle + wings +-500|M0": {
+  "structure": "A straddle + wings +-500",
+  "model": "M0",
+  "margin_today": 80556.84000000001,
+  "dropped": 189,
+  "signals": 735,
+  "wf_is": {
+   "spec": {
+    "n": 171,
+    "mean_rs": 87.56189845368323,
+    "win": 0.6140350877192983,
+    "net_pct_mo": 1.1541520815349062,
+    "t": 1.308164311464339,
+    "worst_night_pct": -12.592177458174547,
+    "worst_week_pct": -15.982731010244807,
+    "worst_night_rs": -9479.570286694003,
+    "months_with_trade": 22,
+    "months_profitable": 0.6363636363636364,
+    "months": 22.308008213552363,
+    "mean_margin": 67291.48437387146
+   },
+   "half_slip": {
+    "n": 171,
+    "mean_rs": 151.99027861196808,
+    "win": 0.6491228070175439,
+    "net_pct_mo": 1.87438407576109,
+    "t": 2.1418505931605814,
+    "worst_night_pct": -12.491817040277914,
+    "worst_week_pct": -15.300410841096607,
+    "worst_night_rs": -9404.017536694,
+    "months_with_trade": 22,
+    "months_profitable": 0.7727272727272727,
+    "months": 22.308008213552363,
+    "mean_margin": 67291.48437387146
+   },
+   "statutory": {
+    "n": 171,
+    "mean_rs": 241.6309233814359,
+    "win": 0.6842105263157895,
+    "net_pct_mo": 2.8887681343153875,
+    "t": 3.32165274586675,
+    "worst_night_pct": -12.352775100277194,
+    "worst_week_pct": -14.514927493506114,
+    "worst_night_rs": -9299.344786694002,
+    "months_with_trade": 22,
+    "months_profitable": 0.8636363636363636,
+    "months": 22.308008213552363,
+    "mean_margin": 67291.48437387146
+   },
+   "frictionless": {
+    "n": 171,
+    "mean_rs": 463.0546666875569,
+    "win": 0.8187134502923976,
+    "net_pct_mo": 5.437829013996803,
+    "t": 6.254460244214057,
+    "worst_night_pct": -12.058619145217447,
+    "worst_week_pct": -13.181458678200443,
+    "worst_night_rs": -9077.900000000001,
+    "months_with_trade": 22,
+    "months_profitable": 0.9090909090909091,
+    "months": 22.308008213552363,
+    "mean_margin": 67291.48437387146
+   }
+  },
+  "oos": {
+   "spec": {
+    "n": 360,
+    "mean_rs": -228.11660401478335,
+    "win": 0.5305555555555556,
+    "net_pct_mo": -4.982506132546457,
+    "t": -2.002877586996462,
+    "worst_night_pct": -23.62794293430458,
+    "worst_week_pct": -24.62772149273468,
+    "worst_night_rs": -18443.37178551499,
+    "months_with_trade": 23,
+    "months_profitable": 0.43478260869565216,
+    "months": 22.143737166324435,
+    "mean_margin": 75745.25227417705
+   },
+   "half_slip": {
+    "n": 360,
+    "mean_rs": -143.77748352867226,
+    "win": 0.5638888888888889,
+    "net_pct_mo": -3.156713888368273,
+    "t": -1.2792560457584807,
+    "worst_night_pct": -23.390159763787835,
+    "worst_week_pct": -24.06458442080819,
+    "worst_night_rs": -18257.764285514993,
+    "months_with_trade": 23,
+    "months_profitable": 0.4782608695652174,
+    "months": 22.143737166324435,
+    "mean_margin": 75745.25227417705
+   },
+   "statutory": {
+    "n": 360,
+    "mean_rs": -36.18338526478332,
+    "win": 0.5916666666666667,
+    "net_pct_mo": -0.8320950050017835,
+    "t": -0.3397763219302323,
+    "worst_night_pct": -23.11906779684079,
+    "worst_week_pct": -23.38034010200108,
+    "worst_night_rs": -18046.15678551499,
+    "months_with_trade": 23,
+    "months_profitable": 0.5652173913043478,
+    "months": 22.143737166324435,
+    "mean_margin": 75745.25227417705
+   },
+   "frictionless": {
+    "n": 360,
+    "mean_rs": 194.94944444444448,
+    "win": 0.6444444444444445,
+    "net_pct_mo": 4.144146626983024,
+    "t": 1.6972703187561344,
+    "worst_night_pct": -22.779053158766274,
+    "worst_week_pct": -22.162028399076732,
+    "worst_night_rs": -17780.749999999993,
+    "months_with_trade": 23,
+    "months_profitable": 0.6956521739130435,
+    "months": 22.143737166324435,
+    "mean_margin": 75745.25227417705
+   }
+  },
+  "fresh": {
+   "spec": {
+    "n": 15,
+    "mean_rs": 75.9459352200003,
+    "win": 0.4666666666666667,
+    "net_pct_mo": 1.3310055958158473,
+    "t": 0.22957090179083886,
+    "worst_night_pct": -1.9986793499688114,
+    "worst_week_pct": -2.039224245148756,
+    "worst_night_rs": -1591.0042608600004,
+    "months_with_trade": 2,
+    "months_profitable": 0.5,
+    "months": 1.0,
+    "mean_margin": 79479.51830709715
+   },
+   "half_slip": {
+    "n": 15,
+    "mean_rs": 182.2301435533333,
+    "win": 0.5333333333333333,
+    "net_pct_mo": 3.338987944363176,
+    "t": 0.5851193288497932,
+    "worst_night_pct": -1.8729605885277798,
+    "worst_week_pct": -1.5470754722102005,
+    "worst_night_rs": -1490.9286358600002,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 79479.51830709715
+   },
+   "statutory": {
+    "n": 15,
+    "mean_rs": 307.13468522000016,
+    "win": 0.5333333333333333,
+    "net_pct_mo": 5.698347254478378,
+    "t": 1.0114406779416385,
+    "worst_night_pct": -1.7204792556409105,
+    "worst_week_pct": -1.0098052557418833,
+    "worst_night_rs": -1369.54926086,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 79479.51830709715
+   },
+   "frictionless": {
+    "n": 15,
+    "mean_rs": 549.0333333333334,
+    "win": 0.6,
+    "net_pct_mo": 10.265079943145059,
+    "t": 1.834988404635019,
+    "worst_night_pct": -1.4208047083373823,
+    "worst_week_pct": -0.061933957878880674,
+    "worst_night_rs": -1131.0,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 79479.51830709715
+   }
+  }
+ },
+ "A straddle + wings +-500|M1": {
+  "structure": "A straddle + wings +-500",
+  "model": "M1",
+  "margin_today": 80556.84000000001,
+  "dropped": 58,
+  "signals": 221,
+  "wf_is": {
+   "spec": {
+    "n": 48,
+    "mean_rs": 393.6408402241582,
+    "win": 0.7708333333333334,
+    "net_pct_mo": 1.262702032114648,
+    "t": 3.910279695868827,
+    "worst_night_pct": -1.2945885269446427,
+    "worst_week_pct": -1.9763558044967935,
+    "worst_night_rs": -946.9872378170152,
+    "months_with_trade": 16,
+    "months_profitable": 0.875,
+    "months": 22.308008213552363,
+    "mean_margin": 67281.9544043478
+   },
+   "half_slip": {
+    "n": 48,
+    "mean_rs": 450.1021084249133,
+    "win": 0.8125,
+    "net_pct_mo": 1.4411480984826364,
+    "t": 4.499363296695252,
+    "worst_night_pct": -1.2275889087335086,
+    "worst_week_pct": -1.7367993951963112,
+    "worst_night_rs": -897.9772380649707,
+    "months_with_trade": 16,
+    "months_profitable": 0.9375,
+    "months": 22.308008213552363,
+    "mean_margin": 67281.9544043478
+   },
+   "statutory": {
+    "n": 48,
+    "mean_rs": 533.1551474538359,
+    "win": 0.8333333333333334,
+    "net_pct_mo": 1.7065517717757834,
+    "t": 5.366499668011543,
+    "worst_night_pct": -1.1250457263048124,
+    "worst_week_pct": -1.4327613295576156,
+    "worst_night_rs": -822.9672383129263,
+    "months_with_trade": 16,
+    "months_profitable": 0.9375,
+    "months": 22.308008213552363,
+    "mean_margin": 67281.9544043478
+   },
+   "frictionless": {
+    "n": 48,
+    "mean_rs": 750.926043087244,
+    "win": 0.875,
+    "net_pct_mo": 2.412937095809243,
+    "t": 7.610970604661306,
+    "worst_night_pct": -0.8352741595208334,
+    "worst_week_pct": -0.8352741595208334,
+    "worst_night_rs": -611.0002928972244,
+    "months_with_trade": 16,
+    "months_profitable": 0.9375,
+    "months": 22.308008213552363,
+    "mean_margin": 67281.9544043478
+   }
+  },
+  "oos": {
+   "spec": {
+    "n": 109,
+    "mean_rs": 151.68805096668802,
+    "win": 0.6788990825688074,
+    "net_pct_mo": 0.9753124123741257,
+    "t": 0.8571789444406731,
+    "worst_night_pct": -10.482898089103257,
+    "worst_week_pct": -12.221732591647882,
+    "worst_night_rs": -7830.7537722450015,
+    "months_with_trade": 20,
+    "months_profitable": 0.55,
+    "months": 22.143737166324435,
+    "mean_margin": 76439.13287882815
+   },
+   "half_slip": {
+    "n": 109,
+    "mean_rs": 228.4424362877888,
+    "win": 0.7064220183486238,
+    "net_pct_mo": 1.472369107769008,
+    "t": 1.305593670084866,
+    "worst_night_pct": -10.176748783889074,
+    "worst_week_pct": -11.75333148813197,
+    "worst_night_rs": -7602.059397245002,
+    "months_with_trade": 20,
+    "months_profitable": 0.55,
+    "months": 22.143737166324435,
+    "mean_margin": 76439.13287882815
+   },
+   "statutory": {
+    "n": 109,
+    "mean_rs": 329.20749362723853,
+    "win": 0.7155963302752294,
+    "net_pct_mo": 2.124140950237346,
+    "t": 1.8985390744121144,
+    "worst_night_pct": -9.856133333937086,
+    "worst_week_pct": -11.197808129693719,
+    "worst_night_rs": -7362.558772245,
+    "months_with_trade": 20,
+    "months_profitable": 0.6,
+    "months": 22.143737166324435,
+    "mean_margin": 76439.13287882815
+   },
+   "frictionless": {
+    "n": 109,
+    "mean_rs": 557.0380733944953,
+    "win": 0.7431192660550459,
+    "net_pct_mo": 3.5947195607050175,
+    "t": 3.223528238550984,
+    "worst_night_pct": -9.462816482621266,
+    "worst_week_pct": -10.187195331306395,
+    "worst_night_rs": -7068.75,
+    "months_with_trade": 20,
+    "months_profitable": 0.65,
+    "months": 22.143737166324435,
+    "mean_margin": 76439.13287882815
+   }
+  },
+  "fresh": {
+   "spec": {
+    "n": 6,
+    "mean_rs": 581.0853102091672,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 4.358125750418623,
+    "t": 1.2253023556732439,
+    "worst_night_pct": -1.4183993974788822,
+    "worst_week_pct": 0.7139757456891282,
+    "worst_night_rs": -1125.1082940900014,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 79672.10897272652
+   },
+   "half_slip": {
+    "n": 6,
+    "mean_rs": 669.0993727091674,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 5.021926029156678,
+    "t": 1.4316738656578847,
+    "worst_night_pct": -1.3036981755091805,
+    "worst_week_pct": 0.9766985834206598,
+    "worst_night_rs": -1034.124544090001,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 79672.10897272652
+   },
+   "statutory": {
+    "n": 6,
+    "mean_rs": 780.1965602091672,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 5.859476022856864,
+    "t": 1.6903718627453213,
+    "worst_night_pct": -1.1574279978232238,
+    "worst_week_pct": 1.2889082512105479,
+    "worst_night_rs": -918.0995440900006,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 79672.10897272652
+   },
+   "frictionless": {
+    "n": 6,
+    "mean_rs": 1014.5416666666671,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 7.624912758306266,
+    "t": 2.2142827099248126,
+    "worst_night_pct": -0.8604128099173887,
+    "worst_week_pct": 1.8955966906808994,
+    "worst_night_rs": -682.5000000000006,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 79672.10897272652
+   }
+  },
+  "spa_p": 0.035,
+  "placebo_p": 0.016,
+  "edge_kept_wf_is": 0.8441234241837666,
+  "edge_kept_oos": 0.6638688906735273,
+  "edge_kept_fresh": 0.6896170839469808
+ },
+ "A straddle + wings +-800|M0": {
+  "structure": "A straddle + wings +-800",
+  "model": "M0",
+  "margin_today": 96178.94000000002,
+  "dropped": 361,
+  "signals": 735,
+  "wf_is": {
+   "spec": {
+    "n": 43,
+    "mean_rs": -295.29234243367443,
+    "win": 0.4883720930232558,
+    "net_pct_mo": -0.6506184722674814,
+    "t": -0.9348789724630605,
+    "worst_night_pct": -11.501501802255957,
+    "worst_week_pct": -13.415606765810594,
+    "worst_night_rs": -10337.604956004003,
+    "months_with_trade": 3,
+    "months_profitable": 0.3333333333333333,
+    "months": 22.308008213552363,
+    "mean_margin": 90173.05106427007
+   },
+   "half_slip": {
+    "n": 43,
+    "mean_rs": -212.01929301506968,
+    "win": 0.5348837209302325,
+    "net_pct_mo": -0.47224454199636495,
+    "t": -0.6807959100852233,
+    "worst_night_pct": -11.42120322074393,
+    "worst_week_pct": -13.137820864419961,
+    "worst_night_rs": -10265.432206003998,
+    "months_with_trade": 3,
+    "months_profitable": 0.3333333333333333,
+    "months": 22.308008213552363,
+    "mean_margin": 90173.05106427007
+   },
+   "statutory": {
+    "n": 43,
+    "mean_rs": -102.80663313134886,
+    "win": 0.5813953488372093,
+    "net_pct_mo": -0.23841337236974824,
+    "t": -0.3447887668315738,
+    "worst_night_pct": -11.304745508546983,
+    "worst_week_pct": -12.76670921439041,
+    "worst_night_rs": -10160.759456004002,
+    "months_with_trade": 3,
+    "months_profitable": 0.3333333333333333,
+    "months": 22.308008213552363,
+    "mean_margin": 90173.05106427007
+   },
+   "frictionless": {
+    "n": 43,
+    "mean_rs": 126.85581395348835,
+    "win": 0.6046511627906976,
+    "net_pct_mo": 0.25281837904570725,
+    "t": 0.3660490451380694,
+    "worst_night_pct": -11.061801259133487,
+    "worst_week_pct": -12.01300198198052,
+    "worst_night_rs": -9942.400000000001,
+    "months_with_trade": 3,
+    "months_profitable": 0.6666666666666666,
+    "months": 22.308008213552363,
+    "mean_margin": 90173.05106427007
+   }
+  },
+  "oos": {
+   "spec": {
+    "n": 316,
+    "mean_rs": -180.5457926090537,
+    "win": 0.5917721518987342,
+    "net_pct_mo": -2.9019285724113546,
+    "t": -1.0703269750981173,
+    "worst_night_pct": -29.10703464761542,
+    "worst_week_pct": -30.94324872483377,
+    "worst_night_rs": -27126.260934669994,
+    "months_with_trade": 23,
+    "months_profitable": 0.5217391304347826,
+    "months": 22.143737166324435,
+    "mean_margin": 90401.48514361063
+   },
+   "half_slip": {
+    "n": 316,
+    "mean_rs": -99.42601887487663,
+    "win": 0.6044303797468354,
+    "net_pct_mo": -1.6112782008671147,
+    "t": -0.5972671397342513,
+    "worst_night_pct": -28.93213699711686,
+    "worst_week_pct": -30.49244468718877,
+    "worst_night_rs": -26963.265309669994,
+    "months_with_trade": 23,
+    "months_profitable": 0.5652173913043478,
+    "months": 22.143737166324435,
+    "mean_margin": 90401.48514361063
+   },
+   "statutory": {
+    "n": 316,
+    "mean_rs": 7.589024637781677,
+    "win": 0.6170886075949367,
+    "net_pct_mo": 0.0884160391715312,
+    "t": 0.03293251473074269,
+    "worst_night_pct": -28.729340813065857,
+    "worst_week_pct": -29.943335765513982,
+    "worst_night_rs": -26774.26968466999,
+    "months_with_trade": 23,
+    "months_profitable": 0.5652173913043478,
+    "months": 22.143737166324435,
+    "mean_margin": 90401.48514361063
+   },
+   "frictionless": {
+    "n": 316,
+    "mean_rs": 236.45806962025316,
+    "win": 0.6518987341772152,
+    "net_pct_mo": 3.7117252369331615,
+    "t": 1.3847142201445237,
+    "worst_night_pct": -28.463478856871927,
+    "worst_week_pct": -29.087260348304714,
+    "worst_night_rs": -26526.499999999993,
+    "months_with_trade": 23,
+    "months_profitable": 0.6521739130434783,
+    "months": 22.143737166324435,
+    "mean_margin": 90401.48514361063
+   }
+  },
+  "fresh": {
+   "spec": {
+    "n": 15,
+    "mean_rs": 315.16280519000037,
+    "win": 0.5333333333333333,
+    "net_pct_mo": 4.8901303756969945,
+    "t": 0.8526027171447562,
+    "worst_night_pct": -1.842609253802104,
+    "worst_week_pct": -0.9525970292292849,
+    "worst_night_rs": -1751.21323069,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 94892.69716249048
+   },
+   "half_slip": {
+    "n": 15,
+    "mean_rs": 412.41743019000023,
+    "win": 0.5333333333333333,
+    "net_pct_mo": 6.429047205596899,
+    "t": 1.1313392629205876,
+    "worst_night_pct": -1.7422520180772374,
+    "worst_week_pct": -0.5907861842666262,
+    "worst_night_rs": -1655.8338556899998,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 94892.69716249048
+   },
+   "statutory": {
+    "n": 15,
+    "mean_rs": 535.1553051900001,
+    "win": 0.6,
+    "net_pct_mo": 8.370708559382638,
+    "t": 1.4863252533966513,
+    "worst_night_pct": -1.6145378393146697,
+    "worst_week_pct": -0.14902947042838077,
+    "worst_night_rs": -1534.4544806899996,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 94892.69716249048
+   },
+   "frictionless": {
+    "n": 15,
+    "mean_rs": 772.6333333333334,
+    "win": 0.7333333333333333,
+    "net_pct_mo": 12.125673834944344,
+    "t": 2.162332188737659,
+    "worst_night_pct": -1.3678471518850503,
+    "worst_week_pct": 0.6245636207782936,
+    "worst_night_rs": -1299.9999999999995,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 94892.69716249048
+   }
+  }
+ },
+ "A straddle + wings +-800|M1": {
+  "structure": "A straddle + wings +-800",
+  "model": "M1",
+  "margin_today": 96178.94000000002,
+  "dropped": 114,
+  "signals": 221,
+  "wf_is": {
+   "spec": {
+    "n": 11,
+    "mean_rs": 521.8630973141818,
+    "win": 0.6363636363636364,
+    "net_pct_mo": 0.2825852991190172,
+    "t": 1.4165029963864453,
+    "worst_night_pct": -1.119827861110904,
+    "worst_week_pct": -1.914104963554637,
+    "worst_night_rs": -1030.119861486001,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 22.308008213552363,
+    "mean_margin": 91301.33923407181
+   },
+   "half_slip": {
+    "n": 11,
+    "mean_rs": 594.9391995869092,
+    "win": 0.6363636363636364,
+    "net_pct_mo": 0.32210446476961746,
+    "t": 1.6337628950954084,
+    "worst_night_pct": -1.0163331555948618,
+    "worst_week_pct": -1.7166176436760314,
+    "worst_night_rs": -934.9159864860009,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 22.308008213552363,
+    "mean_margin": 91301.33923407181
+   },
+   "statutory": {
+    "n": 11,
+    "mean_rs": 694.2368927687271,
+    "win": 0.7272727272727273,
+    "net_pct_mo": 0.3757881280251136,
+    "t": 1.9278039743591684,
+    "worst_night_pct": -0.8845742397888802,
+    "worst_week_pct": -1.4619637058434265,
+    "worst_night_rs": -813.7121114860008,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 22.308008213552363,
+    "mean_margin": 91301.33923407181
+   },
+   "frictionless": {
+    "n": 11,
+    "mean_rs": 919.2181818181817,
+    "win": 0.7272727272727273,
+    "net_pct_mo": 0.49734393143931105,
+    "t": 2.5634242198504285,
+    "worst_night_pct": -0.628878678951151,
+    "worst_week_pct": -0.9512007228470319,
+    "worst_night_rs": -578.5000000000008,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 22.308008213552363,
+    "mean_margin": 91301.33923407181
+   }
+  },
+  "oos": {
+   "spec": {
+    "n": 90,
+    "mean_rs": 214.55504913094438,
+    "win": 0.6888888888888889,
+    "net_pct_mo": 0.9648083152811605,
+    "t": 0.8670247431914854,
+    "worst_night_pct": -12.966928099461828,
+    "worst_week_pct": -12.536908906422532,
+    "worst_night_rs": -11564.766588779,
+    "months_with_trade": 20,
+    "months_profitable": 0.55,
+    "months": 22.143737166324435,
+    "mean_margin": 91139.74859217892
+   },
+   "half_slip": {
+    "n": 90,
+    "mean_rs": 290.1146602420555,
+    "win": 0.6888888888888889,
+    "net_pct_mo": 1.3034989505179864,
+    "t": 1.177847538833421,
+    "worst_night_pct": -12.747695134613283,
+    "worst_week_pct": -12.151045342179922,
+    "worst_night_rs": -11369.240088779003,
+    "months_with_trade": 20,
+    "months_profitable": 0.55,
+    "months": 22.143737166324435,
+    "mean_margin": 91139.74859217892
+   },
+   "statutory": {
+    "n": 90,
+    "mean_rs": 392.4744935753888,
+    "win": 0.7111111111111111,
+    "net_pct_mo": 1.761848200303355,
+    "t": 1.6004354355633168,
+    "worst_night_pct": -12.509057636374576,
+    "worst_week_pct": -11.655099639405144,
+    "worst_night_rs": -11156.407338778998,
+    "months_with_trade": 20,
+    "months_profitable": 0.55,
+    "months": 22.143737166324435,
+    "mean_margin": 91139.74859217892
+   },
+   "frictionless": {
+    "n": 90,
+    "mean_rs": 619.1394444444443,
+    "win": 0.7333333333333333,
+    "net_pct_mo": 2.7747747926082678,
+    "t": 2.525082510628545,
+    "worst_night_pct": -12.199529931185156,
+    "worst_week_pct": -10.632415593604522,
+    "worst_night_rs": -10880.349999999999,
+    "months_with_trade": 20,
+    "months_profitable": 0.65,
+    "months": 22.143737166324435,
+    "mean_margin": 91139.74859217892
+   }
+  },
+  "fresh": {
+   "spec": {
+    "n": 6,
+    "mean_rs": 871.9862205741671,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 5.48737994499054,
+    "t": 1.4778298608918456,
+    "worst_night_pct": -1.4373212184876456,
+    "worst_week_pct": 1.1747591563459785,
+    "worst_night_rs": -1361.2164523500014,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 95122.63624741643
+   },
+   "half_slip": {
+    "n": 6,
+    "mean_rs": 956.992678907501,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 6.024310224811325,
+    "t": 1.6355600849141447,
+    "worst_night_pct": -1.342262976669481,
+    "worst_week_pct": 1.3815592750538088,
+    "worst_night_rs": -1271.191452350001,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 95122.63624741643
+   },
+   "statutory": {
+    "n": 6,
+    "mean_rs": 1068.0641372408336,
+    "win": 0.6666666666666666,
+    "net_pct_mo": 6.7256568022224075,
+    "t": 1.84048890537833,
+    "worst_night_pct": -1.219751091004915,
+    "worst_week_pct": 1.6428952162496921,
+    "worst_night_rs": -1155.1664523500008,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 95122.63624741643
+   },
+   "frictionless": {
+    "n": 6,
+    "mean_rs": 1299.4583333333337,
+    "win": 0.8333333333333334,
+    "net_pct_mo": 8.185659504898554,
+    "t": 2.2476512625132434,
+    "worst_night_pct": -0.974604356547246,
+    "worst_week_pct": 2.1420021309764534,
+    "worst_night_rs": -923.0000000000008,
+    "months_with_trade": 2,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 95122.63624741643
+   }
+  },
+  "spa_p": 0.035,
+  "placebo_p": 0.064,
+  "edge_kept_wf_is": 0.9127501026814527,
+  "edge_kept_oos": 0.7769490112200691,
+  "edge_kept_fresh": 0.8832842415316642
+ },
+ "A straddle + wings +-1200|M0": {
+  "structure": "A straddle + wings +-1200",
+  "model": "M0",
+  "margin_today": 120754.79000000001,
+  "dropped": 681,
+  "signals": 735,
+  "wf_is": {
+   "spec": {
+    "n": 5,
+    "mean_rs": -1108.6558699538011,
+    "win": 0.6,
+    "net_pct_mo": -0.2254882084713675,
+    "t": -0.7403432849048517,
+    "worst_night_pct": -6.203738432504351,
+    "worst_week_pct": -6.203738432504351,
+    "worst_night_rs": -6909.359819674999,
+    "months_with_trade": 3,
+    "months_profitable": 0.3333333333333333,
+    "months": 22.308008213552363,
+    "mean_margin": 113399.921332224
+   },
+   "half_slip": {
+    "n": 5,
+    "mean_rs": -1010.6911199538005,
+    "win": 0.6,
+    "net_pct_mo": -0.2060640141741268,
+    "t": -0.6829089609540088,
+    "worst_night_pct": -6.072103287428618,
+    "worst_week_pct": -6.072103287428618,
+    "worst_night_rs": -6762.752319675002,
+    "months_with_trade": 3,
+    "months_profitable": 0.3333333333333333,
+    "months": 22.308008213552363,
+    "mean_margin": 113399.921332224
+   },
+   "statutory": {
+    "n": 5,
+    "mean_rs": -886.7263699538005,
+    "win": 0.6,
+    "net_pct_mo": -0.18150001254402837,
+    "t": -0.607236614966585,
+    "worst_night_pct": -5.917123403700566,
+    "worst_week_pct": -5.917123403700566,
+    "worst_night_rs": -6590.144819675001,
+    "months_with_trade": 3,
+    "months_profitable": 0.3333333333333333,
+    "months": 22.308008213552363,
+    "mean_margin": 113399.921332224
+   },
+   "frictionless": {
+    "n": 5,
+    "mean_rs": -651.1700000000006,
+    "win": 0.6,
+    "net_pct_mo": -0.13490975183300102,
+    "t": -0.45346335224318496,
+    "worst_night_pct": -5.687361954170031,
+    "worst_week_pct": -5.687361954170031,
+    "worst_night_rs": -6334.250000000001,
+    "months_with_trade": 3,
+    "months_profitable": 0.3333333333333333,
+    "months": 22.308008213552363,
+    "mean_margin": 113399.921332224
+   }
+  },
+  "oos": {
+   "spec": {
+    "n": 48,
+    "mean_rs": -2135.468395126,
+    "win": 0.4375,
+    "net_pct_mo": -4.122821658261279,
+    "t": -1.956447291678894,
+    "worst_night_pct": -30.245950881548367,
+    "worst_week_pct": -31.594374822642667,
+    "worst_night_rs": -32295.909611213003,
+    "months_with_trade": 13,
+    "months_profitable": 0.23076923076923078,
+    "months": 22.143737166324435,
+    "mean_margin": 112606.3567587338
+   },
+   "half_slip": {
+    "n": 48,
+    "mean_rs": -2020.4120643968329,
+    "win": 0.4375,
+    "net_pct_mo": -3.8994626083142614,
+    "t": -1.8557469114851581,
+    "worst_night_pct": -30.016198053803016,
+    "worst_week_pct": -31.253755072598015,
+    "worst_night_rs": -32050.584986213,
+    "months_with_trade": 13,
+    "months_profitable": 0.23076923076923078,
+    "months": 22.143737166324435,
+    "mean_margin": 112606.3567587338
+   },
+   "statutory": {
+    "n": 48,
+    "mean_rs": -1879.934978459333,
+    "win": 0.4791666666666667,
+    "net_pct_mo": -3.6271233062135373,
+    "t": -1.7310122778177697,
+    "worst_night_pct": -29.762095556629347,
+    "worst_week_pct": -30.83483731431032,
+    "worst_night_rs": -31779.260361213004,
+    "months_with_trade": 13,
+    "months_profitable": 0.23076923076923078,
+    "months": 22.143737166324435,
+    "mean_margin": 112606.3567587338
+   },
+   "frictionless": {
+    "n": 48,
+    "mean_rs": -1636.3208333333334,
+    "win": 0.4791666666666667,
+    "net_pct_mo": -3.1565193103122717,
+    "t": -1.507329255389462,
+    "worst_night_pct": -29.49658080374308,
+    "worst_week_pct": -30.16775224461216,
+    "worst_night_rs": -31495.750000000004,
+    "months_with_trade": 13,
+    "months_profitable": 0.23076923076923078,
+    "months": 22.143737166324435,
+    "mean_margin": 112606.3567587338
+   }
+  },
+  "fresh": {
+   "spec": {
+    "n": 1,
+    "mean_rs": 2105.158936230001,
+    "win": 1.0,
+    "net_pct_mo": 1.7903482518532559,
+    "t": NaN,
+    "worst_night_pct": 1.7903482518532559,
+    "worst_week_pct": 1.7903482518532559,
+    "worst_night_rs": 2105.158936230001,
+    "months_with_trade": 1,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 117583.76807701366
+   },
+   "half_slip": {
+    "n": 1,
+    "mean_rs": 2206.7458112300005,
+    "win": 1.0,
+    "net_pct_mo": 1.8767435738108438,
+    "t": NaN,
+    "worst_night_pct": 1.8767435738108438,
+    "worst_week_pct": 1.8767435738108438,
+    "worst_night_rs": 2206.7458112300005,
+    "months_with_trade": 1,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 117583.76807701366
+   },
+   "statutory": {
+    "n": 1,
+    "mean_rs": 2334.3326862299996,
+    "win": 1.0,
+    "net_pct_mo": 1.9852507913346382,
+    "t": NaN,
+    "worst_night_pct": 1.9852507913346382,
+    "worst_week_pct": 1.9852507913346382,
+    "worst_night_rs": 2334.3326862299996,
+    "months_with_trade": 1,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 117583.76807701366
+   },
+   "frictionless": {
+    "n": 1,
+    "mean_rs": 2573.9999999999995,
+    "win": 1.0,
+    "net_pct_mo": 2.189077661054467,
+    "t": NaN,
+    "worst_night_pct": 2.189077661054467,
+    "worst_week_pct": 2.189077661054467,
+    "worst_night_rs": 2573.9999999999995,
+    "months_with_trade": 1,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 117583.76807701366
+   }
+  }
+ },
+ "A straddle + wings +-1200|M1": {
+  "structure": "A straddle + wings +-1200",
+  "model": "M1",
+  "margin_today": 120754.79000000001,
+  "dropped": 212,
+  "signals": 221,
+  "wf_is": {
+   "spec": {
+    "n": 1,
+    "mean_rs": 1139.8162397949982,
+    "win": 1.0,
+    "net_pct_mo": 0.04411017222187938,
+    "t": NaN,
+    "worst_night_pct": 0.9840100842268945,
+    "worst_week_pct": 0.9840100842268945,
+    "worst_night_rs": 1139.8162397949982,
+    "months_with_trade": 1,
+    "months_profitable": 1.0,
+    "months": 22.308008213552363,
+    "mean_margin": 115833.79663131355
+   },
+   "half_slip": {
+    "n": 1,
+    "mean_rs": 1226.0874897950005,
+    "win": 1.0,
+    "net_pct_mo": 0.047448815384202925,
+    "t": NaN,
+    "worst_night_pct": 1.0584885633141285,
+    "worst_week_pct": 1.0584885633141285,
+    "worst_night_rs": 1226.0874897950005,
+    "months_with_trade": 1,
+    "months_profitable": 1.0,
+    "months": 22.308008213552363,
+    "mean_margin": 115833.79663131355
+   },
+   "statutory": {
+    "n": 1,
+    "mean_rs": 1338.358739795,
+    "win": 1.0,
+    "net_pct_mo": 0.05179364220817971,
+    "t": NaN,
+    "worst_night_pct": 1.1554129957898653,
+    "worst_week_pct": 1.1554129957898653,
+    "worst_night_rs": 1338.358739795,
+    "months_with_trade": 1,
+    "months_profitable": 1.0,
+    "months": 22.308008213552363,
+    "mean_margin": 115833.79663131355
+   },
+   "frictionless": {
+    "n": 1,
+    "mean_rs": 1569.75,
+    "win": 1.0,
+    "net_pct_mo": 0.06074833857231994,
+    "t": NaN,
+    "worst_night_pct": 1.355174435830973,
+    "worst_week_pct": 1.355174435830973,
+    "worst_night_rs": 1569.75,
+    "months_with_trade": 1,
+    "months_profitable": 1.0,
+    "months": 22.308008213552363,
+    "mean_margin": 115833.79663131355
+   }
+  },
+  "oos": {
+   "spec": {
+    "n": 7,
+    "mean_rs": 456.0894760749999,
+    "win": 0.7142857142857143,
+    "net_pct_mo": 0.14225994742509157,
+    "t": 0.4052053854330322,
+    "worst_night_pct": -4.391110405780654,
+    "worst_week_pct": -4.391110405780654,
+    "worst_night_rs": -5153.048053245002,
+    "months_with_trade": 3,
+    "months_profitable": 0.6666666666666666,
+    "months": 22.143737166324435,
+    "mean_margin": 115375.63173474195
+   },
+   "half_slip": {
+    "n": 7,
+    "mean_rs": 527.1101010750002,
+    "win": 0.7142857142857143,
+    "net_pct_mo": 0.16181422298532636,
+    "t": 0.4609958192568184,
+    "worst_night_pct": -4.322919623692115,
+    "worst_week_pct": -4.322919623692115,
+    "worst_night_rs": -5073.024928244999,
+    "months_with_trade": 3,
+    "months_profitable": 0.6666666666666666,
+    "months": 22.143737166324435,
+    "mean_margin": 115375.63173474195
+   },
+   "statutory": {
+    "n": 7,
+    "mean_rs": 625.9878689321428,
+    "win": 0.7142857142857143,
+    "net_pct_mo": 0.18899876229598667,
+    "t": 0.538712335264286,
+    "worst_night_pct": -4.227034341821454,
+    "worst_week_pct": -4.227034341821454,
+    "worst_night_rs": -4960.501803245,
+    "months_with_trade": 3,
+    "months_profitable": 0.6666666666666666,
+    "months": 22.143737166324435,
+    "mean_margin": 115375.63173474195
+   },
+   "frictionless": {
+    "n": 7,
+    "mean_rs": 850.1071428571429,
+    "win": 0.7142857142857143,
+    "net_pct_mo": 0.25054099231545474,
+    "t": 0.7128679901327559,
+    "worst_night_pct": -4.0350886182555525,
+    "worst_week_pct": -4.0350886182555525,
+    "worst_night_rs": -4735.25,
+    "months_with_trade": 3,
+    "months_profitable": 0.6666666666666666,
+    "months": 22.143737166324435,
+    "mean_margin": 115375.63173474195
+   }
+  },
+  "fresh": {
+   "spec": {
+    "n": 1,
+    "mean_rs": 2105.158936230001,
+    "win": 1.0,
+    "net_pct_mo": 1.7903482518532559,
+    "t": NaN,
+    "worst_night_pct": 1.7903482518532559,
+    "worst_week_pct": 1.7903482518532559,
+    "worst_night_rs": 2105.158936230001,
+    "months_with_trade": 1,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 117583.76807701366
+   },
+   "half_slip": {
+    "n": 1,
+    "mean_rs": 2206.7458112300005,
+    "win": 1.0,
+    "net_pct_mo": 1.8767435738108438,
+    "t": NaN,
+    "worst_night_pct": 1.8767435738108438,
+    "worst_week_pct": 1.8767435738108438,
+    "worst_night_rs": 2206.7458112300005,
+    "months_with_trade": 1,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 117583.76807701366
+   },
+   "statutory": {
+    "n": 1,
+    "mean_rs": 2334.3326862299996,
+    "win": 1.0,
+    "net_pct_mo": 1.9852507913346382,
+    "t": NaN,
+    "worst_night_pct": 1.9852507913346382,
+    "worst_week_pct": 1.9852507913346382,
+    "worst_night_rs": 2334.3326862299996,
+    "months_with_trade": 1,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 117583.76807701366
+   },
+   "frictionless": {
+    "n": 1,
+    "mean_rs": 2573.9999999999995,
+    "win": 1.0,
+    "net_pct_mo": 2.189077661054467,
+    "t": NaN,
+    "worst_night_pct": 2.189077661054467,
+    "worst_week_pct": 2.189077661054467,
+    "worst_night_rs": 2573.9999999999995,
+    "months_with_trade": 1,
+    "months_profitable": 1.0,
+    "months": 1.0,
+    "mean_margin": 117583.76807701366
+   }
+  },
+  "spa_p": 0.035,
+  "placebo_p": 0.134,
+  "edge_kept_wf_is": 0.9288461538461539,
+  "edge_kept_oos": 0.8528178854215185,
+  "edge_kept_fresh": 0.9576783555018138
+ },
+ "_worst_nights_A1_M1": [
+  {
+   "d": 20240603,
+   "rs": -10718.58600712569,
+   "pct": -6.002548473916149
+  },
+  {
+   "d": 20250509,
+   "rs": -9857.854238590002,
+   "pct": -5.351355301717281
+  },
+  {
+   "d": 20260611,
+   "rs": -5634.151534785002,
+   "pct": -3.170122217125855
+  },
+  {
+   "d": 20240903,
+   "rs": -5126.22976306815,
+   "pct": -2.6437056760791173
+  },
+  {
+   "d": 20260227,
+   "rs": -5057.8993422950025,
+   "pct": -2.619907093933675
+  },
+  {
+   "d": 20261102,
+   "rs": -4891.5486644249995,
+   "pct": -2.7335194321788854
+  },
+  {
+   "d": 20260923,
+   "rs": -4360.036695125001,
+   "pct": -2.4260728367029367
+  },
+  {
+   "d": 20231113,
+   "rs": -4285.5563229523805,
+   "pct": -2.8738780507029373
+  },
+  {
+   "d": 20260612,
+   "rs": -4099.320868714999,
+   "pct": -2.2618020807375543
+  },
+  {
+   "d": 20250530,
+   "rs": -3517.3043102149977,
+   "pct": -1.8531017472432778
+  }
+ ],
+ "_tiers": {
+  "A1 naked straddle|M1": {
+   "edge": true,
+   "limits_ok": false,
+   "tier": 2,
+   "limit_adjusted_pct_mo": 0.8274646536867993
+  },
+  "A strangle +-100|M1": {
+   "edge": true,
+   "limits_ok": false,
+   "tier": 2,
+   "limit_adjusted_pct_mo": 0.8936291389101998
+  },
+  "A strangle +-200|M1": {
+   "edge": true,
+   "limits_ok": false,
+   "tier": 2,
+   "limit_adjusted_pct_mo": 0.8231943010424367
+  },
+  "A strangle +-300|M1": {
+   "edge": false,
+   "limits_ok": false,
+   "tier": 3,
+   "limit_adjusted_pct_mo": 0.7496337006888334
+  },
+  "A straddle + wings +-500|M1": {
+   "edge": false,
+   "limits_ok": false,
+   "tier": 3,
+   "limit_adjusted_pct_mo": 0.2791152992476217
+  },
+  "A straddle + wings +-800|M1": {
+   "edge": false,
+   "limits_ok": false,
+   "tier": 3,
+   "limit_adjusted_pct_mo": 0.2232159323813641
+  },
+  "A straddle + wings +-1200|M1": {
+   "edge": false,
+   "limits_ok": false,
+   "tier": 3,
+   "limit_adjusted_pct_mo": 0.09719178131195305
+  }
+ },
+ "_tails": {
+  "A1 naked straddle": {
+   "selected": {
+    "n": 221,
+    "p_below_-3": 0.013574660633484163,
+    "p_below_-5": 0.00904977375565611,
+    "p_below_-10": 0.0,
+    "p_below_-20": 0.0,
+    "min": -6.002548473916149
+   },
+   "other": {
+    "n": 514,
+    "p_below_-3": 0.027237354085603113,
+    "p_below_-5": 0.01556420233463035,
+    "p_below_-10": 0.0038910505836575876,
+    "p_below_-20": 0.0019455252918287938,
+    "min": -28.58354118671945
+   }
+  },
+  "A strangle +-200": {
+   "selected": {
+    "n": 220,
+    "p_below_-3": 0.004545454545454545,
+    "p_below_-5": 0.0,
+    "p_below_-10": 0.0,
+    "p_below_-20": 0.0,
+    "min": -4.390748829688586
+   },
+   "other": {
+    "n": 512,
+    "p_below_-3": 0.021484375,
+    "p_below_-5": 0.01171875,
+    "p_below_-10": 0.00390625,
+    "p_below_-20": 0.001953125,
+    "min": -27.07733561026021
+   }
+  }
+ },
+ "_monthly_oos_M1": {
+  "A1 naked straddle": {
+   "months": {
+    "202501": -0.07950262556051618,
+    "202502": 2.4779391581427577,
+    "202503": 2.1881882181691155,
+    "202504": 3.2989334758013324,
+    "202505": -7.272880764504692,
+    "202506": 4.238142312108574,
+    "202507": 5.868575545478724,
+    "202508": -0.19405358232766812,
+    "202509": 2.8477924365506415,
+    "202511": 2.7639431189095447,
+    "202512": -1.1645633350884599,
+    "202601": 0.13640461299338602,
+    "202602": -0.6985956799693249,
+    "202604": 9.391609637881416,
+    "202605": 9.227299981074761,
+    "202606": -2.488328767892062,
+    "202607": 2.9207397594036006,
+    "202608": 3.7525281193794786,
+    "202609": -1.7960727316204452,
+    "202611": -1.1904562295114942,
+    "202612": 2.0104849252511627
+   },
+   "quarters": {
+    "2025Q1": 4.586624750751357,
+    "2025Q2": 0.2641950234052146,
+    "2025Q3": 8.522314399701697,
+    "2025Q4": 1.5993797838210848,
+    "2026Q1": -0.5621910669759389,
+    "2026Q2": 16.130580851064117,
+    "2026Q3": 4.8771951471626345,
+    "2026Q4": 0.8200286957396685
+   }
+  },
+  "A strangle +-200": {
+   "months": {
+    "202501": 1.0136396840645474,
+    "202502": 1.1871296437323435,
+    "202503": 1.1460111441514713,
+    "202504": 2.802711902066615,
+    "202505": -5.888076907173044,
+    "202506": 2.401542568136595,
+    "202507": 4.307969677908054,
+    "202508": 0.7283733641950249,
+    "202509": 1.70876350557204,
+    "202511": 1.8940966481094215,
+    "202512": -0.3946297865544404,
+    "202601": 0.16527503765548346,
+    "202602": 0.5554247461213353,
+    "202604": 7.892356832386641,
+    "202605": 7.148754846063309,
+    "202606": -2.3540698140653222,
+    "202607": 2.300642465897467,
+    "202608": 2.7795365809211448,
+    "202609": -1.355145872965298,
+    "202611": 0.06430877177043148,
+    "202612": 1.5067275416663577
+   },
+   "quarters": {
+    "2025Q1": 3.3467804719483625,
+    "2025Q2": -0.6838224369698338,
+    "2025Q3": 6.745106547675119,
+    "2025Q4": 1.499466861554981,
+    "2026Q1": 0.7206997837768188,
+    "2026Q2": 12.687041864384627,
+    "2026Q3": 3.7250331738533142,
+    "2026Q4": 1.5710363134367893
+   }
+  }
+ },
+ "_by_year_pct_of_margin": {
+  "A1 naked straddle|M1": {
+   "2023": {
+    "n": 38,
+    "sum_pct": 0.4417136620434784
+   },
+   "2024": {
+    "n": 68,
+    "sum_pct": 5.30516193460814
+   },
+   "2025": {
+    "n": 61,
+    "sum_pct": 14.972513957679354
+   },
+   "2026": {
+    "n": 54,
+    "sum_pct": 21.265613626990483
+   }
+  },
+  "A strangle +-100|M1": {
+   "2023": {
+    "n": 38,
+    "sum_pct": 1.5877958219531128
+   },
+   "2024": {
+    "n": 68,
+    "sum_pct": 5.184527388156404
+   },
+   "2025": {
+    "n": 61,
+    "sum_pct": 14.872051100171063
+   },
+   "2026": {
+    "n": 54,
+    "sum_pct": 21.698978522532908
+   }
+  },
+  "A strangle +-200|M1": {
+   "2023": {
+    "n": 38,
+    "sum_pct": 1.4518385135933205
+   },
+   "2024": {
+    "n": 67,
+    "sum_pct": 8.856342728066524
+   },
+   "2025": {
+    "n": 61,
+    "sum_pct": 10.907531444208628
+   },
+   "2026": {
+    "n": 54,
+    "sum_pct": 18.70381113545155
+   }
+  },
+  "A strangle +-300|M1": {
+   "2023": {
+    "n": 38,
+    "sum_pct": 0.23826088381693453
+   },
+   "2024": {
+    "n": 66,
+    "sum_pct": 5.502626715811992
+   },
+   "2025": {
+    "n": 61,
+    "sum_pct": 6.5985601966107055
+   },
+   "2026": {
+    "n": 54,
+    "sum_pct": 14.951233451716554
+   }
+  },
+  "A straddle + wings +-500|M1": {
+   "2023": {
+    "n": 20,
+    "sum_pct": 13.447141240940663
+   },
+   "2024": {
+    "n": 28,
+    "sum_pct": 14.721226062742165
+   },
+   "2025": {
+    "n": 61,
+    "sum_pct": 11.433787729299288
+   },
+   "2026": {
+    "n": 54,
+    "sum_pct": 14.521399735785801
+   }
+  },
+  "A straddle + wings +-800|M1": {
+   "2024": {
+    "n": 11,
+    "sum_pct": 6.303915173776186
+   },
+   "2025": {
+    "n": 48,
+    "sum_pct": -1.2681939341252657
+   },
+   "2026": {
+    "n": 48,
+    "sum_pct": 28.120035628586106
+   }
+  },
+  "A straddle + wings +-1200|M1": {
+   "2024": {
+    "n": 1,
+    "sum_pct": 0.9840100842268945
+   },
+   "2026": {
+    "n": 8,
+    "sum_pct": 4.9405151369296165
+   }
+  }
+ }
+}

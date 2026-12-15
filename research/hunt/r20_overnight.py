@@ -140,6 +140,18 @@ def main():
         for k, v in mm.items():
             qk = (k // 100, (k % 100 - 1) // 3); qq[qk] = qq.get(qk, 0) + v
         monthly[sn] = dict(months={str(k): float(v) for k, v in sorted(mm.items())}, quarters={f"{k[0]}Q{k[1] + 1}": float(v) for k, v in sorted(qq.items())})
+    tiers = {}
+    for k in keys:
+        a, o = res[k]["wf_is"]["spec"], res[k]["oos"]["spec"]
+        if not a.get("n") or not o.get("n"):
+            continue
+        edge = a["net_pct_mo"] > 0 and o["net_pct_mo"] >= 1.0 and o["t"] >= 2.0 and res[k]["spa_p"] <= 0.10 and res[k].get("placebo_p", 1) <= 0.10 and o["months_profitable"] >= 0.60
+        lim = o["worst_night_pct"] >= -3 and o["worst_week_pct"] >= -5
+        t1 = edge and lim and o["net_pct_mo"] >= 3.0
+        tiers[k] = dict(edge=edge, limits_ok=lim, tier=1 if t1 else (2 if edge else 3), limit_adjusted_pct_mo=float(o["net_pct_mo"] / max(1.0, -o["worst_night_pct"] / 3, -o["worst_week_pct"] / 5)))
+    res["_tiers"] = tiers
+    for k, v in tiers.items():
+        print("tier", k, v)
     res["_tails"] = tails; res["_monthly_oos_M1"] = monthly
     yr = {}
     for k in keys:

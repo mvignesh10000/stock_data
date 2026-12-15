@@ -160,7 +160,19 @@ def main():
     for k in fam:
         if k.startswith("EXP"):
             print("by year", k, " ".join(f"{y}:{x['sum_pct']:+.1f}%({x['n']})" for y, x in yr[k].items()))
-    json.dump(dict(by_year_pct_of_margin=yr, cells=res, gate_F=gate, sets={str(E): dict(n_calm=len(s["calm"]), n_busy=len(s["busy"]), cuts=s["cuts"]) for E, s in sets.items()}, spa_p=pv, n_family=len(fam)), open(f"{ROOT}/results/hunt/round20_intraday.json", "w"), indent=1)
+    tiers = {}
+    for k in fam:
+        a, o = res[k]["is_"]["spec"], res[k]["oos"]["spec"]
+        if not a.get("n") or not o.get("n"):
+            continue
+        gf = True if k.startswith("EXP") else gate[f'E{res[k]["E"]}|{res[k]["structure"]}']["pass"]
+        p1 = o["worst_day_pct"] >= -3 and o["worst_week_pct"] >= -5
+        t2 = gf and a["net_pct_mo"] > 0 and o["net_pct_mo"] >= 1.0 and o["t"] >= 2.0 and p1
+        t1 = t2 and o["net_pct_mo"] >= 3.0 and a["t"] >= 3.24 and pv <= 0.10
+        tiers[k] = dict(gateF=gf, P1=p1, tier=1 if t1 else (2 if t2 else 3))
+    res_t2 = [k for k, v in tiers.items() if v["tier"] <= 2]
+    print("Tier 2 or better:", res_t2)
+    json.dump(dict(tiers=tiers, by_year_pct_of_margin=yr, cells=res, gate_F=gate, sets={str(E): dict(n_calm=len(s["calm"]), n_busy=len(s["busy"]), cuts=s["cuts"]) for E, s in sets.items()}, spa_p=pv, n_family=len(fam)), open(f"{ROOT}/results/hunt/round20_intraday.json", "w"), indent=1)
     print(f"SPA_c over {len(fam)} family cells (OOS): p {pv:.3f}")
     print("\nGate F (frictionless Rs per trade; calm | busy | cost | Welch t(calm-busy)) IS ; OOS")
     for k, g in gate.items():
