@@ -536,3 +536,39 @@ Replication of round 14: condor1 (+-50 / wings +-150) post-CAS n 19 mean +Rs 268
 
 ## Verdict, round 20
 No Tier 1. Provisional Tier 2 only for the R5 overnight sellers (naked straddle, strangles +-100 / +-200): a real, filter-specific edge of about +1.2 to +1.5 %/month of margin out of sample, +0.3 %/month in the walk-forward in-sample years, breaching the 3 % night limit (-4.4 to -5.4 % of margin, Rs 9-10k on one lot) and below the 3-5 %/month target; at limit-respecting capital it is about 0.8 %/month. Margin was not the only reason the near misses failed: calm-morning, 4-leg flies and the expiry condor stay closed (no frictionless edge, or a few Rs a trade on a large margin). Not run: stop variants for overnight (not possible across a gap).
+
+
+# Round 21 (session-designed; spec `round21_factors2.md` incl. Amendment A, committed before each run; scripts `r21_panel.py`, `r21_scan.py`, `r21_models.py`; outputs `results/hunt/round21_scan.json`, `round21_models.json`)
+
+**Method:** 14 new factors (F1 1-minute RV compression, F2 jump ratio, F3 signed jump variation, F4 overnight variance share, F5 recent gap vs implied overnight move, F6 / F7 20-session momentum and its size, F8 distance from the 50-session mean, F9 down-close streak, F10 monthly-expiry week, F11 turn of month, F12 US VIX change, F13 global (S&P) range compression, F14 put/call open interest within +-500) x 3 own-price straddle targets (Y1 intraday, Y2 overnight, Y4 expiry-day intraday) + the 18 round 18 factors on Y4 = **60 tests**, frictionless long ATM straddle. Gate S = IS-only BH q < 0.10, same sign in both IS halves, **then one OOS read** (2025-01..2026-11-09 clean for the new factors); Gate F = seller-side tercile frictionless mean >= round-trip cost (about Rs 257-260) in IS **and** OOS, Welch t >= 2 in IS. Sources for the factor families (summaries only, not the full papers): Patton and Sheppard (2015), Bollerslev, Tauchen and Zhou (2009), Hansen and Lunde (2005).
+
+| Test | n IS | rho IS (q) | IS halves | rho OOS (one-sided p) | seller tercile frictionless Rs IS / OOS (cost) | Gate S / F |
+|---|---|---|---|---|---|---|
+| **F4 overnight variance share -> Y2** (sell the high tercile) | 609 | **-0.165 (0.003)** | -0.27 / -0.04 | -0.142 (0.003) | +478 / +921 (257), Welch t +2.29 | **S pass, F pass** |
+| F1 1-minute RV compression -> Y2 (R5's cousin, corr 0.81 with R5) | 609 | +0.142 (0.013) | +0.18 / +0.09 | +0.201 (0.000) | +369 / +981 (257), t +1.41 | S pass, F fail (IS below cost) |
+| F5 recent gap vs implied overnight move -> Y1 | 772 | +0.109 (0.049) | +0.12 / +0.09 | +0.204 (0.000) | +251 / +1,164 (260), t +0.74 | S pass, F fail |
+| F5 -> Y2, F14 put/call OI -> Y2, F6 momentum -> Y2, F10 monthly-expiry week -> Y4, F13 -> Y1, V3 / V1 / B1 / R2 -> Y4, all other tests | | q 0.14-0.99 | | | | fail (V3 and R2 on Y4 pass Gate F only) |
+
+**Result part 1: 3 of 60 tests pass the IS part of Gate S (q < 0.10 with consistent halves), all three keep their sign OOS (p 0.003, 0.000, 0.000), one passes Gate F (F4 on the overnight straddle).** Caveats stated plainly: the circular-shift family-wise check over the 60 tests does **not** reject (max |rho| 0.190 against a 95 % null of 0.243, p 0.43; the Y4 tests have only 162 IS days, which raises the null), so the BH result is not a family-wise result; F4's second IS half is weak (-0.04); after controlling R5 and F1 the partial rho of F4 is -0.16 IS / -0.10 OOS, so F4 is not a copy of R5 (correlation -0.002 IS, -0.17 OOS); F1 adds nothing over R5 in IS (partial +0.04) and is R5 measured another way; no new factor family (jumps, semivariance, trend state, calendar, US VIX, global compression, OI) shows an own-price effect. Nothing is promoted to a rule from part 1.
+
+**Part 2: walk-forward models on the 32 factors, unhedged overnight (spec costs, % of real margin; OOS 2025-01..2026-11-09 is dirty for every model that contains R5 or the round 18 selections).** SPA_c over 14 series p 0.000.
+| Series | WF-IS n, %/mo (t) | OOS n, mean Rs, %/mo (t) | OOS worst night / week | placebo p | paired OOS vs M1 (t) | by year, sum of % of margin 2023 / 24 / 25 / 26 | Tier |
+|---|---|---|---|---|---|---|---|
+| naked straddle M1 (R5 rule) | 107, +0.17 (0.41) | 111, +566, +1.51 (2.56) | -5.35 / -5.47 | 0.05 | | -1.3 / +5.1 / +15.7 / +21.3 | 2 prov. |
+| naked straddle M3 ridge | 100, **-0.79** (-1.55) | 185, +695, **+3.17 (3.65)** | -5.99 / -5.43 | 0.00 | +2.01 | -4.8 / -12.8 / +14.7 / +55.1 | 3 (IS < 0) |
+| naked straddle M4 trees | 75, **-0.68** (-1.23) | 151, +785, +2.89 (3.99) | -6.75 / -3.34 | 0.00 | +1.73 | -4.6 / -10.5 / +18.9 / +46.8 | 3 (IS < 0) |
+| naked straddle M5 regime k-means | 93, +0.09 (0.18) | 136, +447, +1.45 (3.68) | -3.14 / -3.42 | 0.06 | -0.09 | -4.8 / +6.8 / +17.0 / +16.4 | 2 prov. |
+| naked straddle M6 mixture regime | 114, -0.04 | 168, +335, +1.44 (1.33) | -9.54 / -5.69 | 0.09 | -0.07 | | 3 |
+| naked straddle M7 (R5 low AND F4 high) | 21, +0.02 | 49, +926, +1.10 (2.56) | -5.35 / -4.36 | 0.02 | -1.03 | | 2 prov. (49 trades) |
+| naked straddle M7b (z R5 - z F4) | 63, +0.43 (1.16) | 138, +564, +1.90 (2.14) | -6.75 / -5.47 | 0.02 | +0.52 | | 2 prov. |
+| strangle +-200 M1 | 106, +0.44 (2.38) | 111, +457, +1.23 (2.74) | -4.39 / -4.22 | 0.07 | | +0.7 / +9.0 / +11.4 / +18.7 | 2 prov. |
+| **strangle +-200 M5 regime** | 91, +0.37 (1.37) | 136, +443, **+1.45 (6.05)** | **-1.26 / -1.29** | 0.08 | +0.44 | -2.1 / +10.3 / +18.8 / +14.3 | **2 prov., limits met** |
+| strangle +-200 M3 / M4 | 98 / 73, -0.05 / -0.08 | 185 / 151, +2.83 / +2.58 (3.9 / 4.6) | -5.65 / -5.31 | 0.00 | +2.31 / +2.08 | -3.3 / +2.1 / +13.4 / +49.5 (M3) | 3 (IS < 0) |
+| strangle +-200 M6 / M7 / M7b | 113 / 21 / 63, +0.38 / +0.06 / +0.38 | 168 / 49 / 138, +1.79 (1.93) / +0.96 (2.81) / +1.79 (2.38) | -9.05 / -4.39 / -5.65 | 0.06 / 0.03 / 0.03 | +0.67 / -0.95 / +0.88 | | 3 / 3 / 2 prov. |
+FRESH (after 2026-11-09, clean): M1 6 nights +Rs 1,165 (naked) / +953 (strangle); M5 2 nights; M3 2 nights (-331 naked); too few to read.
+
+**Result: Tier 3 for part 1 as a rule source (no new factor beats the family-wise check; F4 passes both gates and is an independent but unstable signal); Tier 2, provisional, for the R5-family overnight sellers; no Tier 1.** What the models show in plain words:
+1. **Nothing adds information to the R5 rule.** M5, M6, M7 and M7b are within paired |t| < 1 of M1; only ridge and trees have a paired t of about 2, and they are negative in the walk-forward IS (-0.5 to -0.8 %/mo naked) and **lose money in 2023-24 and earn all their profit in 2025-26 (2026: +47 to +55 % of margin on the naked straddle)**: they learned the 2025-26 regime, they did not find a factor. Their +2.6 to +3.2 %/month OOS must not be read as an edge.
+2. **The only series with a good risk profile is the regime k-means selling the +-200 strangle (M5):** OOS +1.45 %/mo of Rs 197k, t 6.05 on 136 nights, worst night -1.26 %, worst week -1.29 %, 94 % of OOS months profitable, and a better year profile (2024 +10.3, 2025 +18.8, 2026 +14.3 % of margin; 2023 -2.1). It uses R5, R1, V1, G5, V4, chosen in round 19 with OOS in view, so it is provisional; the walk-forward IS is +0.37 %/mo (t 1.37). At the limit-respecting size it is the same +1.45 %/mo.
+3. Combining F4 with R5 (M7, M7b) does not lift the result (OOS +1.1 to +1.9 %/mo; the conjunction is 49 nights).
+4. All series share one pattern: IS near zero, 2025-26 high, and the unconditional naked straddle (M0) is +0.30 %/mo OOS. The forward expectation for the whole R5 family is therefore the 0.3-1.5 % band of round 20, not the OOS figure.
